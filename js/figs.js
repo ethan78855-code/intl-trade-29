@@ -299,7 +299,8 @@
         });
 
         /* 曲線 */
-        c.line(qd(yr[1]), yr[1], qd(yr[0]), yr[0], 'p-d');
+        var topD = Math.min(yr[1], s.a);                 /* 縱軸上限高過需求線截距時，線只畫到截距 */
+        c.line(qd(topD), topD, qd(yr[0]), yr[0], 'p-d');
         c.line(qs(Math.max(yr[0], s.c)), Math.max(yr[0], s.c), qs(yr[1]), yr[1], 'p-s');
         var topS = Math.min(yr[1], s.c + s.d * xr[1]);
         c.label(qs(topS), topS, o.sName || 'S', { dx: c.compact ? -24 : 10, dy: c.compact ? 4 : 16, cls: 'p-curve-s' });
