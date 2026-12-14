@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-ch="8">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 6 關｜規模經濟下的定價：照邊際成本賣，一定賠錢｜國貿通關</title>
+<meta name="description" content="國貿期末 29 題，一題一關。第 6 關：老師圈題 Ch8 第 1 題，有規模經濟的廠商照邊際成本定價為什麼一定虧損。">
+<meta name="theme-color" content="#0E7490">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('gm29.theme'); } catch (e) {}
+  if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t;
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Big+Shoulders+Stencil+Display:wght@900&family=LXGW+WenKai+TC&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<style>
+/* 第 6 關專用 */
+/* 圖 2：需求和邊際收益用同一個顏色，參考線可以不從橫軸開始 */
+.p-line.l06-dm { stroke: var(--steel); stroke-width: 3; }
+.p-line.l06-guide { stroke: var(--mist); stroke-width: 1.5; stroke-dasharray: 5 5; stroke-linecap: butt; }
+.l06-mr { margin-top: 14px; }
+/* 表格：長的英文名稱和欄名只在手機上換行 */
+@media (min-width: 561px) { .l06-br { display: none; } }
+/* 圖 4：一排車廠，亮的是還在產業裡的 */
+.l06-lot { margin-bottom: 16px; padding: 14px 14px 8px; border-radius: 10px; background: var(--wash); }
+.l06-lot svg { display: block; width: 100%; height: auto; }
+.l06-ground { stroke: var(--mist); stroke-width: 2; }
+.l06-fac path { fill: var(--box); transition: fill .2s; }
+.l06-fac rect { fill: var(--wash); }
+.l06-lot.is-go .l06-fac path { fill: var(--go); }
+.l06-lot.is-stop .l06-fac path { fill: var(--stop); }
+.l06-lot .l06-fac.is-off path { fill: var(--line); }
+</style>
+</head>
+<body data-stop="06">
+
+<div class="bar">
+  <a class="bar__brand" href="index.html"><span class="bar__glyph" aria-hidden="true"></span>國貿通關</a>
+  <div class="bar__where">
+    <span class="bar__stop">06 / 29</span>
+    <span class="bar__part" id="bar-part">規模經濟下的定價</span>
+  </div>
+  <button class="bar__theme" id="theme-btn" type="button" aria-label="切換深色或淺色">
+    <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>
+    <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg>
+  </button>
+  <span class="bar__read" aria-hidden="true"></span>
+</div>
+
+<div class="hero-wrap">
+  <header class="boxhero">
+    <div class="boxhero__rail" aria-hidden="true"></div>
+    <div class="boxhero__body">
+      <div class="boxhero__code" aria-hidden="true">CH08·Q01<small>06 / 29</small></div>
+      <div>
+        <p class="boxhero__chips"><span class="chip chip--solid">第 6 關</span><span class="chip chip--line">老師圈題 Ch8 第 1 題</span></p>
+        <h1 style="--h1n:7">照邊際成本賣，<br>一定賠錢</h1>
+        <p class="boxhero__sub">規模經濟下的定價<span lang="en">Pricing under economies of scale</span></p>
+        <dl class="plate">
+          <div><dt>閱讀</dt><dd>16<small>分鐘</small></dd></div>
+          <div><dt>互動圖</dt><dd>5<small>張</small></dd></div>
+          <div><dt>題目</dt><dd>5<small>題</small></dd></div>
+        </dl>
+      </div>
+      <svg class="boxhero__curve" viewBox="0 0 440 290" role="img" aria-label="平均成本曲線一路下降，但一直在邊際成本 20 元的上面。一天賣 150 個、每個照邊際成本 20 元賣：平均成本 36 元，每個賠 16 元，一天賠 2,400 元。">
+        <path class="hc-axis" d="M40 14V250H436"/>
+        <text class="hc-cap" x="50" y="20">每個的成本和價格</text>
+        <rect class="hc-area--hot" x="40" y="131.7" width="91.4" height="52.6"/>
+        <text class="hc-cap hc-ink" x="85.7" y="153" text-anchor="middle">一天賠</text>
+        <text class="hc-mid hc-ink" x="85.7" y="177" text-anchor="middle">2,400</text>
+        <path class="hc-line2" d="M40 184.3H432"/>
+        <path class="hc-dash" d="M131.4 184.3V250"/>
+        <path class="hc-line" d="M76.6 52.9 82.7 71.6 88.8 85.7 100.9 105.4 113.1 118.6 131.4 131.7 161.9 144.9 192.3 152.7 222.8 158 283.8 164.6 344.7 168.5 405.6 171.1 430 172"/>
+        <g class="hc-pt"><circle class="hc-dot" cx="131.4" cy="131.7" r="8"/><text x="146" y="126"><tspan class="hc-num">36</tspan><tspan class="hc-unit" dx="4">元</tspan></text><text class="hc-cap" x="146" y="90">平均成本</text></g>
+        <g class="hc-pt"><circle class="hc-dot" cx="131.4" cy="184.3" r="8"/><text x="146" y="216"><tspan class="hc-num">20</tspan><tspan class="hc-unit" dx="4">元</tspan></text><text class="hc-cap" x="146" y="239">價格＝邊際成本</text></g>
+        <text class="hc-mid" x="432" y="160" text-anchor="end">AC</text>
+        <text class="hc-mid" x="432" y="209" text-anchor="end">MC</text>
+        <text class="hc-cap" x="131.4" y="272" text-anchor="middle">150 個</text>
+        <text class="hc-cap" x="436" y="272" text-anchor="end">一天的產量</text>
+      </svg>
+    </div>
+    <div class="boxhero__rail" aria-hidden="true"></div>
+  </header>
+</div>
+
+<nav class="route" aria-label="這一關的路線">
+  <ol>
+    <li><a href="#part-a" data-part="a"><b>A</b>需要的知識</a></li>
+    <li><a href="#part-b" data-part="b"><b>B</b>周圍的知識</a></li>
+    <li><a href="#part-c" data-part="c"><b>C</b>題目怎麼變</a></li>
+    <li><a href="#part-d" data-part="d"><b>D</b>一頁整理</a></li>
+    <li><a href="#part-e" data-part="e"><b>E</b>做題</a></li>
+  </ol>
+</nav>
+
+<main class="lesson">
+
+  <section class="intro">
+    <p class="lead">第 1 到 5 關都在 Ch7，主角是外部規模經濟：好處來自整個產業，每一家可以很小，市場照樣是完全競爭。從這一關進入 Ch8，主角換成內部規模經濟：<mark>廠商自己做越多，自己的平均成本越低</mark>。主角一換，完全競爭那一套「價格等於邊際成本」就行不通了。</p>
+    <p>老師圈的這一題只有一句話：有規模經濟的廠商，把價格訂在某個水準，利潤會怎樣。要答對，得先分清楚平均成本和邊際成本，再弄懂這種廠商實際上怎麼定價。</p>
+    <div class="takeaway">
+      <h2>讀完這一關，你會</h2>
+      <ul>
+        <li>分得出 <span class="t" lang="en">average cost</span> 和 <span class="t" lang="en">marginal cost</span>，知道有規模經濟時為什麼前者一定比較高</li>
+        <li>算得出價格等於 <span class="t" lang="en">marginal cost</span> 時，賠掉的剛好是固定成本</li>
+        <li>知道不完全競爭廠商用 <span class="t" lang="en">MR = MC</span> 定價，也分得出 <span class="t" lang="en">monopoly</span>、<span class="t" lang="en">oligopoly</span>、<span class="t" lang="en">monopolistic competition</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═════════ A ═════════ -->
+  <section class="part" id="part-a" data-label="A 需要的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">A</span>
+      <p class="eyebrow">這題需要的知識</p>
+      <h2><span class="nb">平均成本比邊際成本高，</span><span class="nb">所以不能照邊際成本賣</span></h2>
+    </header>
+
+    <h3 id="a1"><i>A1</i><span><span class="nb">平均成本和邊際成本，</span><span class="nb">問的是兩件事</span></span></h3>
+    <p>第 1 關的麵包店再借來用一次。店租加烤箱一天 2,400 元，做不做都要付，是<strong>固定成本</strong>（<span class="t" lang="en">fixed cost</span>）。每做一個麵包，要用掉 20 元的麵粉和奶油。對同一間店，可以問兩個不同的問題：</p>
+    <ul class="dots">
+      <li><strong>平均成本</strong>（<span class="t" lang="en">average cost</span>，簡寫 AC）：平均一個麵包花多少錢。算法是總成本除以產量，就是第 1 關的 <span class="t" lang="en">cost per unit</span>。</li>
+      <li><strong>邊際成本</strong>（<span class="t" lang="en">marginal cost</span>，簡寫 MC）：再多做一個，總成本會多多少。</li>
+    </ul>
+    <p>一天做 100 個，總成本是 2,400 + 20 × 100 = 4,400 元，平均一個 44 元。但是第 101 個麵包只需要再買 20 元的材料，店租不會因為多做一個而變貴，所以邊際成本只有 20 元。</p>
+    <p>課本把這種成本寫成一條式子，整個 Ch8 都用它：</p>
+    <div class="formula">
+      <b>總成本 <em>C</em> ＝ <em>F</em> ＋ <em>c</em> × <em>Q</em></b>
+      <span lang="en">total costs = fixed costs + marginal cost × output</span>
+    </div>
+    <p><i>F</i> 是固定成本，<i>c</i> 是每多做一個要多花的錢，<i>Q</i> 是產量。麵包店的 <i>F</i> 是 2,400，<i>c</i> 是 20。把總成本除以產量，就得到平均成本：</p>
+    <div class="formula">
+      <b>AC ＝ <em>F</em>/<em>Q</em> ＋ <em>c</em>　　MC ＝ <em>c</em></b>
+      <span lang="en">average cost = fixed cost per unit + marginal cost</span>
+    </div>
+    <p>產量越大，<i>F</i>/<i>Q</i> 越小，平均成本就越低，這正是第 1 關講的內部規模經濟。但 <i>F</i>/<i>Q</i> 再小也還是正的，所以<mark>平均成本永遠比邊際成本高</mark>，高出來的那一段就是每個麵包分攤到的店租。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Internal economies of scale imply that a firm’s average cost of production decreases the more output it produces.<span lang="zh-Hant">內部規模經濟的意思是：廠商生產得越多，它的平均生產成本就越低。</span></blockquote>
+      <p>老師在這一句後面舉的例子是 TSMC 和鴻海。課本 Fig. 8-2 畫的也是這個形狀：邊際成本固定是 1，平均成本從產量 1 的 6 一路降到產量 25 的 1.2，越來越靠近 1，但碰不到。</p>
+    </div>
+
+    <aside class="tag">
+      <p class="tag__label">白話說</p>
+      <p>全班平均 70 分，轉來一個考 50 分的同學，平均就被拉低。平均會往下掉，一定是因為新加進來的那一個比平均低。成本也一樣：平均成本一路下降，代表多做的那一個一直比平均便宜。</p>
+    </aside>
+
+    <h3 id="a2"><i>A2</i><span><span class="nb">照邊際成本賣，</span><span class="nb">剛好賠掉固定成本</span></span></h3>
+    <p>完全競爭的市場裡，廠商多到誰都決定不了價格，競爭會把價格一路壓到等於邊際成本。如果麵包店也這樣賣，一個只賣 20 元，結果會怎樣，先猜猜看。</p>
+
+    <div class="quick" data-right="c">
+      <p class="quick__label">先猜猜看</p>
+      <p class="quick__q">麵包一個賣 20 元（等於邊際成本），一天賣出 300 個。這一天的利潤是多少？</p>
+      <div class="quick__opts"><button type="button" data-k="a">賺 2,400 元</button><button type="button" data-k="b">剛好打平</button><button type="button" data-k="c">賠 2,400 元</button></div>
+      <p class="quick__why" hidden>收入是 20 × 300 = 6,000 元，剛好只夠付材料。2,400 元的店租完全收不回來。</p>
+    </div>
+
+    <div class="calc">
+      <p class="calc__label">算給你看</p>
+      <ol>
+        <li>收入：價格乘上賣出的個數。<code>20 × 300 = <b>6,000</b></code></li>
+        <li><span>總成本：<i>C</i> = <i>F</i> + <i>c</i> × <i>Q</i>。</span><code>2,400 + 20 × 300 = <b>8,400</b></code></li>
+        <li>利潤：收入減總成本。<code>6,000 − 8,400 = <b>−2,400</b></code></li>
+      </ol>
+    </div>
+
+    <p>賣價 20 元只夠付那一個麵包的材料，沒有多的錢可以分攤店租。用符號寫更清楚：價格等於 <i>c</i> 的時候，收入是 <i>c</i> × <i>Q</i>，總成本是 <i>F</i> + <i>c</i> × <i>Q</i>，<mark>利潤永遠是 −<i>F</i></mark>，和賣幾個無關。</p>
+
+    <figure class="fig wide rv" id="fig1">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>1</b></span>
+        <div><h4><span class="nb">價格等於邊際成本，</span><span class="nb">賣多賣少都賠 2,400 元</span></h4><p>拉滑桿，或直接在圖上左右拖曳，看紅色長方形怎麼變</p></div>
+      </header>
+      <div id="f1-chart"></div>
+      <div class="legend"><span><i class="sw-l"></i>平均成本 AC ＝ F/Q ＋ c</span><span><i class="sw-l sw-l--hull"></i>邊際成本 MC，也是這裡的售價</span><span><i class="sw-stop"></i>虧損</span></div>
+      <div class="fig__ctrl">
+        <label for="f1-q">一天賣幾個</label>
+        <input class="rng" id="f1-q" type="range" min="40" max="640" step="20" value="200">
+        <output for="f1-q" id="f1-qo">200<small>個</small></output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>平均成本 AC</dt><dd id="f1-ac">32<small>元</small></dd></div>
+        <div class="stat"><dt>售價＝邊際成本</dt><dd>20<small>元</small></dd></div>
+        <div class="stat"><dt>每個賠</dt><dd id="f1-gap">12<small>元</small></dd></div>
+        <div class="stat stat--hot"><dt>一天一共賠</dt><dd id="f1-loss">2,400<small>元</small></dd></div>
+      </dl>
+      <figcaption>兩條線中間的距離是每個麵包賠的錢，乘上賣出的個數就是紅色面積。賣得越多，長方形越扁越寬，面積卻一直是 2,400 元，也就是整筆店租。</figcaption>
+    </figure>
+
+    <p>這就是圈題在問的事。題目說生產過程 <span class="t" lang="en">yields economies of scale</span>，意思是平均成本隨產量下降，所以邊際成本一定比平均成本低。這時候 <span class="t" lang="en">charges a price equal to marginal cost</span>，價格就低於平均成本，每賣一個都虧，<span class="t" lang="en">profit will be negative</span>。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Perfect competition that drives the price of a good down to marginal cost would imply losses for those firms because they would not be able to recover the higher costs incurred from producing the initial units of output.<span lang="zh-Hant">完全競爭會把價格壓到邊際成本，這些廠商就會虧損，因為它們收不回生產最初幾單位時付出的較高成本。</span></blockquote>
+      <p>老師在這一句後面註記 (P = MC)。投影片接著說，完全競爭會把這些廠商逼出市場。所以有內部規模經濟的產業不會是完全競爭，能留下來的，是能把價格訂得比邊際成本高的廠商。</p>
+    </div>
+
+    <h3 id="a3"><i>A3</i><span><span class="nb">那廠商怎麼定價：</span><span class="nb">邊際收益等於邊際成本</span></span></h3>
+    <p>能自己決定價格的廠商，課本叫 <span class="t" lang="en">price setter</span>（老師譯作價格訂定者），這種市場叫<strong>不完全競爭</strong>（<span class="t" lang="en">imperfect competition</span>）。自己定價不代表想訂多高就訂多高：價格越高，買的人越少，要多賣就得降價。</p>
+    <p>假設鎮上只有你這一間麵包店。整個產業只有一家廠商，叫<strong>獨占</strong>（<span class="t" lang="en">monopoly</span>）。客人的反應是：價格每降 1 元，一天多賣 10 個；一個賣 84 元的時候完全賣不掉。寫成課本的需求曲線 <i>Q</i> = <i>A</i> − <i>B</i> × <i>P</i>，就是 <i>Q</i> = 840 − 10<i>P</i>。</p>
+    <p>這裡要認識第三個名詞：<strong>邊際收益</strong>（<span class="t" lang="en">marginal revenue</span>，簡寫 MR），意思是再多賣一個，收入會多多少。它比價格低，因為要多賣就得降價，而且是所有麵包一起降。假設現在一天賣 320 個，一個賣 52 元。想多賣 1 個，價格要降到 51.9 元，321 個全部照這個價錢賣：</p>
+
+    <div class="calc">
+      <p class="calc__label">算給你看</p>
+      <ol>
+        <li>多賣的那 1 個，收進來的錢。<code>＋51.9</code></li>
+        <li>原本的 320 個，每個少收 0.1 元。<code>−0.1 × 320 = −32</code></li>
+        <li>收入淨增加的金額，就是邊際收益。<code>51.9 − 32 = <b>19.9</b>，遠低於價格 52</code></li>
+      </ol>
+    </div>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">To sell more, a firm must lower the price of all units, not just the additional ones.<span lang="zh-Hant">要賣得更多，廠商必須調降所有單位的價格，不只是多賣的那幾個。</span></blockquote>
+      <p>所以邊際收益一定比價格低，老師在投影片上標的是 (MR&lt;P)。課本的公式是 MR = <i>P</i> − <i>Q</i>/<i>B</i>：價格，減掉原本的 <i>Q</i> 個一共少收的錢。代進去是 52 − 320/10 = 20。公式算的是產量只增加一點點的情形，所以和上面的 19.9 差了 0.1。</p>
+    </div>
+
+    <p>有了邊際收益，定價只要比兩個數字：多賣一個多收的錢（MR），和多做一個多花的錢（MC）。MR 比 MC 大，多賣這一個會讓利潤增加，應該增產；MR 比 MC 小，多賣這一個倒貼，應該減產。所以<mark>利潤最大的產量，在 MR 等於 MC 的地方</mark>。老師在投影片 Fig. 8-1 旁邊，把獨占廠商的定價寫成三步：</p>
+
+    <ol class="chain wide">
+      <li><b>先找產量</b>MR ＝ MC 的地方，是利潤最大的產量 <i>Q</i><sub>M</sub>。</li>
+      <li><b>再找價格</b>從需求曲線讀出這個產量賣得掉的最高價格 <i>P</i><sub>M</sub>。</li>
+      <li class="is-end"><b>最後看利潤</b><i>P</i><sub>M</sub> 高於平均成本，就有獨占利潤 (<i>P</i><sub>M</sub> − AC) × <i>Q</i><sub>M</sub>。</li>
+    </ol>
+
+    <figure class="fig wide rv" id="fig2">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>2</b></span>
+        <div><h4><span class="nb">利潤最大的產量，</span><span class="nb">在 MR 和 MC 相交的地方</span></h4><p>拉滑桿或在圖上左右拖曳，也可以直接跳到三種定價</p></div>
+      </header>
+      <div class="seg" role="group" aria-label="跳到哪一種定價" id="f2-jump">
+        <button type="button" data-q="320" aria-pressed="true">MR ＝ MC</button>
+        <button type="button" data-q="600" aria-pressed="false">價格 ＝ 平均成本</button>
+        <button type="button" data-q="640" aria-pressed="false">價格 ＝ 邊際成本</button>
+      </div>
+      <div class="plot-host" id="f2-chart"></div>
+      <div class="legend"><span><i class="sw-go"></i>利潤</span><span><i class="sw-stop"></i>虧損</span><span>D 需求</span><span>MR 邊際收益</span><span>AC 平均成本</span><span>MC 邊際成本</span></div>
+      <div class="fig__ctrl">
+        <label for="f2-q">一天賣幾個</label>
+        <input class="rng" id="f2-q" type="range" min="80" max="640" step="20" value="320">
+        <output for="f2-q" id="f2-qo">320<small>個</small></output>
+      </div>
+      <div class="l06-mr" id="f2-bars"></div>
+      <p class="fig__note" id="f2-note"></p>
+      <figcaption>這張圖就是課本的 Fig. 8-1，換成麵包店的數字（為了說明而舉的例子）。長方形的高是價格減平均成本，寬是產量，面積就是利潤。產量在 MR 和 MC 的交點（黃點）時綠色面積最大；拉到價格等於邊際成本，就變成紅色的 2,400 元。</figcaption>
+    </figure>
+
+    <p>麵包店利潤最大時，價格是 52 元，比邊際成本高了 32 元，這段差距叫<strong>加成</strong>（<span class="t" lang="en">markup</span>）。有規模經濟的廠商，價格要有加成，才付得起固定成本。</p>
+    <p>回到圈題的選項。自己定價的廠商，價格一定高於邊際收益，所以 <span class="t" lang="en">price equal to marginal revenue</span> 的兩個選項先刪掉；其中寫 <span class="t" lang="en">maximized</span> 的那個，是把「MR 等於 MC」偷換成「價格等於 MR」。剩下三個都是價格等於 <span class="t" lang="en">marginal cost</span>，利潤只有 <span class="t" lang="en">negative</span> 對。</p>
+
+    <div class="key">
+      <p class="key__label">一句話記住</p>
+      <p>有規模經濟，<span class="t" lang="en">average cost</span> 就比 <span class="t" lang="en">marginal cost</span> 高。價格訂在 <span class="t" lang="en">marginal cost</span>，利潤是 <span class="t" lang="en">negative</span>；要賺最多，看 MR ＝ MC。</p>
+    </div>
+  </section>
+
+  <!-- ═════════ B ═════════ -->
+  <section class="part" id="part-b" data-label="B 周圍的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">B</span>
+      <p class="eyebrow">周圍的相關知識</p>
+      <h2><span class="nb">不能照邊際成本賣之後，</span><span class="nb">市場長什麼樣子</span></h2>
+    </header>
+    <p>既然照邊際成本賣會賠，留下來的就是自己定價的廠商。這種市場有幾種、長期到底賺不賺錢，是老師練習題第 2 題和第 5 題在考的事，也是 Ch8 後面幾關的地基。</p>
+
+    <h3 id="b1"><i>B1</i>不完全競爭有三種</h3>
+    <p>不完全競爭不是只有獨占。這一章出現三種，差別在廠商的家數，以及定價時怎麼看待對手。下表加上完全競爭當對照：</p>
+
+    <div class="tbl wide rv">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col"><span class="sr">市場結構</span></th>
+            <th scope="col">廠商家數</th>
+            <th scope="col">定價時<br class="l06-br">怎麼看對手</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">完全競爭<span lang="en">Perfect <br class="l06-br">competition</span></th><td>很多家，產品都一樣</td><td>不用定價<small>價格由市場決定，被壓到邊際成本</small></td></tr>
+          <tr><th scope="row">獨占<span lang="en">Monopoly</span></th><td>只有一家</td><td>沒有對手<small>價格自己定</small></td></tr>
+          <tr><th scope="row">寡占<span lang="en">Oligopoly</span></th><td>少數幾家</td><td class="amb">互相牽動<small lang="en">interdependent</small></td></tr>
+          <tr class="is-hot"><th scope="row">壟斷性競爭<span lang="en">Monopolistic <br class="l06-br">competition</span></th><td>很多家，可以自由進出，產品各有差異</td><td class="amb">各定各的<small lang="en">independent</small></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>寡占最麻煩。整個產業只有幾家，一家降價會直接搶走別家的客人，別家多半會回應，所以每一家定價前都得先猜對手的反應。寡占廠商的定價政策因此互相牽動（<span class="t" lang="en">interdependent</span>），分析起來很複雜。只有兩家的寡占，老師在投影片上另外寫了一個名字：雙佔（<span class="t" lang="en">duopoly</span>）。</p>
+    <p>Ch8 挑了比較單純的一種來當模型：<strong>壟斷性競爭</strong>（<span class="t" lang="en">monopolistic competition</span>）。老師的投影片把它譯作「獨占性競爭」，和「壟斷性競爭」是同一個詞。名詞解釋要寫中文時，照老師的寫法最保險。這個模型只做兩個假設：</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Monopolistic competition is a simple model of an imperfectly competitive industry that assumes that each firm 1. can differentiate its product from the product of competitors, and 2. takes the prices charged by its rivals as given.<span lang="zh-Hant">壟斷性競爭是不完全競爭產業的一個簡單模型，它假設每家廠商：1. 能讓自己的產品和競爭者的產品有所不同，而且 2. 把對手訂的價格當成給定的。</span></blockquote>
+      <p>第 1 點老師註記「產品差異化」，第 2 點註記「假設敵對廠商價格不變」。產品有差異，每一家對自己的產品就有一點定價能力，像個小小的獨占；把對手的價格當成給定，<mark>定價時就不用互相猜，各定各的</mark>，所以是 <span class="t" lang="en">independent</span>。</p>
+    </div>
+
+    <figure class="fig wide rv" id="fig3">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>3</b></span>
+        <div><h4>每一句在講哪一種市場</h4><p>每一句按一個分類，馬上告訴你對不對</p></div>
+      </header>
+      <div id="f3-sort"></div>
+      <figcaption>分辨的順序：先看是不是自己定價，再看家數，最後看定價要不要猜對手。</figcaption>
+    </figure>
+
+    <h3 id="b2"><i>B2</i><span><span class="nb">有賺頭就有人進來：</span><span class="nb">長期利潤是零</span></span></h3>
+    <p>獨占廠商可以賺到獨占利潤。壟斷性競爭的廠商也自己定價，卻沒辦法一直賺下去，因為這種產業可以自由進入（<span class="t" lang="en">free entry</span>）：只要現有的廠商有賺，就會有新廠商帶著稍微不一樣的產品進來分客人。</p>
+    <p>下面用課本的汽車產業當例子，數字來自課本 Table 8-1 的本國市場，下一關會完整算一次。這個市場一年賣 90 萬輛，每家車廠的固定成本是 7.5 億美元，每輛的邊際成本是 5,000 美元。拉動廠商的家數，看每一家的價格、平均成本和利潤。</p>
+
+    <figure class="fig wide rv" id="fig4">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>4</b></span>
+        <div><h4><span class="nb">有賺就有人進來，</span><span class="nb">直到利潤變成零</span></h4><p>拉滑桿改變產業裡有幾家車廠</p></div>
+      </header>
+      <div class="l06-lot" id="f4-lot" aria-hidden="true"></div>
+      <div id="f4-bars"></div>
+      <div class="fig__ctrl">
+        <label for="f4-n">車廠有幾家</label>
+        <input class="rng" id="f4-n" type="range" min="3" max="10" step="1" value="4">
+        <output for="f4-n" id="f4-no">4<small>家</small></output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>每家一年賣</dt><dd id="f4-q">22.5<small>萬輛</small></dd></div>
+        <div class="stat"><dt>每輛賺或賠</dt><dd id="f4-m">+4,167<small>美元</small></dd></div>
+        <div class="stat stat--hot"><dt>每家一年的利潤</dt><dd id="f4-pi">+9.4<small>億美元</small></dd></div>
+      </dl>
+      <p class="fig__note" id="f4-note"></p>
+      <figcaption>家數越多，每家分到的客人越少，固定成本攤不開，平均成本上升；同時競爭變激烈，價格下降。兩條橫條在 6 家的時候一樣長，都是 10,000 美元，和課本 Table 8-1 的數字一樣。</figcaption>
+    </figure>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Firms have an incentive to enter the industry when price &gt; average cost.<span lang="zh-Hant">價格高於平均成本時，廠商有誘因進入這個產業。</span></blockquote>
+      <blockquote lang="en">Firms have an incentive to exit the industry when price &lt; average cost.<span lang="zh-Hant">價格低於平均成本時，廠商有誘因退出這個產業。</span></blockquote>
+      <p>進進出出到最後，停在價格等於平均成本的地方，每一家的利潤都是零。這就是壟斷性競爭的長期均衡（<span class="t" lang="en">long-run equilibrium</span>）：<mark><span class="t" lang="en">zero economic profits because of free entry</span></mark>。</p>
+    </div>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p>規模經濟不等於長期虧損。照邊際成本賣才會虧。壟斷性競爭的長期均衡是價格等於平均成本，而平均成本比邊際成本高，所以價格還是高於邊際成本，廠商剛好打平。選項如果寫 <span class="t" lang="en">negative economic profits because it has economies of scale</span>，就是把這兩件事混在一起。</p>
+    </div>
+
+    <p>下一關會把壟斷性競爭的模型完整走一遍，看市場變大（例如開放貿易）之後，廠商的家數、產量和價格各自怎麼變。</p>
+  </section>
+
+  <!-- ═════════ C ═════════ -->
+  <section class="part" id="part-c" data-label="C 題目怎麼變">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">C</span>
+      <p class="eyebrow">題目會怎麼變</p>
+      <h2><span class="nb">價格換一個詞，</span><span class="nb">利潤就換一個答案</span></h2>
+    </header>
+    <p>這一題的句子有兩個空格：價格訂在哪裡，利潤會怎樣。老師只要換掉其中一個詞，對錯就跟著變。十二種組合都可以換換看。</p>
+
+    <figure class="fig wide rv morph" id="fig5">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>5</b></span>
+        <div><h4>題目變形器</h4><p>換掉句子裡有底色的兩個詞</p></div>
+      </header>
+      <p class="morph__sent" lang="en">If a firm that uses a production process that yields economies of scale charges a price equal to <b data-out="p">marginal cost</b>, then profit will be <b data-out="pi">negative</b>.</p>
+      <div class="morph__rows">
+        <div class="morph__row">
+          <span>價格等於</span>
+          <div class="seg" role="group" aria-label="價格等於什麼" data-slot="p">
+            <button type="button" data-v="marginal cost" aria-pressed="true" lang="en">marginal cost</button>
+            <button type="button" data-v="average cost" aria-pressed="false" lang="en">average cost</button>
+            <button type="button" data-v="marginal revenue" aria-pressed="false" lang="en">marginal revenue</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>利潤會是</span>
+          <div class="seg" role="group" aria-label="利潤會是什麼" data-slot="pi">
+            <button type="button" data-v="negative" aria-pressed="true" lang="en">negative</button>
+            <button type="button" data-v="zero" aria-pressed="false" lang="en">zero</button>
+            <button type="button" data-v="positive" aria-pressed="false" lang="en">positive</button>
+            <button type="button" data-v="maximized" aria-pressed="false" lang="en">maximized</button>
+          </div>
+        </div>
+      </div>
+      <div class="verdict is-true" aria-live="polite">
+        <span class="verdict__mark" aria-hidden="true">
+          <svg class="i-yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19.5 7"/></svg>
+          <svg class="i-no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6.5 6.5 17.5 17.5M17.5 6.5 6.5 17.5"/></svg>
+        </span>
+        <h5></h5><p></p>
+      </div>
+    </figure>
+
+    <div class="ways wide">
+      <article class="way rv">
+        <p class="way__no">換法 1</p>
+        <h4>換價格</h4>
+        <p>把 <span class="t" lang="en">marginal cost</span> 換成 <span class="t" lang="en">average cost</span>，利潤就從 <span class="t" lang="en">negative</span> 變成 <span class="t" lang="en">zero</span>。價格等於平均成本，收入剛好付清全部成本；價格要高於平均成本才有賺。</p>
+        <p class="src">投影片 Fig. 8-1：P 高於 AC 才有獨占利潤</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 2</p>
+        <h4>換問題</h4>
+        <p>不問訂在某個價格會怎樣，改問利潤最大的條件。答案是 <span class="t" lang="en">marginal revenue equals marginal cost</span>。小心寫成 <span class="t" lang="en">price equals marginal revenue</span> 或 <span class="t" lang="en">price equals marginal cost</span> 的選項。</p>
+        <p class="src">圈題的選項 A、C；投影片 Monopoly: A Brief Review</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 3</p>
+        <h4>換市場</h4>
+        <p>改問不同市場結構的定價。<span class="t" lang="en">Oligopoly</span> 只有少數幾家，定價互相牽動，是 <span class="t" lang="en">interdependent</span>；<span class="t" lang="en">monopolistic competition</span> 把對手的價格當成給定，是 <span class="t" lang="en">independent</span>。</p>
+        <p class="src">老師練習題 Ch8 第 2 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 4</p>
+        <h4>換時間</h4>
+        <p>改問長期。壟斷性競爭可以自由進入，長期是 <span class="t" lang="en">zero economic profits</span>。理由寫「產品有差異所以一直賺」或「有規模經濟所以一直賠」的選項都不對。</p>
+        <p class="src">老師練習題 Ch8 第 5 題</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ D ═════════ -->
+  <section class="part" id="part-d" data-label="D 一頁整理">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">D</span>
+      <p class="eyebrow">一頁整理</p>
+      <h2>考前只看這一頁</h2>
+    </header>
+
+    <div class="sheet rv">
+      <ol>
+        <li>成本函數 <i>C</i> = <i>F</i> + <i>c</i> × <i>Q</i>：<span class="t" lang="en">average cost</span> = <i>F</i>/<i>Q</i> + <i>c</i>，<span class="t" lang="en">marginal cost</span> = <i>c</i>。有規模經濟時，平均成本隨產量下降，而且永遠高於邊際成本。</li>
+        <li>價格等於 <span class="t" lang="en">marginal cost</span>：收入只夠付變動成本，利潤是 −<i>F</i>，也就是 <span class="t" lang="en">negative</span>。所以有內部規模經濟的產業不會是完全競爭。</li>
+        <li>不完全競爭廠商是 <span class="t" lang="en">price setter</span>，要多賣就得全部降價，所以 MR &lt; <i>P</i>。利潤最大在 MR = MC，這時價格高於邊際成本。</li>
+        <li><span class="t" lang="en">Monopoly</span> 一家；<span class="t" lang="en">oligopoly</span> 少數幾家，定價 <span class="t" lang="en">interdependent</span>；<span class="t" lang="en">monopolistic competition</span> 產品有差異、把對手的價格當成給定，定價 <span class="t" lang="en">independent</span>。</li>
+        <li><span class="t" lang="en">Monopolistic competition</span> 可以自由進入：價格高於平均成本有人進來，低於平均成本有人退出，長期價格等於平均成本，<span class="t" lang="en">zero economic profits</span>。</li>
+      </ol>
+    </div>
+
+    <p class="subhead wide">名詞解釋可以這樣寫</p>
+    <div class="terms wide">
+      <article class="term rv">
+        <h4 lang="en">Marginal cost</h4>
+        <p class="term__zh">邊際成本</p>
+        <p>再多生產一單位產出，總成本增加多少。總成本是 <i>C</i> = <i>F</i> + <i>c</i> × <i>Q</i> 時，邊際成本就是固定的 <i>c</i>，而且永遠低於平均成本 <i>F</i>/<i>Q</i> + <i>c</i>。</p>
+        <p class="en" lang="en">The cost of producing an additional unit of output. With total costs C = F + c × Q, marginal cost is the constant c and is always below average cost.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Marginal revenue</h4>
+        <p class="term__zh">邊際收益</p>
+        <p>再多賣一單位，收入增加多少。不完全競爭廠商要多賣，就得把所有單位一起降價，所以邊際收益低於價格。利潤最大的產量在邊際收益等於邊際成本的地方。</p>
+        <p class="en" lang="en">The extra revenue from selling one more unit. It is less than the price because, to sell more, a firm must lower the price of all units. Profit is maximized where marginal revenue equals marginal cost.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Imperfect competition</h4>
+        <p class="term__zh">不完全競爭</p>
+        <p>廠商知道自己能影響產品的價格，是價格訂定者，要賣得更多只能降價。獨占、寡占和壟斷性競爭都屬於這一類。</p>
+        <p class="en" lang="en">Firms are aware that they can influence the prices of their products and that they can sell more only by reducing their price. Each firm is a price setter.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Monopoly</h4>
+        <p class="term__zh">獨占</p>
+        <p>整個產業只有一家廠商。它在邊際收益等於邊際成本的地方決定產量，再從需求曲線決定價格；價格高於平均成本時，就有獨占利潤。</p>
+        <p class="en" lang="en">An industry with only one firm. It maximizes profit where marginal revenue equals marginal cost and earns monopoly profits when price is above average cost.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Oligopoly</h4>
+        <p class="term__zh">寡占</p>
+        <p>整個產業只有少數幾家廠商。每一家定價時都要考慮對手會怎麼回應，所以定價政策互相牽動。</p>
+        <p class="en" lang="en">An industry with only a few firms. Their pricing policies are interdependent: each firm must consider how its rivals will respond.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Monopolistic competition</h4>
+        <p class="term__zh">獨占性競爭（壟斷性競爭）</p>
+        <p>不完全競爭的一種。每家廠商的產品都和對手有差異，並且把對手的價格當成給定，各自定價。產業可以自由進入，所以長期價格等於平均成本，經濟利潤為零。</p>
+        <p class="en" lang="en">An imperfectly competitive industry in which each firm can differentiate its product and takes the prices charged by its rivals as given. Free entry drives economic profits to zero in the long run.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ E ═════════ -->
+  <section class="part" id="part-e" data-label="E 做題">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">E</span>
+      <p class="eyebrow">做題</p>
+      <h2><span class="nb">換你了：</span><span class="nb">1 題圈題，</span><span class="nb">4 題變化題</span></h2>
+    </header>
+
+    <div class="gate" id="gate">
+      <h3>都讀完了嗎</h3>
+      <p><span class="nb">題目是考卷上的英文原文，</span><span class="nb">可以隨時打開中文對照。</span><span class="nb">每答一題，會逐一解釋每個選項。</span></p>
+      <div class="gate__list">
+        <span class="src src--circled">老師圈題 1 題</span>
+        <span class="src">老師練習題 2 題</span>
+        <span class="src">自編變化題 2 題</span>
+      </div>
+      <button class="btn" id="gate-btn" type="button">開始做題<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+
+    <div class="quiz" id="quiz" hidden></div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  內容依據 Krugman, Obstfeld and Melitz《International Economics: Theory and Policy》第 12 版第 8 章，以及老師的上課投影片與練習題。
+</footer>
+
+<script src="js/stops.js"></script>
+<script src="js/site.js"></script>
+<script src="js/figs.js"></script>
+<script src="js/l06.js"></script>
+</body>
+</html>

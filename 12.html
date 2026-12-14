@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-ch="9">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 12 關｜大國關稅的福利：大國課關稅，可能會賺｜國貿通關</title>
+<meta name="description" content="國貿期末 29 題，一題一關。第 12 關：老師圈題 Ch9 第 10 題，大國關稅的福利帳：消費者剩餘、生產者剩餘、貿易條件利得與效率損失。">
+<meta name="theme-color" content="#6D28D9">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('gm29.theme'); } catch (e) {}
+  if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t;
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Big+Shoulders+Stencil+Display:wght@900&family=LXGW+WenKai+TC&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<style>
+/* 第 12 關專用：考卷題目框、英文作答範本 */
+.l12-q { margin: 22px 0; padding: 18px 20px; border-radius: 12px; background: var(--wash); border-left: 4px solid var(--box); }
+.l12-q__label { margin: 0 0 8px; font-size: 13px; font-weight: 700; letter-spacing: .06em; color: var(--steel); }
+.l12-q p[lang="en"] { margin: 0; font-size: 16.5px; line-height: 1.75; }
+.l12-ans { margin: 22px 0; padding: 18px 20px 14px; border-radius: 12px; border: 1.5px dashed var(--mist); }
+.l12-ans__label { margin: 0 0 10px; font-size: 13px; font-weight: 700; letter-spacing: .06em; color: var(--steel); }
+.l12-ans ol { margin: 0; padding-left: 1.4em; }
+.l12-ans li { margin: 0 0 12px; }
+.l12-ans li p { margin: 0; }
+.l12-ans li p[lang="en"] { font-size: 16px; line-height: 1.7; }
+.l12-ans li p + p { margin-top: 4px; font-size: 14.5px; line-height: 1.7; color: var(--steel); }
+</style>
+</head>
+<body data-stop="12">
+
+<div class="bar">
+  <a class="bar__brand" href="index.html"><span class="bar__glyph" aria-hidden="true"></span>國貿通關</a>
+  <div class="bar__where">
+    <span class="bar__stop">12 / 29</span>
+    <span class="bar__part" id="bar-part">大國關稅的福利</span>
+  </div>
+  <button class="bar__theme" id="theme-btn" type="button" aria-label="切換深色或淺色">
+    <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>
+    <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg>
+  </button>
+  <span class="bar__read" aria-hidden="true"></span>
+</div>
+
+<div class="hero-wrap">
+  <header class="boxhero">
+    <div class="boxhero__rail" aria-hidden="true"></div>
+    <div class="boxhero__body">
+      <div class="boxhero__code" aria-hidden="true">CH09·Q10<small>12 / 29</small></div>
+      <div>
+        <p class="boxhero__chips"><span class="chip chip--solid">第 12 關</span><span class="chip chip--line">老師圈題 Ch9 第 10 題</span></p>
+        <h1 style="--h1n:6">大國課關稅，<br>可能會賺</h1>
+        <p class="boxhero__sub">大國關稅的福利<span lang="en">Tariff welfare in a large country</span></p>
+        <dl class="plate">
+          <div><dt>閱讀</dt><dd>14<small>分鐘</small></dd></div>
+          <div><dt>互動圖</dt><dd>5<small>張</small></dd></div>
+          <div><dt>題目</dt><dd>5<small>題</small></dd></div>
+        </dl>
+      </div>
+      <svg class="boxhero__curve" viewBox="0 0 440 290" role="img" aria-label="大國課關稅的供需圖：國內價格從 PW 升到 PT，外國價格降到 PT*。中間的長方形 e 是貿易條件利得，等於 2；兩個三角形 b 和 d 是效率損失，合計 1。福利淨增加 1。">
+        <path class="hc-axis" d="M50 14V250H272"/>
+        <path class="hc-dash" d="M50 122H194M50 154H218M50 186H194"/>
+        <path class="hc-area" d="M122 154 146 122 146 154Z"/>
+        <path class="hc-area" d="M194 122 194 154 218 154Z"/>
+        <path class="hc-area--hot" d="M146 154H194V186H146Z"/>
+        <path class="hc-line" d="M69 224 218 26"/>
+        <path class="hc-line2" d="M122 26 266 218"/>
+        <text class="hc-cap" x="44" y="127" text-anchor="end">P<tspan dy="4">T</tspan></text>
+        <text class="hc-cap" x="44" y="159" text-anchor="end">P<tspan dy="4">W</tspan></text>
+        <text class="hc-cap" x="44" y="191" text-anchor="end">P<tspan dy="4">T</tspan><tspan dy="-4">*</tspan></text>
+        <text class="hc-cap" x="226" y="34">S</text>
+        <text class="hc-cap" x="254" y="240">D</text>
+        <text class="hc-cap" x="139" y="149" text-anchor="middle">b</text>
+        <text class="hc-cap" x="202" y="149" text-anchor="middle">d</text>
+        <text class="hc-mid hc-ink" x="170" y="178" text-anchor="middle">e</text>
+        <g class="hc-pt"><text class="hc-cap" x="282" y="52">TOT gain</text><text x="282" y="88"><tspan class="hc-num">e = 2</tspan></text></g>
+        <g class="hc-pt"><text class="hc-cap" x="282" y="124">efficiency loss</text><text class="hc-mid" x="282" y="154">b + d = 1</text></g>
+        <g class="hc-pt"><text class="hc-cap" x="282" y="196">national welfare</text><text class="hc-big" x="278" y="252">+1</text></g>
+      </svg>
+    </div>
+    <div class="boxhero__rail" aria-hidden="true"></div>
+  </header>
+</div>
+
+<nav class="route" aria-label="這一關的路線">
+  <ol>
+    <li><a href="#part-a" data-part="a"><b>A</b>需要的知識</a></li>
+    <li><a href="#part-b" data-part="b"><b>B</b>周圍的知識</a></li>
+    <li><a href="#part-c" data-part="c"><b>C</b>題目怎麼變</a></li>
+    <li><a href="#part-d" data-part="d"><b>D</b>一頁整理</a></li>
+    <li><a href="#part-e" data-part="e"><b>E</b>做題</a></li>
+  </ol>
+</nav>
+
+<main class="lesson">
+
+  <section class="intro">
+    <p class="lead">上一關的小國課關稅，國內價格漲足整個關稅，外國價格不動。這一關換成大國：大國少買一點，外國的出口價格就被壓下來。這一壓，帳就變了：<mark>大國課關稅，全國的福利有可能上升</mark>。</p>
+    <p>老師圈的這一題問「什麼時候會上升」。要答對，得先會算關稅的帳：消費者、生產者、政府各得失多少，再加起來。這張帳也是 2025 期末考畫圖題考的內容。</p>
+    <div class="takeaway">
+      <h2>讀完這一關，你會</h2>
+      <ul>
+        <li>在供需圖上畫出 <span class="t" lang="en">consumer surplus</span> 和 <span class="t" lang="en">producer surplus</span></li>
+        <li>在課本 Figure 9-9 上說出 a 到 e 各是誰的得失，算出淨效果 e − (b + d)</li>
+        <li>用英文寫出大國關稅的福利分析，並指出 <span class="t" lang="en">production distortion</span>、<span class="t" lang="en">consumption distortion</span>、<span class="t" lang="en">terms of trade gain</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═════════ A ═════════ -->
+  <section class="part" id="part-a" data-label="A 需要的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">A</span>
+      <p class="eyebrow">這題需要的知識</p>
+      <h2><span class="nb">先學會算帳，</span><span class="nb">再看大國多出來的那一塊</span></h2>
+    </header>
+
+    <h3 id="a1"><i>A1</i><span><span class="nb">消費者剩餘和生產者剩餘：</span><span class="nb">買賣雙方各賺多少</span></span></h3>
+    <p>先看一個為了說明而舉的例子。一杯珍奶賣 50 元，小明願意付 80 元，小華最多付 60 元，小美剛好 50 元。三人都買了，分別覺得賺到 30、10、0 元，加起來 40 元。這個「願意付的最高價格，減掉實際付的價格」就叫<strong>消費者剩餘</strong>（<span class="t" lang="en">consumer surplus</span>，簡寫 CS）。老師在投影片上寫的公式就是：消費者剩餘 ＝ 願意支付之最高價格 − 實際支付價格。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Consumer surplus measures the amount that consumers gain from purchases by computing the difference in the price actually paid from the maximum price they would be willing to pay for each unit consumed.<span lang="zh-Hant">消費者剩餘衡量消費者從購買中得到多少好處：對每一單位，計算他們願意付的最高價格和實際付的價格之間的差距。</span></blockquote>
+    </div>
+
+    <p>賣方也一樣。三家店最低要 20、35、50 元才肯賣，市價 50 元時，分別多賺 30、15、0 元。這個「實際收到的價格，減掉最低願意賣的價格」叫<strong>生產者剩餘</strong>（<span class="t" lang="en">producer surplus</span>，簡寫 PS）。</p>
+    <p>買家和賣家很多時，排起來就是需求曲線和供給曲線。所以在圖上，<strong>消費者剩餘</strong>是需求曲線以下、價格線以上的面積；<strong>生產者剩餘</strong>是價格線以下、供給曲線以上的面積。</p>
+    <p>下面這個國家要進口這項商品。拉動價格，看兩塊面積怎麼變。</p>
+
+    <figure class="fig wide rv" id="fig1">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>1</b></span>
+        <div><h4><span class="nb">價格一漲，</span><span class="nb">消費者剩餘變小、</span><span class="nb">生產者剩餘變大</span></h4><p>拉滑桿，或直接在圖上上下拖曳</p></div>
+      </header>
+      <div id="f1-chart"></div>
+      <div class="legend"><span><i class="sw-box"></i>消費者剩餘 CS</span><span><i class="sw-mist"></i>生產者剩餘 PS</span></div>
+      <div class="fig__ctrl">
+        <label for="f1-p">國內價格</label>
+        <input class="rng" id="f1-p" type="range" min="1" max="5" step="0.5" value="3">
+        <output for="f1-p" id="f1-po">3</output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt><i class="sw-box"></i>消費者剩餘</dt><dd id="f1-cs">24.5</dd></div>
+        <div class="stat"><dt><i class="sw-var"></i>生產者剩餘</dt><dd id="f1-ps">4.5</dd></div>
+        <div class="stat"><dt>進口量</dt><dd id="f1-m">4</dd></div>
+        <div class="stat stat--hot"><dt>兩者合計</dt><dd id="f1-sum">29</dd></div>
+      </dl>
+      <figcaption>為了說明而舉的例子：需求 P = 10 − Q，供給 P = Q。價格越高，消費者剩餘越小、生產者剩餘越大、進口越少。價格到 5 時國內自己就夠用。</figcaption>
+    </figure>
+
+    <p>記住：價格上漲時，消費者剩餘減少、生產者剩餘增加，而且消費者少掉的比較多。價格從 3 漲到 4，消費者剩餘少了 6.5（24.5 → 18），生產者剩餘只多了 3.5（4.5 → 8）。</p>
+
+    <h3 id="a2"><i>A2</i><span><span class="nb">關稅的帳：</span><span class="nb">五塊面積一塊一塊看</span></span></h3>
+    <p>大國課了每單位 <i>t</i> 的關稅（<span class="t" lang="en">tariff</span>），國內價格從世界價格 <i>P</i><sub>W</sub> 漲到 <i>P</i><sub>T</sub>，國內多做、少買，進口變少。大國少買了，外國出口商只好降價，外國價格降到 <i>P</i><sub>T</sub>*，兩國價格剛好差一個關稅：<i>P</i><sub>T</sub> − <i>P</i><sub>T</sub>* = <i>t</i>。</p>
+    <p>課本 Figure 9-9 把得失畫成五塊面積 a 到 e，代號和 2025 期末考的圖完全一樣。一步一步看：</p>
+
+    <figure class="fig wide rv steps" id="fig2">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>2</b></span>
+        <div><h4><span class="nb">課本 Figure 9-9：</span><span class="nb">誰失去、誰得到</span></h4><p>按「下一步」，面積會一塊一塊出現</p></div>
+      </header>
+      <div id="f2-chart"></div>
+      <div class="legend"><span><i class="sw-box"></i>a 生產者得到</span><span><i class="sw-stop"></i>b、d 效率損失</span><span><i class="sw-buoy"></i>c 國內消費者付的關稅</span><span><i class="sw-go"></i>e 外國付的關稅</span></div>
+      <ol class="steps__list">
+        <li><b>自由貿易</b>價格是 P<sub>W</sub>。國內生產 S<sup>1</sup>、消費 D<sup>1</sup>，缺口靠進口。</li>
+        <li><b>課關稅</b>國內價格漲到 P<sub>T</sub>，外國價格降到 P<sub>T</sub>*。進口縮小成 Q<sub>T</sub> = D<sup>2</sup> − S<sup>2</sup>。</li>
+        <li><b>消費者失去 a + b + c + d</b>兩條價格線之間、需求曲線左邊的整條梯形。</li>
+        <li><b>生產者得到 a</b>國內生產者賣得更貴。a 是從消費者轉過去的。</li>
+        <li><b>政府收到 c + e</b>關稅乘上進口量。c 是國內價格漲上去的部分，由國內消費者付；e 是外國價格降下來的部分，等於由外國付。</li>
+        <li><b>淨效果 e − (b + d)</b>a、c 在國內換口袋。沒人拿到的 b、d 是效率損失；e 是從外國拿到的。</li>
+      </ol>
+      <div class="steps__nav"><button type="button" data-dir="-1">上一步</button><span class="steps__count">1 / 6</span><button type="button" data-dir="1">下一步</button></div>
+      <p class="fig__note" id="f2-note"></p>
+      <figcaption>為了說明而舉的例子：圖 1 的市場，世界價格 3，關稅 2，兩國價格各分攤一半（P<sub>T</sub> = 4，P<sub>T</sub>* = 2）。</figcaption>
+    </figure>
+
+    <p>把三筆帳加起來，就是這一章最重要的一條式子：</p>
+    <div class="formula">
+      <b>全國福利的變化 ＝ <em>生產者 a</em> ＋ <em>政府 (c + e)</em> − <em>消費者 (a + b + c + d)</em> ＝ e − (b + d)</b>
+      <span lang="en">change in welfare = e − (b + d)</span>
+    </div>
+
+    <div class="calc">
+      <p class="calc__label">算給你看</p>
+      <ol>
+        <li>數量。<code>S<sup>1</sup> = 3，S<sup>2</sup> = 4，D<sup>2</sup> = 6，D<sup>1</sup> = 7，進口 4 → <b>2</b></code></li>
+        <li>五塊面積。<code>a = 1 × (3 + 4) ÷ 2 = 3.5，b = 1 × 1 ÷ 2 = 0.5，c = 1 × 2 = 2，d = 0.5，e = 1 × 2 = 2</code></li>
+        <li>三方的帳。<code>消費者 −(3.5 + 0.5 + 2 + 0.5) = −6.5，生產者 +3.5，政府 +(2 + 2) = +4</code></li>
+        <li>加起來。<code>−6.5 + 3.5 + 4 = <b>+1</b>，也就是 e − (b + d) = 2 − 1</code></li>
+      </ol>
+    </div>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Change in welfare due to the tariff is e - (b + d).<span lang="zh-Hant">關稅造成的福利變化是 e −（b + d）。</span></blockquote>
+    </div>
+
+    <h3 id="a3"><i>A3</i><span><span class="nb">e 是大國才有的那一塊：</span><span class="nb">貿易條件利得</span></span></h3>
+    <p>e 在 <i>P</i><sub>W</sub> 以下、<i>P</i><sub>T</sub>* 以上，寬度是課稅後的進口量。以前每進口一單位要付給外國 <i>P</i><sub>W</sub>，現在外國只拿到 <i>P</i><sub>T</sub>*，<mark>每一單位進口都便宜了，省下來的錢乘上進口量，就是 e</mark>。進口品變便宜，就是<strong>貿易條件</strong>（<span class="t" lang="en">terms of trade</span>）改善，所以 e 叫<strong>貿易條件利得</strong>（<span class="t" lang="en">terms of trade gain</span>，簡寫 TOT gain）。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">The rectangle e represents the terms of trade gain.<span lang="zh-Hant">長方形 e 代表貿易條件利得。</span></blockquote>
+    </div>
+
+    <p>小國呢？小國買得太少，壓不動世界價格，<i>P</i><sub>T</sub>* 就等於 <i>P</i><sub>W</sub>，e 的高度是 0。老師在 Figure 9-10 小國那張圖旁邊寫的就是：「沒有 e (TOT gain)」。</p>
+
+    <div class="quick" data-right="c">
+      <p class="quick__label">先猜猜看</p>
+      <p class="quick__q">小國課關稅，全國福利會怎樣？</p>
+      <div class="quick__opts"><button type="button" data-k="a">一定上升</button><button type="button" data-k="b">不一定</button><button type="button" data-k="c">一定下降</button></div>
+      <p class="quick__why" hidden>小國沒有 e，淨效果只剩 −(b + d)。只要有進口、有關稅，兩個三角形就大於 0，福利一定下降。</p>
+    </div>
+
+    <p>下面這張圖可以切換小國和大國：小國的國內價格漲足整個關稅，大國只漲一半（為了說明而設定的比例）。拉關稅，看「整體福利」那一條。</p>
+
+    <figure class="fig wide rv" id="fig3">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>3</b></span>
+        <div><h4><span class="nb">小國一定虧，</span><span class="nb">大國關稅不太高時會賺</span></h4><p>切換小國和大國，拉動關稅；下面的按鈕可以只看某一筆帳</p></div>
+      </header>
+      <div class="seg" role="group" aria-label="國家大小" id="f3-size">
+        <button type="button" data-v="small" aria-pressed="false">小國</button>
+        <button type="button" data-v="large" aria-pressed="true">大國</button>
+      </div>
+      <div class="split">
+        <div class="plot-host" id="f3-chart"></div>
+        <div id="f3-bars"></div>
+      </div>
+      <div class="legend"><span><i class="sw-box"></i>a 轉給生產者</span><span><i class="sw-stop"></i>b、d 效率損失</span><span><i class="sw-buoy"></i>c 關稅收入（國內付）</span><span><i class="sw-go"></i>e 貿易條件利得</span></div>
+      <div class="fig__ctrl"><label for="f3-t">每單位關稅</label><input class="rng" id="f3-t" type="range" min="0" max="4" step="0.5" value="2"><output for="f3-t" id="f3-to">2</output></div>
+      <div class="seg" role="group" aria-label="看哪一塊" id="f3-hi" style="margin-top:12px">
+        <button type="button" data-v="" aria-pressed="true">全部</button>
+        <button type="button" data-v="abcd" aria-pressed="false">消費者失去</button>
+        <button type="button" data-v="a" aria-pressed="false">生產者得到</button>
+        <button type="button" data-v="ce" aria-pressed="false">政府收到</button>
+        <button type="button" data-v="bde" aria-pressed="false">淨效果</button>
+      </div>
+      <p class="fig__note" id="f3-note"></p>
+      <figcaption>同一個市場。小國沒有綠色的 e，整體福利永遠是負的。大國在關稅 0.5 到 2.5 之間福利是正的；關稅再高，紅色三角形長得比 e 快，福利變負。</figcaption>
+    </figure>
+
+    <p>所以大國的結果是「不一定」，投影片也寫出了判斷的條件：</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">For a "large" country, whose imports and exports affect world prices, the welfare effect of a tariff is ambiguous.<span lang="zh-Hant">對於進出口會影響世界價格的「大國」，關稅對福利的影響是不確定的。</span></blockquote>
+      <blockquote lang="en">If the terms of trade gain exceed the efficiency loss, then national welfare will increase under a tariff, at the expense of foreign countries.<span lang="zh-Hant">如果貿易條件利得大於效率損失，課關稅會讓本國福利增加，代價由外國承擔。</span></blockquote>
+      <p>對回圈題：題目的 <span class="t" lang="en">terms of the trade rectangle</span> 就是 e，要它大於的是 b 加 d，也就是 <span class="t" lang="en">production distortion effect plus consumption distortion effect</span>。</p>
+    </div>
+
+    <aside class="tag">
+      <p class="tag__label">白話說</p>
+      <p>大國課關稅像大客戶殺價：殺到的錢是 e，但也因此少買、多做了不划算的量，那是 b 和 d。殺得適度會賺，殺過頭就虧。</p>
+    </aside>
+
+    <div class="key">
+      <p class="key__label">一句話記住</p>
+      <p>淨效果 ＝ e − (b + d)。大國的 <span class="t" lang="en">terms of trade gain</span> 大於 <span class="t" lang="en">production + consumption distortion</span> 時福利上升；小國沒有 e，福利一定下降。</p>
+    </div>
+  </section>
+
+  <!-- ═════════ B ═════════ -->
+  <section class="part" id="part-b" data-label="B 周圍的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">B</span>
+      <p class="eyebrow">周圍的相關知識</p>
+      <h2><span class="nb">錯的選項、</span><span class="nb">隔壁的政策、</span><span class="nb">反方向的問題</span></h2>
+    </header>
+    <p>這一題的錯誤選項不是亂寫的，每一個都對應到一個真的觀念。把它們也弄懂，題目換個方向問就不會被騙。</p>
+
+    <h3 id="b1"><i>B1</i><span><span class="nb">b 和 d 為什麼是損失，</span><span class="nb">a 和 c 為什麼不是</span></span></h3>
+    <p>兩個三角形各有名字，考卷上會用英文問：</p>
+    <ul class="dots">
+      <li><strong>b：生產扭曲</strong>（<span class="t" lang="en">production distortion</span>）。從 S<sup>1</sup> 到 S<sup>2</sup> 這幾單位，本來用 <i>P</i><sub>W</sub> 就買得到，關稅卻讓國內廠商用更高的成本自己做，多花的就是 b。</li>
+      <li><strong>d：消費扭曲</strong>（<span class="t" lang="en">consumption distortion</span>）。從 D<sup>2</sup> 到 D<sup>1</sup> 這幾單位，消費者願意付的錢高於 <i>P</i><sub>W</sub>，現在因為價格太高不買了，少掉的好處就是 d。</li>
+    </ul>
+    <p>兩者合起來叫<strong>效率損失</strong>（<span class="t" lang="en">efficiency loss</span>）。它們的共同點是：<mark>消費者失去了，卻沒有任何人拿到</mark>。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">The triangles b and d represent the efficiency loss.<span lang="zh-Hant">三角形 b 和 d 代表效率損失。</span></blockquote>
+      <blockquote lang="en">The tariff distorts production and consumption decisions: producers produce too much and consumers consume too little.<span lang="zh-Hant">關稅扭曲了生產和消費的決策：生產者生產太多，消費者消費太少。</span></blockquote>
+    </div>
+
+    <p>a 和 c 不一樣：a 轉給生產者，c 轉給政府，都還在國內，算全國福利時抵銷了。所以圈題的錯誤選項 B、C、D（<span class="t" lang="en">protective</span>、<span class="t" lang="en">revenue</span>、<span class="t" lang="en">consumption</span>、<span class="t" lang="en">redistribution effect</span>）是別本教科書的分法，投影片沒有用；三個組合都含 <span class="t" lang="en">revenue</span>（c + e，本身含 e）或 <span class="t" lang="en">redistribution</span>（a），都不是要和 e 比的淨損失。選項 E 就是 e 本身。</p>
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p>「政府收入大於效率損失，福利就上升」是錯的：收入 c + e 裡的 c 本來就是消費者的錢。拿 e 去比整個消費者損失 a + b + c + d 也不對，那樣忘了 a 和 c 留在國內。只能拿 e 比 b + d。</p>
+    </div>
+
+    <h3 id="b2"><i>B2</i><span><span class="nb">關稅和配額：</span><span class="nb">差在政府有沒有收到錢</span></span></h3>
+        <p>關稅對三方的方向：消費者剩餘減少、生產者剩餘增加、政府收入增加（練習題第 5 題只問前兩個）。<strong>進口配額</strong>（<span class="t" lang="en">import quota</span>）直接限制進口數量，國內價格一樣會漲，消費者、生產者的帳都一樣。差別只在 c 那一塊：政府收不到稅，這塊錢歸拿到進口許可的人，叫<strong>配額租</strong>（<span class="t" lang="en">quota rents</span>）。</p>
+
+    <div class="tbl wide rv"><table>
+      <thead><tr><th scope="col"><span class="sr">政策</span></th><th scope="col">國內價格<span lang="en">Domestic price</span></th><th scope="col">生產者剩餘<span lang="en">Producer surplus</span></th><th scope="col">消費者剩餘<span lang="en">Consumer surplus</span></th><th scope="col">政府收入<span lang="en">Government revenue</span></th></tr></thead>
+      <tbody>
+        <tr class="is-hot"><th scope="row">關稅<span lang="en">Tariff</span></th><td class="up">上漲</td><td class="up">增加</td><td class="down">減少</td><td class="up">增加<small>c + e</small></td></tr>
+        <tr><th scope="row">進口配額<span lang="en">Import quota</span></th><td class="up">上漲</td><td class="up">增加</td><td class="down">減少</td><td class="flat">沒有<small>變成配額租</small></td></tr>
+      </tbody>
+    </table></div>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">When a quota instead of a tariff is used to restrict imports, the government receives no revenue.<span lang="zh-Hant">用配額而不是關稅來限制進口時，政府收不到任何收入。</span></blockquote>
+    </div>
+    <p>所以練習題第 11 題問兩者的重要差別，答案是關稅 <span class="t" lang="en">generate tax revenue for the government</span>。漲價、幫國內生產者是共同點。自願出口設限（VER）的那塊錢則跑到外國，第 15 關會講。</p>
+
+    <h3 id="b3"><i>B3</i><span><span class="nb">反過來：</span><span class="nb">從不貿易走到自由貿易</span></span></h3>
+    <p>關稅把價格往上推。反過來，進口國從不貿易（<span class="t" lang="en">autarky</span>）開放成自由貿易（<span class="t" lang="en">free trade</span>），價格就降到世界價格。用圖 1 的數字：</p>
+    <div class="calc">
+      <p class="calc__label">算給你看</p>
+      <ol>
+        <li>不貿易時，國內價格是兩條線的交點。<code>P = 5，CS = 5 × 5 ÷ 2 = 12.5，PS = 12.5</code></li>
+        <li>自由貿易，價格降到世界價格。<code>P = 3，CS = 7 × 7 ÷ 2 = 24.5，PS = 3 × 3 ÷ 2 = 4.5</code></li>
+        <li>加起來。<code>CS +12，PS −8，全國 <b>+4</b></code></li>
+      </ol>
+    </div>
+    <p>價格下跌，<mark>消費者多得到的比生產者失去的多</mark>，全國福利上升。在圖 1 把價格從 5 拉到 3，「兩者合計」從 25 變成 29。</p>
+    <p>練習題第 15 題多了一個條件：國內只有一家廠商（<span class="t" lang="en">the only domestic producer</span>）。不貿易時它是獨占者，價格訂在 <i>P</i><sub>M</sub>（課本附錄 Figure 9A-1）。開放後它只要比 <i>P</i><sub>W</sub> 貴，消費者就改買進口品，只能接受世界價格。方向完全一樣：價格下跌、生產者剩餘減少、消費者剩餘增加、全國福利增加。</p>
+  </section>
+
+  <!-- ═════════ C ═════════ -->
+  <section class="part" id="part-c" data-label="C 題目怎麼變">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">C</span>
+      <p class="eyebrow">題目會怎麼變</p>
+      <h2><span class="nb">選擇題換詞，</span><span class="nb">畫圖題要你自己寫</span></h2>
+    </header>
+    <p>2025 期末考用畫圖題考這一關，佔 10%，考卷附的圖就是課本 Figure 9-9，代號和圖 2 一樣：</p>
+
+    <div class="l12-q">
+      <p class="l12-q__label">2025 期末考 畫圖第 2 題（10%）</p>
+      <p lang="en">Please use the following graph to explain how the import tariff may affect consumer surplus, producer surplus, and total surplus in a large country. Also, point out the areas representing consumption distortion, production distortion, and TOT gain.</p>
+    </div>
+
+    <p>下面是可以照著寫的範本。記住結構：先講價格，再講三方，最後加總、點名面積、下結論。</p>
+
+    <div class="l12-ans">
+      <p class="l12-ans__label">作答範本（自己寫的，供參考）</p>
+      <ol>
+        <li><p lang="en">The tariff raises the domestic price from P<sub>W</sub> to P<sub>T</sub>. Because Home is a large country, it also lowers the foreign export price from P<sub>W</sub> to P<sub>T</sub>*, and P<sub>T</sub> − P<sub>T</sub>* = t.</p></li>
+        <li><p lang="en">Consumer surplus falls by a + b + c + d.</p></li>
+        <li><p lang="en">Producer surplus rises by a.</p></li>
+        <li><p lang="en">The government collects tariff revenue c + e (= t × Q<sub>T</sub>).</p></li>
+        <li><p lang="en">Total surplus changes by (a) + (c + e) − (a + b + c + d) = e − (b + d).</p></li>
+        <li><p lang="en">Area b is the production distortion, area d is the consumption distortion (together, the efficiency loss), and area e is the terms of trade (TOT) gain.</p></li>
+        <li><p lang="en">If e &gt; b + d, total surplus rises; if e &lt; b + d, it falls. So the welfare effect of a tariff in a large country is ambiguous.</p><p>題目用 <span class="t" lang="en">may affect</span>，就是要你寫出「不一定」和判斷的條件。</p></li>
+      </ol>
+    </div>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p>題目要求附圖。照考卷的圖畫一次，五塊面積寫上代號，b、d、e 再寫上英文名字。代號要和考卷一致，不要自己重新命名。</p>
+    </div>
+
+    <p>先練習把面積和名字配起來。每一句說的是哪一塊？</p>
+
+    <figure class="fig wide rv" id="fig4">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>4</b></span>
+        <div><h4><span class="nb">每個英文說法，</span><span class="nb">都對到一塊面積</span></h4><p>每一句選一個代號，選完會告訴你對錯和原因</p></div>
+      </header>
+      <div id="f4"></div>
+      <figcaption>代號照課本 Figure 9-9，也就是 2025 期末考畫圖第 2 題附的那張圖。</figcaption>
+    </figure>
+
+    <p>選擇題則是在句子裡換詞。圈題的句子有三個地方可以換，每一種組合都會告訴你對不對、錯在哪。</p>
+
+    <figure class="fig wide rv morph" id="fig5">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>5</b></span>
+        <div><h4>題目變形器</h4><p>換掉句子裡標色的三個詞</p></div>
+      </header>
+      <p class="morph__sent" lang="en">For a <b data-out="size">large</b> country, a tariff increases national welfare if the <b data-out="gain">TOT gain</b> exceeds the <b data-out="loss">efficiency loss</b>.</p>
+      <div class="morph__rows">
+        <div class="morph__row">
+          <span>國家大小</span>
+          <div class="seg" role="group" aria-label="國家大小" data-slot="size">
+            <button type="button" data-v="large" aria-pressed="true" lang="en">large</button>
+            <button type="button" data-v="small" aria-pressed="false" lang="en">small</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>拿什麼比</span>
+          <div class="seg" role="group" aria-label="拿什麼比" data-slot="gain">
+            <button type="button" data-v="TOT gain" aria-pressed="true" lang="en">TOT gain (e)</button>
+            <button type="button" data-v="tariff revenue" aria-pressed="false" lang="en">tariff revenue (c + e)</button>
+            <button type="button" data-v="producer gain" aria-pressed="false" lang="en">producer gain (a)</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>跟什麼比</span>
+          <div class="seg" role="group" aria-label="跟什麼比" data-slot="loss">
+            <button type="button" data-v="efficiency loss" aria-pressed="true" lang="en">efficiency loss (b + d)</button>
+            <button type="button" data-v="consumer loss" aria-pressed="false" lang="en">consumer loss (a + b + c + d)</button>
+          </div>
+        </div>
+      </div>
+      <div class="verdict is-true" aria-live="polite">
+        <span class="verdict__mark" aria-hidden="true">
+          <svg class="i-yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19.5 7"/></svg>
+          <svg class="i-no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6.5 6.5 17.5 17.5M17.5 6.5 6.5 17.5"/></svg>
+        </span>
+        <h5></h5><p></p>
+      </div>
+    </figure>
+
+    <div class="ways wide">
+      <article class="way rv">
+        <p class="way__no">換法 1</p>
+        <h4>換主角</h4>
+        <p><span class="t" lang="en">Large</span> 換成 <span class="t" lang="en">small</span>：沒有 e，淨效果只剩 −(b + d)，福利一定下降。</p>
+        <p class="src">老師圈題 Ch9 第 7 題（第 11 關）、投影片 Figure 9-10 的老師註記</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 2</p>
+        <h4>換政策</h4>
+        <p>關稅換成進口配額：價格、CS、PS 方向都一樣，但配額 <span class="t" lang="en">have no effect on government revenue</span>，c 變成配額租。</p>
+        <p class="src">老師練習題 Ch9 第 11 題、第 13 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 3</p>
+        <h4>換方向</h4>
+        <p>從 <span class="t" lang="en">autarky</span> 到 <span class="t" lang="en">free trade</span>，進口國價格下跌：<span class="t" lang="en">decrease; decrease; increase; increase</span>。</p>
+        <p class="src">老師練習題 Ch9 第 15 題</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ D ═════════ -->
+  <section class="part" id="part-d" data-label="D 一頁整理">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">D</span>
+      <p class="eyebrow">一頁整理</p>
+      <h2>考前只看這一頁</h2>
+    </header>
+
+    <div class="sheet rv">
+      <ol>
+        <li>關稅讓進口國的國內價格上漲：<span class="t" lang="en">consumer surplus</span> 減少 a + b + c + d，<span class="t" lang="en">producer surplus</span> 增加 a，政府收入增加 c + e。</li>
+        <li>淨效果 ＝ e − (b + d)。b 是 <span class="t" lang="en">production distortion</span>，d 是 <span class="t" lang="en">consumption distortion</span>，合稱 <span class="t" lang="en">efficiency loss</span>；e 是 <span class="t" lang="en">terms of trade gain</span>。</li>
+        <li>大國會壓低外國價格（P<sub>T</sub>* &lt; P<sub>W</sub>），所以有 e，福利 <span class="t" lang="en">ambiguous</span>：e &gt; b + d 時上升。小國沒有 e，福利一定下降。</li>
+        <li>關稅有政府收入，配額沒有（變成 <span class="t" lang="en">quota rents</span>）。進口國從 <span class="t" lang="en">autarky</span> 到 <span class="t" lang="en">free trade</span>：價格、PS 下降，CS、福利上升。</li>
+      </ol>
+    </div>
+
+    <p class="subhead wide">名詞解釋可以這樣寫</p>
+    <div class="terms wide">
+      <article class="term rv">
+        <h4 lang="en">Consumer surplus</h4>
+        <p class="term__zh">消費者剩餘</p>
+        <p>每一單位願意付的最高價格減掉實際價格，全部加起來。圖上是需求曲線以下、價格線以上的面積。</p>
+        <p class="en" lang="en">The difference between the maximum price consumers are willing to pay and the price they actually pay, summed over all units consumed.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Producer surplus</h4>
+        <p class="term__zh">生產者剩餘</p>
+        <p>實際收到的價格減掉每一單位最低願意賣的價格，全部加起來。圖上是價格線以下、供給曲線以上的面積。</p>
+        <p class="en" lang="en">The difference between the price producers receive and the minimum price at which they would be willing to sell, summed over all units sold.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Terms of trade gain</h4>
+        <p class="term__zh">貿易條件利得</p>
+        <p>大國課關稅壓低外國出口價格，進口品變便宜，省下的錢是長方形 e。小國沒有。</p>
+        <p class="en" lang="en">The gain a large country gets when its tariff lowers the foreign export price, so it buys its imports more cheaply; rectangle e, equal to (P<sub>W</sub> − P<sub>T</sub>*) times imports.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Production distortion</h4>
+        <p class="term__zh">生產扭曲</p>
+        <p>國內廠商用高於世界價格的成本多生產，多花的是三角形 b。</p>
+        <p class="en" lang="en">The loss (triangle b) from producers producing too much at a cost above the world price because of the tariff.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Consumption distortion</h4>
+        <p class="term__zh">消費扭曲</p>
+        <p>價格變高，消費者少買了原本值得買的量，少掉的好處是三角形 d。</p>
+        <p class="en" lang="en">The loss (triangle d) from consumers consuming too little because the tariff raises the price.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ E ═════════ -->
+  <section class="part" id="part-e" data-label="E 做題">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">E</span>
+      <p class="eyebrow">做題</p>
+      <h2><span class="nb">換你了：</span><span class="nb">1 題圈題，</span><span class="nb">4 題變化題</span></h2>
+    </header>
+
+    <div class="gate" id="gate">
+      <h3>都讀完了嗎</h3>
+      <p><span class="nb">題目是考卷上的英文原文，</span><span class="nb">可以隨時打開中文對照。</span><span class="nb">每答一題，會逐一解釋每個選項。</span></p>
+      <div class="gate__list">
+        <span class="src src--circled">老師圈題 1 題</span>
+        <span class="src">老師練習題 3 題</span>
+        <span class="src">自編變化題 1 題</span>
+      </div>
+      <button class="btn" id="gate-btn" type="button">開始做題<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+
+    <div class="quiz" id="quiz" hidden></div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  內容依據 Krugman, Obstfeld and Melitz《International Economics: Theory and Policy》第 12 版第 9 章（含附錄），以及老師的上課投影片、練習題與 2025 期末考。
+</footer>
+
+<script src="js/stops.js"></script>
+<script src="js/site.js"></script>
+<script src="js/figs.js"></script>
+<script src="js/l12.js"></script>
+</body>
+</html>

@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-ch="12">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 26 關｜技術外溢與外部性：知識被白用，社會卻賺到｜國貿通關</title>
+<meta name="description" content="國貿期末 29 題，一題一關。第 26 關：老師圈題 Ch12 第 4 題，技術外溢與外部性。">
+<meta name="theme-color" content="#3D4F66">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('gm29.theme'); } catch (e) {}
+  if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t;
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Big+Shoulders+Stencil+Display:wght@900&family=LXGW+WenKai+TC&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body data-stop="26">
+
+<div class="bar">
+  <a class="bar__brand" href="index.html"><span class="bar__glyph" aria-hidden="true"></span>國貿通關</a>
+  <div class="bar__where">
+    <span class="bar__stop">26 / 29</span>
+    <span class="bar__part" id="bar-part">技術外溢與外部性</span>
+  </div>
+  <button class="bar__theme" id="theme-btn" type="button" aria-label="切換深色或淺色">
+    <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>
+    <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg>
+  </button>
+  <span class="bar__read" aria-hidden="true"></span>
+</div>
+
+<div class="hero-wrap">
+  <header class="boxhero">
+    <div class="boxhero__rail" aria-hidden="true"></div>
+    <div class="boxhero__body">
+      <div class="boxhero__code" aria-hidden="true">CH12·Q04<small>26 / 29</small></div>
+      <div>
+        <p class="boxhero__chips"><span class="chip chip--solid">第 26 關</span><span class="chip chip--line">老師圈題 Ch12 第 4 題</span></p>
+        <h1 style="--h1n:6">知識被白用，<br>社會卻賺到</h1>
+        <p class="boxhero__sub">技術外溢與外部性<span lang="en">Technology and externalities</span></p>
+        <dl class="plate">
+          <div><dt>閱讀</dt><dd>13<small>分鐘</small></dd></div>
+          <div><dt>互動圖</dt><dd>5<small>張</small></dd></div>
+          <div><dt>題目</dt><dd>5<small>題</small></dd></div>
+        </dl>
+      </div>
+      <svg class="boxhero__curve" viewBox="0 0 440 290" role="img" aria-label="兩根長條。左邊是公司自己拿到的好處 80，叫 private benefit。右邊是社會一共得到的 130，叫 social benefit，比左邊多出來的 50 是別人免費用到的。">
+        <path class="hc-axis" d="M24 250H420"/>
+        <rect class="hc-box" x="44" y="150" width="112" height="100"/>
+        <rect class="hc-box" x="204" y="150" width="112" height="100"/>
+        <path class="hc-dash" d="M156 150H204"/>
+        <text class="hc-mid" x="100" y="208" text-anchor="middle">PRIVATE</text>
+        <text class="hc-mid" x="260" y="208" text-anchor="middle">SOCIAL</text>
+        <text class="hc-cap" x="100" y="274" text-anchor="middle">公司自己拿到</text>
+        <text class="hc-cap" x="260" y="274" text-anchor="middle">社會一共得到</text>
+        <g class="hc-pt"><text class="hc-num" x="100" y="138" text-anchor="middle">80</text></g>
+        <g class="hc-pt"><rect class="hc-box--hot" x="204" y="88" width="112" height="62"/><text class="hc-mid hc-ink" x="260" y="127" text-anchor="middle">+50</text></g>
+        <g class="hc-pt"><text class="hc-num" x="260" y="76" text-anchor="middle">130</text></g>
+        <g class="hc-pt"><path class="hc-arrow" d="M372 119H326M336 111l-10 8 10 8"/><text class="hc-cap" x="330" y="150">別人免費用到</text></g>
+      </svg>
+    </div>
+    <div class="boxhero__rail" aria-hidden="true"></div>
+  </header>
+</div>
+
+<nav class="route" aria-label="這一關的路線">
+  <ol>
+    <li><a href="#part-a" data-part="a"><b>A</b>需要的知識</a></li>
+    <li><a href="#part-b" data-part="b"><b>B</b>周圍的知識</a></li>
+    <li><a href="#part-c" data-part="c"><b>C</b>題目怎麼變</a></li>
+    <li><a href="#part-d" data-part="d"><b>D</b>一頁整理</a></li>
+    <li><a href="#part-e" data-part="e"><b>E</b>做題</a></li>
+  </ol>
+</nav>
+
+<main class="lesson">
+
+  <section class="intro">
+    <p class="lead">前面五關（Ch11）問的是開發中國家要不要保護自己的產業。Ch12 換了一批爭論，第一個是：政府該不該主動出手，用補貼扶植某些產業，尤其是高科技。這種主張叫<strong>積極的貿易政策</strong>（<span class="t" lang="en">activist trade policy</span>）。</p>
+    <p>它有兩個理由，都建立在「市場自己做不好」上。第一個是這一關的主題：公司創造出來的知識，會被別人免費拿去用。第二個留給下一關。老師圈的這一題，問的是知識被白用的產業有什麼特徵。五個選項只用了 <span class="t" lang="en">social</span>、<span class="t" lang="en">private</span>、<span class="t" lang="en">benefits</span>、<span class="t" lang="en">costs</span> 四個字排列組合。先把這四個字弄懂，最後再做題。</p>
+    <div class="takeaway">
+      <h2>讀完這一關，你會</h2>
+      <ul>
+        <li>分得出 <span class="t" lang="en">private benefit</span> 和 <span class="t" lang="en">social benefit</span>，知道知識被白用時是哪一個比較大</li>
+        <li>看到 <span class="t" lang="en">externality</span>、<span class="t" lang="en">appropriability problem</span>、<span class="t" lang="en">marginal social benefit</span>，知道它們之間的關係</li>
+        <li>題目改問政府該怎麼做、美國實際怎麼做，或把 <span class="t" lang="en">benefits</span> 換成 <span class="t" lang="en">costs</span>，都答得出來</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═════════ A ═════════ -->
+  <section class="part" id="part-a" data-label="A 需要的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">A</span>
+      <p class="eyebrow">這題需要的知識</p>
+      <h2><span class="nb">先看好處落在誰身上，</span><span class="nb">再比誰大誰小</span></h2>
+    </header>
+
+    <h3 id="a1"><i>A1</i><span><span class="nb">研發的好處，</span><span class="nb">不會全部留在自己手上</span></span></h3>
+    <p>想像一家做晶片的公司，叫它甲公司。甲考慮花 100 萬元研發一種新製程。研發成功以後，甲自己可以多賺 80 萬元。</p>
+    <p>事情不會停在甲身上。同業把甲的產品買回去研究，甲的工程師跳槽到別家，新的做法慢慢在業界傳開。這些公司沒有付錢給甲，卻因為學到東西，合起來多賺了 50 萬元。</p>
+    <p>所以同一筆研發，可以算出兩個數字：</p>
+    <ul class="dots">
+      <li><strong>私人利益</strong>（<span class="t" lang="en">private benefit</span>）：做這件事的人自己拿到的好處。甲拿到 80 萬元。</li>
+      <li><strong>社會利益</strong>（<span class="t" lang="en">social benefit</span>）：整個社會拿到的好處，甲拿到的和別人拿到的都算。80 加 50，一共 130 萬元。</li>
+    </ul>
+    <div class="formula">
+      <b>社會利益 ＝ <em>私人利益</em> ＋ <em>別人免費得到的好處</em></b>
+      <span lang="en">social benefit = private benefit + benefit to others</span>
+    </div>
+    <p>下面的圖可以自己動手。拉動「別家免費多賺」的金額，看兩個數字差多少，也看甲最後會不會做這個研發。</p>
+
+    <figure class="fig wide rv" id="fig1">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>1</b></span>
+        <div><h4><span class="nb">別人白用得越多，</span><span class="nb">社會利益比私人利益多越多</span></h4><p>拉滑桿，改變別家公司免費多賺的金額</p></div>
+      </header>
+      <div id="f1-bars"></div>
+      <div class="fig__ctrl">
+        <label for="f1-s">別家免費多賺</label>
+        <input class="rng" id="f1-s" type="range" min="0" max="80" step="10" value="50">
+        <output for="f1-s" id="f1-so">50<small>萬元</small></output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>私人利益</dt><dd>80<small>萬元</small></dd></div>
+        <div class="stat stat--hot"><dt>社會利益</dt><dd id="f1-soc">130<small>萬元</small></dd></div>
+        <div class="stat"><dt>甲算自己的帳</dt><dd>−20<small>萬元</small></dd></div>
+        <div class="stat"><dt>替整個社會算</dt><dd id="f1-net">+30<small>萬元</small></dd></div>
+      </dl>
+      <p class="fig__note" id="f1-note"></p>
+      <figcaption>甲只看自己拿到的 80 萬元，比 100 萬元的成本少，所以不做。把別家多賺的也算進來，只要超過 20 萬元，這個研發對社會就是划算的。數字是為了說明而舉的例子。</figcaption>
+    </figure>
+
+    <aside class="tag">
+      <p class="tag__label">白話說</p>
+      <p>錢是甲一個人付的，好處卻是大家一起分。甲算自己的帳是賠 20 萬，替整個社會算卻是賺 30 萬。</p>
+    </aside>
+
+    <h3 id="a2"><i>A2</i><span><span class="nb">好處流到別人身上，</span><span class="nb">叫外部性</span></span></h3>
+    <p>像這樣，<mark>一件事的好處或成本，落到做這件事的人以外的其他人身上</mark>，就叫<strong>外部性</strong>（<span class="t" lang="en">externality</span>）。落到別人身上的是好處，叫<strong>正的外部性</strong>（<span class="t" lang="en">positive externality</span>）。丟到別人身上的是成本，叫<strong>負的外部性</strong>（<span class="t" lang="en">negative externality</span>），最常見的例子是污染。</p>
+    <p>知識特別容易外溢，因為它很難鎖起來。甲沒辦法把研發的好處全部留給自己。課本給這件事一個專門的名字：<span class="t" lang="en">appropriability problem</span>。<span class="t" lang="en">appropriate</span> 當動詞是「據為己有」，所以這個詞的意思是「好處沒辦法全部據為己有」。老師把它翻成「可專有性」的問題。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Firms that invest in new technology generally create knowledge that other firms can use without paying for it: an appropriability problem.<span lang="zh-Hant">投資新技術的廠商，通常會創造出別的廠商不用付錢就能使用的知識：這就是可專有性的問題。</span></blockquote>
+      <blockquote lang="en">An appropriability problem is an example of an externality: benefits or costs that accrue to parties other than the one that generates it.<span lang="zh-Hant">可專有性的問題是外部性的一個例子。外部性是指利益或成本落在製造它的人以外的其他人身上。</span></blockquote>
+      <p>圈題的題幹 <span class="t" lang="en">generating knowledge that other firms can use without paying for it</span>，幾乎就是第一句的翻版。看到 <span class="t" lang="en">without paying for it</span>，就知道在講正的外部性。</p>
+    </div>
+
+    <div class="quick" data-right="b">
+      <p class="quick__label">先猜猜看</p>
+      <p class="quick__q">工廠把廢水排進河裡，下游漁民的收入減少，工廠沒有賠錢給漁民。這是哪一種情況？</p>
+      <div class="quick__opts"><button type="button" data-k="a">好處落到別人身上</button><button type="button" data-k="b">成本丟到別人身上</button><button type="button" data-k="c">兩種都不是</button></div>
+      <p class="quick__why" hidden>這是負的外部性。工廠自己付的成本，比社會實際承擔的少。圈題裡把 <span lang="en">benefits</span> 換成 <span lang="en">costs</span> 的選項，講的就是這種情況。</p>
+    </div>
+
+    <p>現在回到圈題的四個字。<span class="t" lang="en">private</span> 是做這件事的廠商自己，<span class="t" lang="en">social</span> 是整個社會；<span class="t" lang="en">benefits</span> 是好處，<span class="t" lang="en">costs</span> 是成本。知識被別人免費拿去用，多出來的是好處，而且是社會那一邊比較多。所以這種產業的特徵是 <span class="t" lang="en">social benefits that exceed private benefits</span>。</p>
+
+    <h3 id="a3"><i>A3</i><span><span class="nb">公司只看自己拿到的，</span><span class="nb">所以做得太少</span></span></h3>
+    <p>社會利益比私人利益大，聽起來是好事。麻煩出在誰做決定：要不要研發是公司決定的，而公司只看自己拿得到的那一份。</p>
+    <p>把例子放大一點。假設甲手上有很多研發案可以做，從最賺的排到最不賺的：第 1 件替甲多賺 95 萬元，之後每一件少 10 萬元。每做一件，成本都是 40 萬元。甲會一件一件做下去，直到下一件替自己多賺的錢比成本少為止。第 6 件多賺 45 萬元，還划算；第 7 件只多賺 35 萬元，不划算。所以甲做 6 件。</p>
+    <p>「再多做一件所增加的」，經濟學叫<strong>邊際</strong>（<span class="t" lang="en">marginal</span>）。再多做一件替整個社會增加的好處，就是<strong>邊際社會利益</strong>（<span class="t" lang="en">marginal social benefit</span>）。它等於甲自己多賺的，加上別人免費多賺的。</p>
+
+    <figure class="fig wide rv" id="fig2">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>2</b></span>
+        <div><h4><span class="nb">外溢越大，</span><span class="nb">公司做的量離社會想要的越遠</span></h4><p>拉滑桿，改變每件研發案讓別家免費多賺的金額</p></div>
+      </header>
+      <div class="plot-host" id="f2-chart"></div>
+      <div class="legend">
+        <span><i class="sw-l"></i>私人：甲自己多賺的</span>
+        <span><i class="sw-l sw-l--go"></i>社會：再加上別家免費多賺的</span>
+        <span><i class="sw-l sw-l--hull"></i>每件的成本</span>
+        <span><i class="sw-stop"></i>沒做而少掉的好處</span>
+      </div>
+      <div class="fig__ctrl">
+        <label for="f2-e">每件讓別家免費多賺</label>
+        <input class="rng" id="f2-e" type="range" min="0" max="40" step="10" value="30">
+        <output for="f2-e" id="f2-eo">30<small>萬元</small></output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>甲自己會做</dt><dd>6<small>件</small></dd></div>
+        <div class="stat"><dt>社會希望做</dt><dd id="f2-qs">9<small>件</small></dd></div>
+        <div class="stat stat--hot"><dt>少做了</dt><dd id="f2-gap">3<small>件</small></dd></div>
+        <div class="stat"><dt>社會少賺</dt><dd id="f2-loss">45<small>萬元</small></dd></div>
+      </dl>
+      <figcaption>甲做到第 6 件就停，因為再做下去，自己多賺的比 40 萬元的成本少。對社會來說，在「社會」那條線碰到成本線之前，每一件都還划算。紅色三角形就是這幾件沒做所少掉的好處。把外溢拉到 0，兩條線重疊，甲做的量剛好就是社會要的量。數字是為了說明而舉的例子。</figcaption>
+    </figure>
+
+    <p>拿第 7 件來算。外溢是 30 萬元的時候，第 7 件只替甲多賺 35 萬元，比 40 萬元的成本少，甲不做。可是它還會讓別家免費多賺 30 萬元，對社會的好處一共 65 萬元，比成本多 25 萬元。第 8 件和第 9 件也一樣，對社會還划算，各多 15 萬元和 5 萬元，甲卻不做。三件加起來是 45 萬元，就是圖上紅色三角形的面積。</p>
+    <p>這就是外部性麻煩的地方：<mark>公司照自己的利益做決定，研發的量會比社會想要的少</mark>。少掉的那幾件，對社會明明是划算的。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">An externality implies that the marginal social benefit of investment is not represented by producer surplus.<span lang="zh-Hant">有外部性，就表示投資的邊際社會利益沒有被生產者剩餘反映出來。</span></blockquote>
+      <p>生產者剩餘（第 12 關）只算得到廠商自己賺的。別人免費得到的好處不在裡面，所以只看生產者剩餘，會低估研發對社會的價值。</p>
+    </div>
+
+    <div class="key">
+      <p class="key__label">一句話記住</p>
+      <p>別人不用付錢就用得到的知識，是正的外部性：<span class="t" lang="en">social benefits exceed private benefits</span>。公司只看 <span class="t" lang="en">private</span> 的那一份，所以研發做得太少。</p>
+    </div>
+  </section>
+
+  <!-- ═════════ B ═════════ -->
+  <section class="part" id="part-b" data-label="B 周圍的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">B</span>
+      <p class="eyebrow">周圍的相關知識</p>
+      <h2><span class="nb">其他選項在講什麼，</span><span class="nb">政府又該怎麼做</span></h2>
+    </header>
+    <p>這一題的錯誤選項不是亂寫的，其中一個還是另一種外部性的正確描述。把它們弄懂，再往下看「所以政府該怎麼辦」，題目換個方向問就不會被騙。</p>
+
+    <h3 id="b1"><i>B1</i>四個字排出來的其他選項</h3>
+    <p>圈題另外四個選項，各自在說什麼：</p>
+    <ul class="dots">
+      <li><span class="t" lang="en">social costs that exceed private costs</span>：成本有一部分丟給別人，是負的外部性。句子本身沒有錯，只是它描述的是污染，不是知識外溢。</li>
+      <li><span class="t" lang="en">private benefits that exceed social benefits</span>：大小關係反了。社會利益已經包含私人利益，再加上別人免費得到的，只會更大。</li>
+      <li><span class="t" lang="en">social costs that exceed social benefits</span>：這是在說整件事對社會不划算，根本不該做。題目沒有這個意思。</li>
+      <li><span class="t" lang="en">social benefits that undermine private benefits</span>：<span class="t" lang="en">undermine</span> 是破壞。題目要的是兩者誰大誰小，這句沒有回答。</li>
+    </ul>
+    <p>最需要分清楚的是第一個。正的和負的外部性，英文只差在 <span class="t" lang="en">benefits</span> 和 <span class="t" lang="en">costs</span>，結果卻完全相反：</p>
+
+    <div class="cmp wide rv">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col"><span class="sr">比較項目</span></th>
+            <th scope="col"><span lang="en">Positive externality</span>正的外部性</th>
+            <th scope="col"><span lang="en">Negative externality</span>負的外部性</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">落到別人身上的</th><td>好處</td><td>成本</td></tr>
+          <tr><th scope="row">英文怎麼寫</th><td><span class="t" lang="en">social benefits exceed private benefits</span></td><td><span class="t" lang="en">social costs exceed private costs</span></td></tr>
+          <tr><th scope="row">例子</th><td>研發出來的知識被同業學走</td><td>工廠的污染由附近的人承受</td></tr>
+          <tr><th scope="row">市場自己決定的結果</th><td>做得太少</td><td>做得太多</td></tr>
+          <tr><th scope="row">對症的做法</th><td>補貼，讓廠商拿到的好處變多</td><td>讓廠商負擔那筆成本，例如課稅</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <figure class="fig wide rv" id="fig3">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>3</b></span>
+        <div><h4><span class="nb">好處流出去是正的，</span><span class="nb">成本丟出去是負的</span></h4><p>每一句屬於哪一種，按下去就知道</p></div>
+      </header>
+      <div id="f3"></div>
+      <figcaption>判斷只有兩步。先看有沒有好處或成本落到別人身上，再看對方有沒有付錢或拿到賠償。沒有落到別人身上，或者對方有付錢，就不算外部性。三句英文取自第 10 章和第 12 章的投影片，略有刪節。</figcaption>
+    </figure>
+
+    <h3 id="b2"><i>B2</i><span><span class="nb">政府該怎麼做：</span><span class="nb">補貼，而且金額要剛好</span></span></h3>
+    <p>問題既然是「公司自己拿到的比社會得到的少，所以做太少」，解法就是把差額補給它。政府每件研發案補貼多少，公司自己拿到的就多多少，它就願意多做幾件。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Governments may want to actively encourage investment in technology when externalities in new technologies create a high marginal social benefit.<span lang="zh-Hant">當新技術的外部性帶來很高的邊際社會利益時，政府可能會想主動鼓勵技術方面的投資。</span></blockquote>
+    </div>
+
+    <p>老師的練習題第 5 題問的就是這個。題幹說高科技產業 <span class="t" lang="en">cannot fully appropriate the commercial benefits</span>（沒辦法把商業利益全部據為己有），這正是 A2 的可專有性問題。要讓全國的實質所得最大，政府應該 <span class="t" lang="en">subsidize</span>。其他選項錯在這裡：</p>
+    <ul class="dots">
+      <li><span class="t" lang="en">tax</span>、<span class="t" lang="en">discourage</span>：方向相反。研發已經太少，課稅或抑制只會更少。</li>
+      <li><span class="t" lang="en">protect</span>：用關稅或配額擋住進口。問題出在「創造知識」這件事做得太少，保護整個產業沒有直接對準它，還會讓消費者付更高的價格。第 18 關講過，市場失靈最好用直接對準問題來源的國內政策處理。</li>
+      <li><span class="t" lang="en">outsource</span>：把生產交給別的廠商做，和外部性無關。</li>
+    </ul>
+
+    <p>補貼要補多少才剛好？回到圖 2 的甲公司：每件研發案的成本是 40 萬元，沒有補貼時甲做 6 件。下面這張圖畫的是，政府每件補貼一筆錢之後，社會比完全不補貼多賺多少。</p>
+
+    <figure class="fig wide rv" id="fig4">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>4</b></span>
+        <div><h4><span class="nb">補貼剛好等於外溢，</span><span class="nb">社會賺最多</span></h4><p>先選真正的外溢有多大，再拉補貼的金額</p></div>
+      </header>
+      <div class="seg" role="group" aria-label="每件研發案真正的外溢" id="f4-e">
+        <button type="button" data-v="10" aria-pressed="false">外溢 10 萬元</button>
+        <button type="button" data-v="30" aria-pressed="true">外溢 30 萬元</button>
+        <button type="button" data-v="50" aria-pressed="false">外溢 50 萬元</button>
+      </div>
+      <div class="plot-host" id="f4-chart"></div>
+      <div class="legend">
+        <span><i class="sw-l"></i>你選的外溢</span>
+        <span><i class="sw-l sw-l--dash"></i>另外兩種外溢</span>
+        <span><i class="sw-buoy"></i>最高點：補貼等於外溢</span>
+        <span><i class="sw-stop2"></i>比不補貼還差</span>
+      </div>
+      <div class="fig__ctrl">
+        <label for="f4-s">政府每件補貼</label>
+        <input class="rng" id="f4-s" type="range" min="0" max="60" step="10" value="10">
+        <output for="f4-s" id="f4-so">10<small>萬元</small></output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>甲會做</dt><dd id="f4-q">7<small>件</small></dd></div>
+        <div class="stat"><dt>社會希望做</dt><dd id="f4-qs">9<small>件</small></dd></div>
+        <div class="stat stat--hot"><dt>社會比不補貼多賺</dt><dd id="f4-w">+25<small>萬元</small></dd></div>
+      </dl>
+      <p class="fig__note" id="f4-note"></p>
+      <figcaption>每一條曲線的最高點，都在「補貼等於外溢」的地方。補得比外溢少，研發還是太少。補得比外溢多，公司會去做連社會都不划算的案子，補過頭甚至比不補貼還差。補貼的錢是納稅人交給公司的，對整個社會不增不減，所以圖上只算多做的研發帶來的好處減掉成本。數字是為了說明而舉的例子。</figcaption>
+    </figure>
+
+    <p>圖 4 假設政府知道外溢有多大。現實裡，這個數字很難量。投影片把它列為補貼高科技之前要考慮的事：</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">It is difficult to determine the quantitative importance that externalities have on the economy.<span lang="zh-Hant">外部性對經濟在數量上有多重要，很難判斷。</span></blockquote>
+      <blockquote lang="en">Therefore, it is difficult to say how much to subsidize activities that create externalities.<span lang="zh-Hant">所以也很難說，創造外部性的活動該補貼多少。</span></blockquote>
+    </div>
+
+    <h3 id="b3"><i>B3</i><span><span class="nb">補貼的是「研發」，</span><span class="nb">不是「高科技」這塊招牌</span></span></h3>
+    <p>投影片另外提醒了三件事。第一件：政府有沒有能力補到對的活動（<span class="t" lang="en">the right activity</span>）。<mark>外部性來自「產生知識」這個活動，不是來自「高科技」這個產業分類</mark>。</p>
+    <ul class="dots">
+      <li>高科技公司做的事，很多和產生知識無關。補貼它買設備、請非技術人員，通常不會多出新技術。</li>
+      <li>知識和創新，也會出現在一般不被歸類為高科技的產業。老師在這裡舉的例子是基礎科學：物理、化學。</li>
+    </ul>
+    <p>第二件就是美國實際的做法，也是老師練習題第 1 題的答案：</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Instead of subsidizing specific industries, the U.S. subsidizes research and development through the tax code.<span lang="zh-Hant">美國不補貼特定的產業，而是透過稅法補貼研究與發展。</span></blockquote>
+      <blockquote lang="en">Research and development expenses can be deducted from corporate taxable income.<span lang="zh-Hant">研究與發展的支出，可以從公司的應稅所得中扣除。</span></blockquote>
+      <p>練習題把 <span class="t" lang="en">tax code</span> 寫成 <span class="t" lang="en">tax legislation</span>，意思一樣。老師在這一頁旁邊寫了「扣抵」和「獎勵研發條例」。</p>
+    </div>
+
+    <div class="calc">
+      <p class="calc__label">算給你看：扣除怎麼變成補貼</p>
+      <ol>
+        <li>假設公司今年賺 1,000 萬元，稅率 20%，沒有做研發。<code>要繳的稅 = 1,000 × 20% = <b>200</b></code></li>
+        <li>如果花 100 萬元做研發，這筆支出可以從應稅所得中扣除。<code>要繳的稅 = (1,000 − 100) × 20% = <b>180</b></code></li>
+        <li>稅少了 20 萬元，等於這 100 萬元的研發，政府替公司出了 20 萬元。<code>公司實際負擔 = 100 − 20 = <b>80</b></code></li>
+      </ol>
+    </div>
+    <p>稅率和金額是為了說明而舉的例子。重點是做法：政府不挑產業，只認「研發支出」這個活動，哪一行做研發都適用。所以練習題第 1 題裡，講關稅（<span class="t" lang="en">tariffs</span>）、直接補貼（<span class="t" lang="en">direct subsidies</span>）、補助款（<span class="t" lang="en">grant</span>）的選項都不對。</p>
+
+    <p>第三件：外部性不會乖乖留在國內，老師在這一點旁邊寫了 <span class="t" lang="en">spillover</span>（外溢）。回到圖 1：研發成本 100 萬元，甲自己賺 80 萬元，別家免費多賺 50 萬元。如果這 50 萬元裡只有 10 萬元落在國內的公司，其餘 40 萬元被外國公司賺走，從這個國家的角度看，好處只有 80 加 10，一共 90 萬元，比成本還少。出錢補貼的是本國，好處卻大半流到國外，這個國家就不想補貼了。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">No individual country has an incentive to subsidize industries if all countries could take advantage of the externalities generated in a country.<span lang="zh-Hant">如果一國產生的外部性，所有國家都能利用，就沒有哪一個國家有誘因去補貼產業。</span></blockquote>
+    </div>
+
+    <p>這一關的觀念，前後好幾關都會碰到：</p>
+    <ul class="dots">
+      <li>第 3 關的 <span class="t" lang="en">knowledge spillovers</span>（知識外溢）：同行聚在一起，知識在彼此之間免費流動，講的是同一件事。</li>
+      <li>第 18 關把 <span class="t" lang="en">positive externality</span> 和 <span class="t" lang="en">negative externality</span> 列為市場失靈的兩種類型。2025 期末考第 3 題的選項裡也有這兩個詞。</li>
+      <li>第 22 關：開發中國家保護幼稚產業的理由之一，也是 <span class="t" lang="en">appropriability</span>。</li>
+      <li>下一關是積極貿易政策的第二個理由：只有少數幾家大廠的產業裡，用補貼替本國廠商搶利潤。</li>
+    </ul>
+  </section>
+
+  <!-- ═════════ C ═════════ -->
+  <section class="part" id="part-c" data-label="C 題目怎麼變">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">C</span>
+      <p class="eyebrow">題目會怎麼變</p>
+      <h2><span class="nb">老師換個問法，</span><span class="nb">你要知道什麼</span></h2>
+    </header>
+    <p>這一題的句子有三個地方可以動：產業製造出來的是知識還是污染，比較大的是 <span class="t" lang="en">social</span> 還是 <span class="t" lang="en">private</span>，比的是 <span class="t" lang="en">benefits</span> 還是 <span class="t" lang="en">costs</span>。先自己換換看。每一種組合，下面都會告訴你這句話對不對，錯的話錯在哪裡。</p>
+
+    <figure class="fig wide rv morph" id="fig5">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>5</b></span>
+        <div><h4>題目變形器</h4><p>換掉句子裡的詞，一共八種組合</p></div>
+      </header>
+      <p class="morph__sent" lang="en">If firms in an industry are generating <b data-out="thing">knowledge</b> <span id="f5-clause">that other firms can use without paying for it</span>, this industry is characterized by <b data-out="big">social</b> <b data-out="what">benefits</b> that exceed <b id="f5-small">private</b> <b id="f5-what2">benefits</b>.</p>
+      <div class="morph__rows">
+        <div class="morph__row">
+          <span>製造了什麼</span>
+          <div class="seg" role="group" aria-label="產業製造了什麼" data-slot="thing">
+            <button type="button" data-v="knowledge" aria-pressed="true" lang="en">knowledge</button>
+            <button type="button" data-v="pollution" aria-pressed="false" lang="en">pollution</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>誰比較大</span>
+          <div class="seg" role="group" aria-label="誰比較大" data-slot="big">
+            <button type="button" data-v="social" aria-pressed="true" lang="en">social</button>
+            <button type="button" data-v="private" aria-pressed="false" lang="en">private</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>比的是什麼</span>
+          <div class="seg" role="group" aria-label="比的是什麼" data-slot="what">
+            <button type="button" data-v="benefits" aria-pressed="true" lang="en">benefits</button>
+            <button type="button" data-v="costs" aria-pressed="false" lang="en">costs</button>
+          </div>
+        </div>
+      </div>
+      <div class="verdict is-true" aria-live="polite">
+        <span class="verdict__mark" aria-hidden="true">
+          <svg class="i-yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19.5 7"/></svg>
+          <svg class="i-no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6.5 6.5 17.5 17.5M17.5 6.5 6.5 17.5"/></svg>
+        </span>
+        <h5></h5><p></p>
+      </div>
+    </figure>
+
+    <div class="ways wide">
+      <article class="way rv">
+        <p class="way__no">換法 1</p>
+        <h4>換問題：政府該怎麼做</h4>
+        <p>題幹先說高科技產業 <span class="t" lang="en">cannot fully appropriate</span> 自己發明的商業利益，再問政府要怎麼做，全國的實質所得才會最大。正的外部性讓研發太少，答案是 <span class="t" lang="en">subsidize</span>。<span class="t" lang="en">tax</span> 方向相反，<span class="t" lang="en">protect</span> 沒有對準問題。</p>
+        <p class="src">老師練習題 Ch12 第 5 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 2</p>
+        <h4>換問題：美國怎麼做</h4>
+        <p>題幹只有 <span class="t" lang="en">The United States</span> 三個字，選項是五種支持研發的方式。投影片的說法是透過稅法：研發支出可以從應稅所得扣除。看到 <span class="t" lang="en">tax legislation</span> 就選它。</p>
+        <p class="src">老師練習題 Ch12 第 1 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 3</p>
+        <h4>換方向：好處換成成本</h4>
+        <p>把題幹換成污染這類「成本由別人承受」的情況，答案就從 <span class="t" lang="en">social benefits exceed private benefits</span> 變成 <span class="t" lang="en">social costs exceed private costs</span>。兩句都是對的句子，要看題幹配哪一句。</p>
+        <p class="src">圈題的選項 A</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 4</p>
+        <h4>換說法：同一個情況的四種說法</h4>
+        <p><span class="t" lang="en">externality</span>、<span class="t" lang="en">appropriability problem</span>、<span class="t" lang="en">cannot fully appropriate</span>、<span class="t" lang="en">knowledge that other firms can use without paying for it</span>，講的都是好處落到別人身上。題目用哪一個，答法都一樣。要注意 appropriability problem 是正的外部性的一種；externality 這個字本身也包含成本那一邊（例如污染）。</p>
+        <p class="src">圈題與老師練習題 Ch12 第 5 題的題幹</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ D ═════════ -->
+  <section class="part" id="part-d" data-label="D 一頁整理">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">D</span>
+      <p class="eyebrow">一頁整理</p>
+      <h2>考前只看這一頁</h2>
+    </header>
+
+    <div class="sheet rv">
+      <ol>
+        <li>別人不用付錢就用得到公司創造的知識，叫 <span class="t" lang="en">appropriability problem</span>，是 <span class="t" lang="en">externality</span> 的一種。</li>
+        <li><span class="t" lang="en">Social benefit</span> 等於 <span class="t" lang="en">private benefit</span> 加上別人免費得到的好處。知識外溢時，<span class="t" lang="en">social benefits exceed private benefits</span>。</li>
+        <li>公司只看 <span class="t" lang="en">private benefit</span>，研發做得比社會想要的少，所以政府有理由 <span class="t" lang="en">subsidize</span>。不是 <span class="t" lang="en">tax</span>，也不是 <span class="t" lang="en">protect</span>。</li>
+        <li>把 <span class="t" lang="en">benefits</span> 換成 <span class="t" lang="en">costs</span>：<span class="t" lang="en">social costs exceed private costs</span> 是負的外部性，例如污染。</li>
+        <li>美國不補貼特定產業，而是 <span class="t" lang="en">through the tax code</span> 補貼研發。外部性多大很難量，所以該補多少很難說；外部性還會跨國，單一國家未必想補。</li>
+      </ol>
+    </div>
+
+    <p class="subhead wide">名詞解釋可以這樣寫</p>
+    <div class="terms wide">
+      <article class="term rv">
+        <h4 lang="en">Externality</h4>
+        <p class="term__zh">外部性</p>
+        <p>一件事的利益或成本，落到做這件事的人以外的其他人身上，而且對方沒有付錢或拿到賠償。</p>
+        <p class="en" lang="en">Benefits or costs of an activity that accrue to parties other than the one that generates them.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Appropriability problem</h4>
+        <p class="term__zh">可專有性問題</p>
+        <p>廠商投資新技術所創造的知識，別的廠商不用付錢就能使用，所以廠商拿不到自己創造的全部好處。它是外部性的一種，會讓研發做得太少。</p>
+        <p class="en" lang="en">Firms that invest in new technology create knowledge that other firms can use without paying for it, so they cannot capture all the benefits of their investment.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Marginal social benefit</h4>
+        <p class="term__zh">邊際社會利益</p>
+        <p>多做一單位，整個社會多得到的好處。有正的外部性時，它比廠商自己多得到的還多，生產者剩餘反映不出來。</p>
+        <p class="en" lang="en">The additional benefit to society from one more unit of an activity. With an externality, it is not represented by producer surplus.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Positive externality</h4>
+        <p class="term__zh">正的外部性</p>
+        <p>私人生產替社會帶來好處，但廠商沒辦法從這些好處完全獲利，例如研發出來的知識被同業學走。社會利益大於私人利益，市場上會做得太少。</p>
+        <p class="en" lang="en">Private production creates benefits for society from which private firms cannot fully profit, so social benefits exceed private benefits.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Negative externality</h4>
+        <p class="term__zh">負的外部性</p>
+        <p>私人生產替社會帶來成本，但廠商沒有全額負擔，例如污染。社會成本大於私人成本，市場上會做得太多。</p>
+        <p class="en" lang="en">Private production creates costs for society that private firms do not fully pay, so social costs exceed private costs.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Activist trade policy</h4>
+        <p class="term__zh">積極的貿易政策</p>
+        <p>政府主動用補貼扶植出口產業的政策。支持它的理由都建立在市場失靈上：外部性，以及不完全競爭下的超額利潤。</p>
+        <p class="en" lang="en">Government policies that actively support export industries through subsidies. Arguments for them assume a market failure, such as an externality.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ E ═════════ -->
+  <section class="part" id="part-e" data-label="E 做題">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">E</span>
+      <p class="eyebrow">做題</p>
+      <h2><span class="nb">換你了：</span><span class="nb">1 題圈題，</span><span class="nb">4 題變化題</span></h2>
+    </header>
+
+    <div class="gate" id="gate">
+      <h3>都讀完了嗎</h3>
+      <p><span class="nb">題目是考卷上的英文原文，</span><span class="nb">可以隨時打開中文對照。</span><span class="nb">每答一題，會逐一解釋每個選項。</span></p>
+      <div class="gate__list">
+        <span class="src src--circled">老師圈題 1 題</span>
+        <span class="src">老師練習題 2 題</span>
+        <span class="src">自編變化題 2 題</span>
+      </div>
+      <button class="btn" id="gate-btn" type="button">開始做題<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+
+    <div class="quiz" id="quiz" hidden></div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  內容依據 Krugman, Obstfeld and Melitz《International Economics: Theory and Policy》第 12 版第 12 章，以及老師的上課投影片與練習題。
+</footer>
+
+<script src="js/stops.js"></script>
+<script src="js/site.js"></script>
+<script src="js/figs.js"></script>
+<script src="js/l26.js"></script>
+</body>
+</html>

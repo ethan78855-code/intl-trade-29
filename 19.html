@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-ch="10">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 19 關｜集體行動問題：受害的人多，卻沒人出聲｜國貿通關</title>
+<meta name="description" content="國貿期末 29 題，一題一關。第 19 關：老師圈題 Ch10 第 10 題，集體行動問題、中位選民定理與受保護的產業。">
+<meta name="theme-color" content="#BE185D">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('gm29.theme'); } catch (e) {}
+  if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t;
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Big+Shoulders+Stencil+Display:wght@900&family=LXGW+WenKai+TC&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<style>
+/* 第 19 關專用 */
+.l19-cards { margin-top: 16px; }
+.l19-cards .card p.l19-sub { margin-top: 2px; font-size: 14px; color: var(--steel); line-height: 1.6; }
+.l19-bars { margin-top: 16px; }
+.l19-btnrow { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.l19-btn { padding: 8px 18px; border: 0; border-radius: 99px; background: var(--wash); box-shadow: inset 0 0 0 1.5px var(--line); color: var(--ink, inherit); font-size: 15px; font-weight: 700; line-height: 1.6; }
+.l19-btn:hover { box-shadow: inset 0 0 0 1.5px var(--box); }
+/* 變形器的選項很長（lack of political involvement…），手機上要能換行 */
+#fig5 .morph__sent b { white-space: normal; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+</style>
+</head>
+<body data-stop="19">
+
+<div class="bar">
+  <a class="bar__brand" href="index.html"><span class="bar__glyph" aria-hidden="true"></span>國貿通關</a>
+  <div class="bar__where">
+    <span class="bar__stop">19 / 29</span>
+    <span class="bar__part" id="bar-part">集體行動問題</span>
+  </div>
+  <button class="bar__theme" id="theme-btn" type="button" aria-label="切換深色或淺色">
+    <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>
+    <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg>
+  </button>
+  <span class="bar__read" aria-hidden="true"></span>
+</div>
+
+<div class="hero-wrap">
+  <header class="boxhero">
+    <div class="boxhero__rail" aria-hidden="true"></div>
+    <div class="boxhero__body">
+      <div class="boxhero__code" aria-hidden="true">CH10·Q10<small>19 / 29</small></div>
+      <div>
+        <p class="boxhero__chips"><span class="chip chip--solid">第 19 關</span><span class="chip chip--line">老師圈題 Ch10 第 10 題</span><span class="chip chip--line">2025 期末考原題</span></p>
+        <h1 style="--h1n:6">受害的人多，<br>卻沒人出聲</h1>
+        <p class="boxhero__sub">集體行動問題<span lang="en">The problem of collective action</span></p>
+        <dl class="plate">
+          <div><dt>閱讀</dt><dd>12<small>分鐘</small></dd></div>
+          <div><dt>互動圖</dt><dd>5<small>張</small></dd></div>
+          <div><dt>題目</dt><dd>5<small>題</small></dd></div>
+        </dl>
+      </div>
+      <svg class="boxhero__curve" viewBox="0 0 440 290" role="img" aria-label="舉例：一項保護政策讓 2,000 萬個消費者每人損失 50 元，卻讓 200 家廠商每家多賺 300 萬元。人多的一方每人損失很小，人少的一方每家賺很多。">
+        <text class="hc-cap" x="28" y="34">受害：2,000 萬人</text>
+        <text class="hc-cap" x="262" y="34">得利：200 家</text>
+        <g>
+          <circle class="hc-box" cx="36" cy="66" r="5"/><circle class="hc-box" cx="56" cy="66" r="5"/><circle class="hc-box" cx="76" cy="66" r="5"/><circle class="hc-box" cx="96" cy="66" r="5"/><circle class="hc-box" cx="116" cy="66" r="5"/><circle class="hc-box" cx="136" cy="66" r="5"/><circle class="hc-box" cx="156" cy="66" r="5"/><circle class="hc-box" cx="176" cy="66" r="5"/><circle class="hc-box" cx="196" cy="66" r="5"/>
+          <circle class="hc-box" cx="36" cy="88" r="5"/><circle class="hc-box" cx="56" cy="88" r="5"/><circle class="hc-box" cx="76" cy="88" r="5"/><circle class="hc-box" cx="96" cy="88" r="5"/><circle class="hc-box" cx="116" cy="88" r="5"/><circle class="hc-box" cx="136" cy="88" r="5"/><circle class="hc-box" cx="156" cy="88" r="5"/><circle class="hc-box" cx="176" cy="88" r="5"/><circle class="hc-box" cx="196" cy="88" r="5"/>
+          <circle class="hc-box" cx="36" cy="110" r="5"/><circle class="hc-box" cx="56" cy="110" r="5"/><circle class="hc-box" cx="76" cy="110" r="5"/><circle class="hc-box" cx="96" cy="110" r="5"/><circle class="hc-box" cx="116" cy="110" r="5"/><circle class="hc-box" cx="136" cy="110" r="5"/><circle class="hc-box" cx="156" cy="110" r="5"/><circle class="hc-box" cx="176" cy="110" r="5"/><circle class="hc-box" cx="196" cy="110" r="5"/>
+          <circle class="hc-box" cx="36" cy="132" r="5"/><circle class="hc-box" cx="56" cy="132" r="5"/><circle class="hc-box" cx="76" cy="132" r="5"/><circle class="hc-box" cx="96" cy="132" r="5"/><circle class="hc-box" cx="116" cy="132" r="5"/><circle class="hc-box" cx="136" cy="132" r="5"/><circle class="hc-box" cx="156" cy="132" r="5"/><circle class="hc-box" cx="176" cy="132" r="5"/><circle class="hc-box" cx="196" cy="132" r="5"/>
+          <circle class="hc-box" cx="36" cy="154" r="5"/><circle class="hc-box" cx="56" cy="154" r="5"/><circle class="hc-box" cx="76" cy="154" r="5"/><circle class="hc-box" cx="96" cy="154" r="5"/><circle class="hc-box" cx="116" cy="154" r="5"/><circle class="hc-box" cx="136" cy="154" r="5"/><circle class="hc-box" cx="156" cy="154" r="5"/><circle class="hc-box" cx="176" cy="154" r="5"/><circle class="hc-box" cx="196" cy="154" r="5"/>
+          <circle class="hc-box" cx="36" cy="176" r="5"/><circle class="hc-box" cx="56" cy="176" r="5"/><circle class="hc-box" cx="76" cy="176" r="5"/><circle class="hc-box" cx="96" cy="176" r="5"/><circle class="hc-box" cx="116" cy="176" r="5"/><circle class="hc-box" cx="136" cy="176" r="5"/><circle class="hc-box" cx="156" cy="176" r="5"/><circle class="hc-box" cx="176" cy="176" r="5"/><circle class="hc-box" cx="196" cy="176" r="5"/>
+        </g>
+        <rect class="hc-box--hot" x="264" y="58" width="56" height="56" rx="6"/>
+        <rect class="hc-box--hot" x="334" y="58" width="56" height="56" rx="6"/>
+        <rect class="hc-box--hot" x="264" y="126" width="56" height="56" rx="6"/>
+        <rect class="hc-box--hot" x="334" y="126" width="56" height="56" rx="6"/>
+        <g class="hc-pt"><text x="28" y="226"><tspan class="hc-num">−50</tspan><tspan class="hc-unit" dx="6">元／每人</tspan></text></g>
+        <g class="hc-pt"><text x="262" y="226"><tspan class="hc-num">+300</tspan><tspan class="hc-unit" dx="6">萬／每家</tspan></text></g>
+        <text class="hc-cap" x="28" y="268">舉例的數字</text>
+      </svg>
+    </div>
+    <div class="boxhero__rail" aria-hidden="true"></div>
+  </header>
+</div>
+
+<nav class="route" aria-label="這一關的路線">
+  <ol>
+    <li><a href="#part-a" data-part="a"><b>A</b>需要的知識</a></li>
+    <li><a href="#part-b" data-part="b"><b>B</b>周圍的知識</a></li>
+    <li><a href="#part-c" data-part="c"><b>C</b>題目怎麼變</a></li>
+    <li><a href="#part-d" data-part="d"><b>D</b>一頁整理</a></li>
+    <li><a href="#part-e" data-part="e"><b>E</b>做題</a></li>
+  </ol>
+</nav>
+
+<main class="lesson">
+
+  <section class="intro">
+    <p class="lead">前面幾關一直在算帳：關稅、配額、補貼，幾乎每一種貿易保護都讓整個國家的福利變少。那就奇怪了，<mark>既然保護對國家不划算，為什麼到處都有保護</mark>。</p>
+    <p>Ch10 後半段換一個角度回答：貿易政策不是由一個只想讓全國福利最大的人決定的，而是在政治裡被爭取出來的。老師圈的這一題問的就是政治的結果：為什麼貿易政策常常讓很多人受害，只讓少數人得利。2025 期末考把這一題原封不動考了一次，只換掉一個錯誤選項、少了一個選項。</p>
+    <div class="takeaway">
+      <h2>讀完這一關，你會</h2>
+      <ul>
+        <li>會算「總共損失多少」和「每個人損失多少」兩本帳，看出為什麼人多的一方反而不出聲</li>
+        <li>說得出 <span class="t" lang="en">collective action</span> 和 <span class="t" lang="en">median voter theorem</span> 各預測什麼，以及兩者的方向剛好相反</li>
+        <li>記得哪兩個產業最受保護：<span class="t" lang="en">agriculture and clothing</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═════════ A ═════════ -->
+  <section class="part" id="part-a" data-label="A 需要的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">A</span>
+      <p class="eyebrow">這題需要的知識</p>
+      <h2><span class="nb">人多的一方，</span><span class="nb">為什麼反而輸</span></h2>
+    </header>
+
+    <h3 id="a1"><i>A1</i><span><span class="nb">同一筆損失，</span><span class="nb">分給越多人越不痛</span></span></h3>
+    <p>先看一個為了說明而舉的例子。假設政府替某個產業擋住進口，國內價格上升。全國 2,000 萬個消費者一年一共多付了 10 億元，其中 6 億元變成 200 家國內廠商多賺的錢，剩下的 4 億元沒有落到這些廠商手上（進口完全被擋住時，這一塊就是前面幾關那些扭曲損失的三角形）。</p>
+    <p>只看<strong>總帳</strong>，消費者輸得比較多：10 億元對 6 億元。如果政策是「看誰的利益大」來決定，這個保護一定不會通過。但換成<strong>每個人的帳</strong>，畫面完全不同：</p>
+    <ul class="dots">
+      <li>每個消費者：10 億 ÷ 2,000 萬人 ＝ 一年 <strong>50 元</strong>。少喝一杯飲料而已，大部分人根本不會發現。</li>
+      <li>每家廠商：6 億 ÷ 200 家 ＝ 一年 <strong>300 萬元</strong>。這是會決定工廠要不要關門、員工會不會失業的錢。</li>
+    </ul>
+    <p>要對政策出聲是要花成本的：請假去陳情、找人連署、捐錢給倡議團體、花時間弄懂政策在講什麼。假設一個人出聲的成本大約是 1,000 元，一家廠商去遊說的成本大約是 10 萬元（這兩個數字也是舉例）。下面這張圖把「受害的人數」做成滑桿：同樣是 10 億元的損失，由越多人一起扛，每個人分到的就越小。</p>
+
+    <figure class="fig wide rv" id="fig1">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>1</b></span>
+        <div><h4>同樣 10 億元，分給越多人扛，越沒人出聲</h4><p>拉滑桿，改變一起分擔損失的人數</p></div>
+      </header>
+      <div class="cards l19-cards">
+        <div class="card card--stop">
+          <h5>受害的消費者</h5>
+          <p class="l19-sub">一共損失 10 億元，由 <b id="f1-n">2,000 萬</b>人分擔</p>
+          <p class="card__big" id="f1-per">−50<small>元／每人</small></p>
+        </div>
+        <div class="card card--go">
+          <h5>得利的廠商</h5>
+          <p class="l19-sub">一共多賺 6 億元，由 200 家分</p>
+          <p class="card__big">+300<small>萬元／每家</small></p>
+        </div>
+      </div>
+      <div class="l19-bars" id="f1-bars"></div>
+      <div class="fig__ctrl">
+        <label for="f1-k">受害的人數</label>
+        <input class="rng" id="f1-k" type="range" min="0" max="5" step="1" value="5">
+        <output for="f1-k" id="f1-ko">2,000 萬人</output>
+      </div>
+      <p class="fig__note" id="f1-note" aria-live="polite"></p>
+      <figcaption>人數少的時候，每個受害者的損失遠大於出聲的成本，他們一定會站出來反對。人數一多，每人的損失掉到出聲的成本以下，每個人都選擇不出聲。得利的廠商那一邊一直都很少，每家的利益一直遠大於遊說的成本。所有數字都是為了說明而舉的例子。</figcaption>
+    </figure>
+
+    <aside class="tag">
+      <p class="tag__label">白話說</p>
+      <p>一個人被偷 50 元，不會去報警；一家店被搶 300 萬，一定會。總共被偷的錢比較多，不代表會比較大聲。</p>
+    </aside>
+
+    <div class="quick" data-right="b">
+      <p class="quick__label">先猜猜看</p>
+      <p class="quick__q">把受害的人數從 2,000 萬人減少到 1 萬人，總損失還是 10 億元。消費者會怎樣？</p>
+      <div class="quick__opts"><button type="button" data-k="a">還是沒人出聲，因為總損失沒變</button><button type="button" data-k="b">每人損失 10 萬元，大家會站出來反對</button><button type="button" data-k="c">會改成支持保護</button></div>
+      <p class="quick__why" hidden>總損失一樣，但每人分到 10 億 ÷ 1 萬 ＝ 10 萬元，遠大於 1,000 元的出聲成本。決定會不會出聲的是每個人自己的帳，不是總帳。</p>
+    </div>
+
+    <h3 id="a2"><i>A2</i><span><span class="nb">集體行動問題：</span><span class="nb">大家都等別人出聲</span></span></h3>
+    <p>圖 1 的現象有一個名字，叫<strong>集體行動問題</strong>（<span class="t" lang="en">the problem of collective action</span>，也寫成 <span class="t" lang="en">collective action problem</span>）。意思是：<mark>一個團體整體有理由去爭取，但團體裡的每一個人都沒有理由自己去爭取</mark>。</p>
+    <p>為什麼個人沒有理由？因為替整個團體爭取到的好處，是團體裡每個人都分得到的，不管他有沒有出力。你花 1,000 元去陳情，成功了，2,000 萬人每人省 50 元，你自己也只省 50 元；你不去，別人去成功了，你一樣省 50 元。所以每個人最划算的做法都是等別人出聲。課本把這種替團體出力的政治行動看成一種<strong>公共財</strong>（<span class="t" lang="en">public good</span>）：好處由所有成員共享，成本卻由出力的人自己扛。只享受好處、不出力的人叫<strong>搭便車</strong>（<span class="t" lang="en">free rider</span>）。人越多，每個人越想搭便車。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">While consumers as a group have an incentive to advocate free trade, each individual consumer has no incentive because his benefit is not large compared to the cost and time required to advocate free trade.<span lang="zh-Hant">消費者作為一個群體，有誘因去支持自由貿易；但每一個消費者個人沒有誘因，因為他能得到的好處，比起爭取自由貿易要花的成本和時間並不大。</span></blockquote>
+      <blockquote lang="en">Policies that impose large losses for society as a whole but small losses on each individual may therefore not face strong opposition.<span lang="zh-Hant">因此，讓整個社會損失很大、但每個人只損失一點點的政策，可能不會遇到強烈的反對。</span></blockquote>
+    </div>
+
+    <p>反過來看得利的那一邊。人少，每個人的利害很大，就沒有集體行動問題。投影片舉的例子是失業：如果自由貿易會讓你失業，爭取保護要花的成本和時間，比起失業的損失小得多，你一定會去爭取。</p>
+
+    <p>下面一步一步看，把兩本帳和出聲的成本放在一起，就知道政治上的拔河會是誰贏。</p>
+
+    <figure class="fig wide rv steps" id="fig2">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>2</b></span>
+        <div><h4>總帳是消費者大，拔河卻是廠商贏</h4><p>按「下一步」，從總帳一路算到誰會出聲</p></div>
+      </header>
+      <div id="f2-bars"></div>
+      <ol class="steps__list">
+        <li><b>先看總帳</b>消費者一共損失 10 億元，廠商一共多賺 6 億元。以整個社會來說，這個保護不划算。</li>
+        <li><b>換成每個人的帳</b>每個消費者只損失 50 元，每家廠商卻多賺 300 萬元。條的長短差太多，消費者那一條幾乎看不見。</li>
+        <li><b>扣掉出聲的成本</b>消費者出聲要花 1,000 元，只為了省 50 元，出聲反而倒賠 950 元。廠商遊說花 10 萬元，換來 300 萬元，淨賺 290 萬元。</li>
+        <li><b>誰真的出聲</b>沒有一個消費者值得出聲，200 家廠商全部會去遊說。政治上聽得到的只有要求保護的聲音，所以保護通過了。</li>
+      </ol>
+      <div class="steps__nav"><button type="button" data-dir="-1">上一步</button><span class="steps__count">1 / 4</span><button type="button" data-dir="1">下一步</button></div>
+    </figure>
+
+    <h3 id="a3"><i>A3</i>對回老師圈的這一題</h3>
+    <p>題目說：貿易政策常常讓<span class="t" lang="en">large numbers of people</span>受害，只讓<span class="t" lang="en">only a few</span>得利，這個現象可以用什麼解釋。現在你知道關鍵在「人多的一方每人損失小、組織不起來；人少的一方每人利益大、很會組織」，答案就是 <span class="t" lang="en">the problem of collective action</span>。</p>
+    <p>其他選項要知道為什麼錯：</p>
+    <ul class="dots">
+      <li><span class="t" lang="en">the lack of political involvement of the public</span>（大眾缺乏政治參與）：這只是把現象再說一次。大眾的確沒出聲，但題目問的是「為什麼」。原因是每個人的好處比不上出聲的成本，這就是集體行動問題。</li>
+      <li><span class="t" lang="en">the power of advertisement</span>、<span class="t" lang="en">a cycle of political corruption</span>：課本完全沒有用廣告或貪腐來解釋貿易政策。</li>
+      <li><span class="t" lang="en">the basic impossibility of the democratic system to reach a fair solution</span>：說得太絕對。課本只說某些政策不會遇到強烈反對，沒有說民主制度不可能公平。</li>
+    </ul>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p>「受害的人多」很容易讓人以為「人多的一方會贏」。集體行動問題講的剛好是：<strong>人多，反而是弱點</strong>，因為每個人都想搭便車。</p>
+    </div>
+
+    <div class="key">
+      <p class="key__label">一句話記住</p>
+      <p>多數人各損失一點、少數人各得到很多，少數人會組織起來，多數人不會。這叫 <span class="t" lang="en">the problem of collective action</span>。</p>
+    </div>
+  </section>
+
+  <!-- ═════════ B ═════════ -->
+  <section class="part" id="part-b" data-label="B 周圍的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">B</span>
+      <p class="eyebrow">周圍的相關知識</p>
+      <h2><span class="nb">另外兩個政治模型，</span><span class="nb">和誰真的受保護</span></h2>
+    </header>
+    <p>這一題的錯誤選項不是亂寫的。2025 期末考把其中一個選項換成 <span class="t" lang="en">the problem of median voter</span>，它對應到投影片裡另一個真的模型。投影片列了三個政治模型，它們的共同前提是：政府想要的是<strong>政治上的成功</strong>，不是國家福利最大（<span class="t" lang="en">governments maximizing political success rather than national welfare</span>）。</p>
+    <ol class="chain wide">
+      <li><b>中位選民定理</b><small lang="en">Median voter theorem</small></li>
+      <li><b>集體行動</b><small lang="en">Collective action</small></li>
+      <li class="is-end"><b>兩者合在一起的模型</b><small lang="en">A model that combines both</small></li>
+    </ol>
+
+    <h3 id="b1"><i>B1</i><span><span class="nb">中位選民定理：</span><span class="nb">兩黨都往中間靠</span></span></h3>
+    <p>把所有選民照「自己希望的關稅率」從低排到高，站在正中間的那一個人叫<strong>中位選民</strong>（<span class="t" lang="en">median voter</span>）。老師在投影片上的例子是「深藍、淺藍、淺綠、深綠」這樣的光譜。模型的假設只有兩個：有兩個政黨在競爭，每個政黨的目標都是拿到過半的選票。</p>
+    <p>每個選民會投給政見離自己最近的那一黨。下面的圖有 11 個選民，每個人偏好的關稅率是為了說明而舉的例子，排在中間的第 6 個人偏好 10%。你替兩黨各選一個關稅政見，看誰贏。</p>
+
+    <figure class="fig wide rv" id="fig3">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>3</b></span>
+        <div><h4>誰離中位選民近，誰就贏</h4><p>拉兩個滑桿，替 A 黨和 B 黨選關稅政見</p></div>
+      </header>
+      <div id="f3-chart"></div>
+      <div class="legend"><span><i class="sw-l"></i>A 黨的政見</span><span><i class="sw-l sw-l--hull"></i>B 黨的政見</span><span><i class="sw-buoy"></i>兩黨一樣近，票對分</span></div>
+      <div class="fig__ctrl">
+        <label for="f3-a">A 黨的關稅</label>
+        <input class="rng" id="f3-a" type="range" min="0" max="40" step="1" value="30">
+        <output for="f3-a" id="f3-ao">30%</output>
+      </div>
+      <div class="fig__ctrl">
+        <label for="f3-b">B 黨的關稅</label>
+        <input class="rng" id="f3-b" type="range" min="0" max="40" step="1" value="20">
+        <output for="f3-b" id="f3-bo">20%</output>
+      </div>
+      <div class="l19-btnrow"><button type="button" class="l19-btn" id="f3-meet">兩黨都提 10%（中位選民的偏好）</button><button type="button" class="l19-btn" id="f3-reset">回到課本的起點</button></div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>A 黨得票</dt><dd id="f3-va">2<small>票</small></dd></div>
+        <div class="stat"><dt>B 黨得票</dt><dd id="f3-vb">9<small>票</small></dd></div>
+        <div class="stat stat--hot"><dt>結果</dt><dd id="f3-win">B 黨贏</dd></div>
+      </dl>
+      <figcaption>起點照課本 Fig. 10-4 的樣子：A 黨的 <i>t</i><sub>A</sub> 比 B 黨的 <i>t</i><sub>B</sub> 高，兩個都比中位選民的 <i>t</i><sub>M</sub> 高，所以比較靠近中間的 B 黨贏。任何一黨只要往中位選民移動，就能搶到更多票，最後兩黨都提出 10%，也就是中位選民偏好的關稅。</figcaption>
+    </figure>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Both parties will offer the same tariff policy to court the median voter (the voter in the middle of the spectrum) in order to capture the most votes.<span lang="zh-Hant">兩個政黨都會提出同樣的關稅政策，去迎合中位選民（光譜正中間的選民），以拿到最多的選票。</span></blockquote>
+    </div>
+
+    <p>這個模型預測的貿易政策長什麼樣子？政黨在乎的是「票數」，一人一票，所以它會選讓<strong>最多人</strong>高興的政策。保護讓少數廠商得利、讓大量消費者受害，照票數算一定輸。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">A policy that inflicts large losses on a few people (import-competing producers) but benefits a large number of people (consumers) should be chosen.<span lang="zh-Hant">一個讓少數人（和進口競爭的生產者）損失很大、但讓很多人（消費者）得利的政策，應該會被選上。</span></blockquote>
+      <blockquote lang="en">But trade policy doesn't follow this prediction.<span lang="zh-Hant">但是貿易政策並沒有照這個預測走。</span></blockquote>
+    </div>
+
+    <p>這就是中位選民定理和這一關的題目的關係：<mark>它預測的方向剛好和題目描述的現象相反</mark>。它預測的是「少數人受害、多數人得利」，題目問的是「多數人受害、少數人得利」。所以 2025 期末考的 <span class="t" lang="en">the problem of median voter</span> 是錯的，它解釋不了題目的現象，要靠集體行動問題才解釋得了。</p>
+    <p>老師練習題 Ch10 第 12 題問的就是這個模型本身：政治學家用的「政黨競爭」簡單模型，會選出哪一個關稅率。答案是 <span class="t" lang="en">the tariff rate favored by the median voter</span>。政黨要的是票，不是福利最大，所以不是 <span class="t" lang="en">optimal tariff</span>。</p>
+
+    <h3 id="b2"><i>B2</i><span><span class="nb">合在一起的模型，</span><span class="nb">和受保護的兩個產業</span></span></h3>
+    <p>第三個模型把前兩個合起來。政治人物一方面要靠受歡迎的政策拿票，這是中位選民的部分；另一方面選舉要花錢，需要<strong>競選捐款</strong>（<span class="t" lang="en">campaign contributions</span>）。錢最可能來自沒有集體行動問題的團體，也就是人少、利害大的<strong>特殊利益團體</strong>（<span class="t" lang="en">special interests</span>）。老師在投影片上舉的例子是幾個大財團的名字。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">These funds may especially come from groups who do not have a collective action problem and are willing to advocate a special interest policy.<span lang="zh-Hant">這些資金特別可能來自沒有集體行動問題、而且願意爭取特殊利益政策的團體。</span></blockquote>
+    </div>
+
+    <p>所以這個模型在衡量一個取捨：保護讓全體選民的福利下降，可能流失一些票；但換來特殊利益團體的捐款。老師在旁邊註記這是<strong>委託代理問題</strong>（<span class="t" lang="en">principal-agent problem</span>）：選民委託政治人物做決定，政治人物卻有自己的算盤。</p>
+    <p>那實際上哪些產業最受保護？投影片列了兩個，也就是老師練習題 Ch10 第 11 題的答案 <span class="t" lang="en">agriculture and clothing</span>：</p>
+
+    <div class="cards wide rv">
+      <div class="card card--box">
+        <h5>農業</h5>
+        <p lang="en">Agriculture</p>
+        <p>在美國、歐洲、日本，農民只佔選民的一小部分，卻拿到大量補貼和貿易保護。人少、利害大、組織好，正是沒有集體行動問題的團體。</p>
+        <ul><li>歐盟的共同農業政策（<span lang="en">Common Agricultural Policy</span>）</li><li>日本對進口稻米課 1000% 的關稅</li><li>美國的糖進口配額（<span lang="en">sugar quota</span>）</li></ul>
+      </div>
+      <div class="card card--box">
+        <h5>成衣</h5>
+        <p lang="en">Clothing</p>
+        <p>包括紡織（<span lang="en">textiles</span>，做布）和成衣（<span lang="en">apparel</span>，把布做成衣服）。</p>
+        <ul><li>2005 年以前，美國和許多國家用多種纖維協定（<span lang="en">Multi-Fiber Agreement</span>，MFA）分配紡織品和成衣的出口配額</li><li>老師註記：MFA 在 2005 年 1 月正式取消</li></ul>
+      </div>
+    </div>
+
+    <p>MFA 取消之後，美國保護的福利成本大幅下降。課本 Table 10-2 的數字（單位：十億美元）：</p>
+    <div class="tbl wide rv"><table>
+      <thead><tr><th scope="col"><span class="sr">項目</span></th><th scope="col">2002 年估計<span lang="en">2002 Estimate</span></th><th scope="col">2013 年預測<span lang="en">2013 Projected</span></th></tr></thead>
+      <tbody>
+        <tr class="is-hot"><th scope="row">全部的保護<span lang="en">Total</span></th><td class="down">14.1</td><td>4.6</td></tr>
+        <tr><th scope="row">紡織和成衣<span lang="en">Textiles and apparel</span></th><td class="down">11.8</td><td>2.3</td></tr>
+      </tbody>
+    </table></div>
+    <p>2002 年的 14.1 裡，紡織和成衣就佔了 11.8；2013 年預測只剩一半（2.3 ÷ 4.6）。</p>
+
+    <h3 id="b3"><i>B3</i>跟前後關卡的關係</h3>
+    <p>這一章有三個容易混在一起的名詞，差別在「誰跟誰」：</p>
+    <div class="tbl wide rv"><table>
+      <thead><tr><th scope="col"><span class="sr">比較項目</span></th><th scope="col">集體行動問題<span lang="en">Collective action</span></th><th scope="col">中位選民定理<span lang="en">Median voter</span></th><th scope="col">囚犯困境<span lang="en">Prisoner's dilemma</span></th></tr></thead>
+      <tbody>
+        <tr><th scope="row">誰跟誰</th><td>一國之內，人多的團體和人少的團體</td><td>一國之內，兩個政黨搶選票</td><td>國家和國家之間</td></tr>
+        <tr class="is-hot"><th scope="row">預測</th><td>少數人得利、多數人受害的政策也能通過</td><td>選出讓最多人高興的政策</td><td>每一國都保護，結果大家都變差</td></tr>
+        <tr><th scope="row">題目的關鍵字</th><td><span class="t" lang="en">harm on large numbers, benefits only a few</span></td><td><span class="t" lang="en">competition among political parties</span></td><td><span class="t" lang="en">game-theory</span></td></tr>
+        <tr><th scope="row">在哪一關</th><td>這一關</td><td>這一關 B1</td><td>第 20 關</td></tr>
+      </tbody>
+    </table></div>
+    <p>往前看，第 16 關講過<strong>支持自由貿易的政治論點</strong>：任何偏離自由貿易的政策，都很快會被政治團體操弄，所以實務上自由貿易是最可行的政策（老師練習題 Ch10 第 9 題）。這一關說明了「為什麼會被操弄」：有組織的少數人比沒組織的多數人更有影響力。</p>
+  </section>
+
+  <!-- ═════════ C ═════════ -->
+  <section class="part" id="part-c" data-label="C 題目怎麼變">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">C</span>
+      <p class="eyebrow">題目會怎麼變</p>
+      <h2><span class="nb">老師換個問法，</span><span class="nb">你要知道什麼</span></h2>
+    </header>
+    <p>這一題在 2025 期末考是原題，只把 <span class="t" lang="en">the power of advertisement</span> 換成 <span class="t" lang="en">the problem of median voter</span>，並拿掉了 <span class="t" lang="en">a cycle of political corruption</span>。老師最可能動的地方有兩個：把「誰受害、誰得利」倒過來，或把答案換成另一個模型。先用分類遊戲確認每個模型說的是哪一句話。</p>
+
+    <figure class="fig wide rv" id="fig4">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>4</b></span>
+        <div><h4>每一句話，屬於哪一個模型</h4><p>每一句按一個分類，馬上告訴你對不對</p></div>
+      </header>
+      <div id="f4"></div>
+      <figcaption>英文句子取自投影片（有幾句省略了括號或後半句），中文句子是投影片內容的白話說法。</figcaption>
+    </figure>
+
+    <p>接著是題目變形器。圈題的句子有三個地方可以換：誰受害、誰得利、用什麼解釋。</p>
+
+    <figure class="fig wide rv morph" id="fig5">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>5</b></span>
+        <div><h4>題目變形器</h4><p>換掉句子裡的三個詞</p></div>
+      </header>
+      <p class="morph__sent" lang="en">The fact that trade policy often imposes harm on <b data-out="harm">large numbers of people</b>, and benefits <b data-out="gain">only a few</b> may be explained by <b data-out="why">the problem of collective action</b>.</p>
+      <div class="morph__rows">
+        <div class="morph__row">
+          <span>誰受害</span>
+          <div class="seg" role="group" aria-label="誰受害" data-slot="harm">
+            <button type="button" data-v="large numbers of people" aria-pressed="true" lang="en">large numbers of people</button>
+            <button type="button" data-v="a few people" aria-pressed="false" lang="en">a few people</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>誰得利</span>
+          <div class="seg" role="group" aria-label="誰得利" data-slot="gain">
+            <button type="button" data-v="only a few" aria-pressed="true" lang="en">only a few</button>
+            <button type="button" data-v="large numbers of people" aria-pressed="false" lang="en">large numbers of people</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>用什麼解釋</span>
+          <div class="seg" role="group" aria-label="用什麼解釋" data-slot="why">
+            <button type="button" data-v="the problem of collective action" aria-pressed="true" lang="en">collective action</button>
+            <button type="button" data-v="the problem of median voter" aria-pressed="false" lang="en">median voter</button>
+            <button type="button" data-v="the prisoner's dilemma" aria-pressed="false" lang="en">prisoner's dilemma</button>
+            <button type="button" data-v="the lack of political involvement of the public" aria-pressed="false" lang="en">lack of involvement</button>
+          </div>
+        </div>
+      </div>
+      <div class="verdict is-true" aria-live="polite">
+        <span class="verdict__mark" aria-hidden="true">
+          <svg class="i-yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19.5 7"/></svg>
+          <svg class="i-no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6.5 6.5 17.5 17.5M17.5 6.5 6.5 17.5"/></svg>
+        </span>
+        <h5></h5><p></p>
+      </div>
+    </figure>
+
+    <div class="ways wide">
+      <article class="way rv">
+        <p class="way__no">換法 1</p>
+        <h4>換錯誤選項</h4>
+        <p>題幹一字不改，把一個錯誤選項換成 <span class="t" lang="en">the problem of median voter</span>。它是真的模型，但預測的方向相反：照顧多數人。看到「多數受害、少數得利」，還是選 <span class="t" lang="en">collective action</span>。</p>
+        <p class="src">2025 期末考第 11 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 2</p>
+        <h4>換模型</h4>
+        <p>不問現象，改問模型的預測。題目出現 <span class="t" lang="en">competition among political parties</span>，講的是中位選民定理，答案是 <span class="t" lang="en">the tariff rate favored by the median voter</span>。</p>
+        <p class="src">老師練習題 Ch10 第 12 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 3</p>
+        <h4>換問題</h4>
+        <p>問現實裡哪些產業最受保護。答案是 <span class="t" lang="en">agriculture and clothing</span>，兩個都是人少、組織好、利害大的產業。</p>
+        <p class="src">老師練習題 Ch10 第 11 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 4</p>
+        <h4>倒過來問</h4>
+        <p>不給現象問原因，改給原因問細節：消費者整體會因自由貿易得利，為什麼不去爭取。答案是每個人的好處比不上爭取要花的成本和時間。另外，題目若出現 <span class="t" lang="en">game-theory</span> 和「所有國家都會受益」，就換成國與國之間的 <span class="t" lang="en">prisoner's dilemma</span>。</p>
+        <p class="src">自編變化題、老師練習題 Ch10 第 15 題（下一關）</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ D ═════════ -->
+  <section class="part" id="part-d" data-label="D 一頁整理">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">D</span>
+      <p class="eyebrow">一頁整理</p>
+      <h2>考前只看這一頁</h2>
+    </header>
+
+    <div class="sheet rv">
+      <ol>
+        <li>政治模型的前提：政府追求的是 <span class="t" lang="en">political success</span>，不是 <span class="t" lang="en">national welfare</span>。</li>
+        <li><span class="t" lang="en">Harm on large numbers of people, benefits only a few</span> ＝ <span class="t" lang="en">the problem of collective action</span>。多數人每人損失小，不值得花成本出聲；少數人每人利益大，很會組織。</li>
+        <li><span class="t" lang="en">Median voter theorem</span>：兩黨都提出中位選民偏好的關稅。它預測會選讓多數人得利的政策，<span class="t" lang="en">but trade policy doesn't follow this prediction</span>。</li>
+        <li>合在一起的模型：政治人物要選票，也要競選捐款；錢來自沒有集體行動問題的特殊利益團體。</li>
+        <li>最受保護的兩個產業：<span class="t" lang="en">agriculture and clothing</span>（糖配額、日本稻米 1000% 關稅、歐盟共同農業政策；MFA 到 2005 年）。</li>
+      </ol>
+    </div>
+
+    <p class="subhead wide">名詞解釋可以這樣寫</p>
+    <div class="terms wide">
+      <article class="term rv">
+        <h4 lang="en">Collective action problem</h4>
+        <p class="term__zh">集體行動問題</p>
+        <p>一個團體整體有誘因去爭取某個政策，但團體裡每個人的好處太小，比不上出聲的成本和時間，所以沒有人出聲。結果讓社會整體損失很大、但每人損失很小的政策，不會遇到強烈反對。</p>
+        <p class="en" lang="en">Each member of a large group gains too little to bear the cost and time of political action, so policies that impose large losses on society as a whole but small losses on each individual may not face strong opposition.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Median voter theorem</h4>
+        <p class="term__zh">中位選民定理</p>
+        <p>兩個政黨都想拿到過半的選票，所以都會提出光譜正中間那位選民最喜歡的政策。用在貿易政策上，它預測會選讓多數人得利的政策，但現實的貿易政策不照這個預測走。</p>
+        <p class="en" lang="en">With two parties competing for a majority, both offer the policy preferred by the voter in the middle of the spectrum, so policies that benefit a large number of people should be chosen.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Special interest groups</h4>
+        <p class="term__zh">特殊利益團體</p>
+        <p>人數少、每個成員利害很大的團體，沒有集體行動問題，願意花錢和時間爭取對自己有利的政策，例如捐競選經費換取保護。</p>
+        <p class="en" lang="en">Small, well-organized groups with large stakes that do not have a collective action problem and are willing to advocate a special interest policy.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Multi-Fiber Agreement (MFA)</h4>
+        <p class="term__zh">多種纖維協定</p>
+        <p>2005 年以前，美國和許多國家用它分配紡織品和成衣的出口配額。它取消之後，美國保護的福利成本大幅下降。</p>
+        <p class="en" lang="en">An agreement that specified quota licenses for textile and apparel exporters until 2005; its phase-out drastically reduced the costs of U.S. protection.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ E ═════════ -->
+  <section class="part" id="part-e" data-label="E 做題">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">E</span>
+      <p class="eyebrow">做題</p>
+      <h2><span class="nb">換你了：</span><span class="nb">1 題圈題，</span><span class="nb">4 題變化題</span></h2>
+    </header>
+
+    <div class="gate" id="gate">
+      <h3>都讀完了嗎</h3>
+      <p><span class="nb">題目是考卷上的英文原文，</span><span class="nb">可以隨時打開中文對照。</span><span class="nb">每答一題，會逐一解釋每個選項。</span></p>
+      <div class="gate__list">
+        <span class="src src--circled">老師圈題 1 題</span>
+        <span class="src src--exam">2025 期末考 1 題</span>
+        <span class="src">老師練習題 2 題</span>
+        <span class="src">自編變化題 1 題</span>
+      </div>
+      <button class="btn" id="gate-btn" type="button">開始做題<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+
+    <div class="quiz" id="quiz" hidden></div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  內容依據 Krugman, Obstfeld and Melitz《International Economics: Theory and Policy》第 12 版第 10 章，以及老師的上課投影片與練習題。
+</footer>
+
+<script src="js/stops.js"></script>
+<script src="js/site.js"></script>
+<script src="js/figs.js"></script>
+<script src="js/l19.js"></script>
+</body>
+</html>

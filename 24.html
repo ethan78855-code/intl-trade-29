@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-ch="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 24 關｜進口替代的結果：保護了很久，卻沒長大｜國貿通關</title>
+<meta name="description" content="國貿期末 29 題，一題一關。第 24 關：老師圈題 Ch11 第 8 題，進口替代工業化的結果、失敗的原因，以及 1980 年代以後貿易自由化的成績。">
+<meta name="theme-color" content="#A34A14">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('gm29.theme'); } catch (e) {}
+  if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t;
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Big+Shoulders+Stencil+Display:wght@900&family=LXGW+WenKai+TC&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<style>
+/* 圖 3：Fig. 11-1 的長條 */
+.p-area.l24-in { fill: var(--box); fill-opacity: .85; }
+.p-area.l24-br { fill: var(--mist); fill-opacity: .75; }
+.p-area.l24-dim { fill-opacity: .22; }
+.p-area.l24-sel { fill: var(--buoy); fill-opacity: .28; }
+.legend i.l24-sw-in { background: var(--box); }
+.legend i.l24-sw-br { background: var(--mist); }
+
+/* 圖 4：證據板 */
+.l24-ev { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.l24-ev button {
+  display: block; width: 100%; padding: 14px 16px 15px 48px; position: relative;
+  border: 0; border-radius: 10px; background: var(--wash); color: var(--hull);
+  box-shadow: inset 0 0 0 1.5px var(--line);
+  font: inherit; font-size: 15.5px; line-height: 1.7; text-align: left; cursor: pointer;
+}
+.l24-ev button::before {
+  content: ""; position: absolute; left: 16px; top: 17px; width: 20px; height: 20px;
+  border-radius: 6px; box-shadow: inset 0 0 0 2px var(--mist); background: var(--paper);
+}
+.l24-ev button[aria-pressed="true"] { background: var(--box-tint); box-shadow: inset 0 0 0 2px var(--box); }
+.l24-ev button[aria-pressed="true"]::before {
+  background: var(--box); box-shadow: none;
+  clip-path: none;
+}
+.l24-ev button[aria-pressed="true"]::after {
+  content: ""; position: absolute; left: 21px; top: 21px; width: 10px; height: 6px;
+  border-left: 3px solid #fff; border-bottom: 3px solid #fff; transform: rotate(-45deg);
+}
+.l24-ev b { display: block; font-weight: 900; font-size: 16px; }
+.l24-ev small { display: block; margin-top: 2px; font-family: var(--f-en); font-style: italic; font-size: 14px; color: var(--steel); letter-spacing: 0; }
+.l24-meter { margin-top: 18px; }
+.l24-meter__track {
+  position: relative; height: 14px; border-radius: 99px;
+  background: linear-gradient(90deg, var(--box-tint), var(--wash) 50%, var(--box-tint));
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.l24-meter__pin {
+  position: absolute; top: 50%; left: 50%; width: 26px; height: 26px; margin: -13px 0 0 -13px;
+  border-radius: 50%; background: var(--buoy); box-shadow: 0 0 0 4px var(--paper), 0 0 0 5px var(--line);
+  transition: left .35s ease;
+}
+.l24-meter__ends { display: flex; justify-content: space-between; gap: 8px; margin-top: 10px; font-size: 14.5px; font-weight: 700; color: var(--steel); }
+.l24-meter__ends span:nth-child(2) { text-align: center; }
+.l24-meter__ends span:last-child { text-align: right; }
+@media (max-width: 560px) {
+  .l24-ev { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body data-stop="24">
+
+<div class="bar">
+  <a class="bar__brand" href="index.html"><span class="bar__glyph" aria-hidden="true"></span>國貿通關</a>
+  <div class="bar__where">
+    <span class="bar__stop">24 / 29</span>
+    <span class="bar__part" id="bar-part">進口替代的結果</span>
+  </div>
+  <button class="bar__theme" id="theme-btn" type="button" aria-label="切換深色或淺色">
+    <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>
+    <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg>
+  </button>
+  <span class="bar__read" aria-hidden="true"></span>
+</div>
+
+<div class="hero-wrap">
+  <header class="boxhero">
+    <div class="boxhero__rail" aria-hidden="true"></div>
+    <div class="boxhero__body">
+      <div class="boxhero__code" aria-hidden="true">CH11·Q08<small>24 / 29</small></div>
+      <div>
+        <p class="boxhero__chips"><span class="chip chip--solid">第 24 關</span><span class="chip chip--line">老師圈題 Ch11 第 8 題</span></p>
+        <h1 style="--h1n:6">保護了很久，<br>卻沒長大</h1>
+        <p class="boxhero__sub">進口替代的結果<span lang="en">Results of import substitution</span></p>
+        <dl class="plate">
+          <div><dt>閱讀</dt><dd>13<small>分鐘</small></dd></div>
+          <div><dt>互動圖</dt><dd>5<small>張</small></dd></div>
+          <div><dt>題目</dt><dd>5<small>題</small></dd></div>
+        </dl>
+      </div>
+      <svg class="boxhero__curve" viewBox="0 0 440 290" role="img" aria-label="保護程度的示意線：1950 到 1960 年代一直很高，這段時間實行的國家成長比較慢；1980 年代中期開始開放，保護程度往下掉，之後的成績好壞參半，叫做 mixed。">
+        <path class="hc-axis" d="M40 14V250H436"/>
+        <text class="hc-cap" x="50" y="22">保護程度（示意）</text>
+        <path class="hc-line" d="M48 78H246L300 150 352 190 424 212"/>
+        <text class="hc-cap" x="90" y="272" text-anchor="middle">1950s–60s</text>
+        <text class="hc-cap" x="246" y="272" text-anchor="middle">mid-1980s</text>
+        <text class="hc-cap" x="404" y="272" text-anchor="middle">之後</text>
+        <g class="hc-pt"><circle class="hc-dot" cx="120" cy="78" r="8"/><text class="hc-mid" x="60" y="124">成長比較慢</text><text class="hc-cap" x="60" y="148">grew more slowly</text></g>
+        <g class="hc-pt"><circle class="hc-dot" cx="246" cy="78" r="8"/><text class="hc-mid" x="262" y="56">開始自由化</text></g>
+        <g class="hc-pt"><circle class="hc-dot" cx="424" cy="212" r="8"/><text x="426" y="150" text-anchor="end"><tspan class="hc-num">mixed</tspan></text><text class="hc-cap" x="426" y="172" text-anchor="end">好壞參半</text></g>
+      </svg>
+    </div>
+    <div class="boxhero__rail" aria-hidden="true"></div>
+  </header>
+</div>
+
+<nav class="route" aria-label="這一關的路線">
+  <ol>
+    <li><a href="#part-a" data-part="a"><b>A</b>需要的知識</a></li>
+    <li><a href="#part-b" data-part="b"><b>B</b>周圍的知識</a></li>
+    <li><a href="#part-c" data-part="c"><b>C</b>題目怎麼變</a></li>
+    <li><a href="#part-d" data-part="d"><b>D</b>一頁整理</a></li>
+    <li><a href="#part-e" data-part="e"><b>E</b>做題</a></li>
+  </ol>
+</nav>
+
+<main class="lesson">
+
+  <section class="intro">
+    <p class="lead">前一關看到，<strong>進口替代工業化</strong>（<span class="t" lang="en">import-substituting industrialization</span>）用關稅和配額把外國的工業品擋在門外，讓本國的製造業接手國內市場。很多開發中國家在 1980 年代以前都這樣做，一做就是好幾十年。這一關要問的是：<mark>做了這麼久，成績怎麼樣</mark>。</p>
+    <p>老師圈的這一題問「大家對進口替代感到失望，部分原因是什麼」。要答對，先知道它原本想達成什麼，再看實際發生了什麼。最後再往後走一步：1980 年代中期以後各國改走貿易自由化，結果又如何。</p>
+    <div class="takeaway">
+      <h2>讀完這一關，你會</h2>
+      <ul>
+        <li>分清楚進口替代的手段和目標：製造業長出來了，不代表經濟發展了</li>
+        <li>說得出投影片列的失敗原因，尤其是 <span class="t" lang="en">inefficiently small industries</span> 和規模經濟的關係</li>
+        <li>知道自由化之後的證據為什麼是 <span class="t" lang="en">mixed</span>，而且不會把 <span class="t" lang="en">inequality</span> 看成 <span class="t" lang="en">equality</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═════════ A ═════════ -->
+  <section class="part" id="part-a" data-label="A 需要的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">A</span>
+      <p class="eyebrow">這題需要的知識</p>
+      <h2><span class="nb">先看它想做什麼，</span><span class="nb">再看成績單</span></h2>
+    </header>
+
+    <h3 id="a1"><i>A1</i>原本的劇本：保護到長大</h3>
+    <p>進口替代背後的理論，是第 21 關學過的<strong>幼稚產業論</strong>（<span class="t" lang="en">infant industry argument</span>）。開發中國家在製造業有潛在的比較利益，但新產業剛起步拚不過外國老廠商，所以先保護一段時間，等它長大再去競爭。</p>
+    <ol class="chain wide">
+      <li><b>課關稅、設配額</b><small>limit competing imports</small></li>
+      <li><b>本國廠商接手國內市場</b></li>
+      <li><b>幼稚產業長大，變得有競爭力</b><small>grow up</small></li>
+      <li class="is-end"><b>整個經濟發展起來</b><small>economic development</small></li>
+    </ol>
+    <p>注意最後一格。製造業只是手段，真正要的是整個國家變有錢，也就是<strong>經濟發展</strong>（<span class="t" lang="en">economic development</span>）。評價進口替代，要用這一格當尺。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Import-substituting industrialization in Latin American countries worked to encourage manufacturing industries in the 1950s and 1960s.<span lang="zh-Hant">在 1950 和 1960 年代，拉丁美洲國家的進口替代工業化確實成功鼓勵了製造業。</span></blockquote>
+      <blockquote lang="en">But economic development, not encouraging manufacturing, was the ultimate goal of the policy.<span lang="zh-Hant">但這個政策的最終目標是經濟發展，而不是鼓勵製造業。</span></blockquote>
+    </div>
+
+    <aside class="tag">
+      <p class="tag__label">白話說</p>
+      <p>每天都有去補習，不等於考上大學。補習是手段，考上才是目標。進口替代的出席率很漂亮，考試成績卻不好看。</p>
+    </aside>
+
+    <div class="quick" data-right="b">
+      <p class="quick__label">先猜猜看</p>
+      <p class="quick__q">要判斷一個國家的進口替代成不成功，最該看哪一個數字？</p>
+      <div class="quick__opts"><button type="button" data-k="a">國內工廠的數量</button><button type="button" data-k="b">整體經濟的成長</button><button type="button" data-k="c">進口有沒有變少</button></div>
+      <p class="quick__why" hidden>工廠變多、進口變少，都只是手段有沒有做到。政策的最終目標是經濟發展，所以要看整體經濟成長得快不快。</p>
+    </div>
+
+    <h3 id="a2"><i>A2</i><span><span class="nb">實際的成績：</span><span class="nb">成長比別人慢</span></span></h3>
+    <p>用經濟發展這把尺量，課本的答案是沒有：<mark>採用這種政策的國家，成長得比其他國家慢</mark>。</p>
+
+    <div class="cards wide">
+      <div class="card card--go">
+        <h5>尺 1：製造業有沒有長出來</h5>
+        <p lang="en">Encourage manufacturing</p>
+        <p class="card__big">有<small>1950s–60s</small></p>
+      </div>
+      <div class="card card--stop">
+        <h5>尺 2：經濟有沒有發展</h5>
+        <p lang="en">Economic development</p>
+        <p class="card__big">沒有<small>grew more slowly</small></p>
+      </div>
+    </div>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">No, countries adopting these policies grew more slowly than others.<span lang="zh-Hant">沒有，採用這些政策的國家成長得比其他國家慢。</span></blockquote>
+    </div>
+
+    <p>成長比別人慢，選項換句話說成<strong>停滯</strong>（<span class="t" lang="en">stagnation</span>），和 <span class="t" lang="en">grew more slowly than others</span> 指的都是成長表現不好。大家對進口替代「失望」（<span class="t" lang="en">disappointment</span>），就是因為這一欄。</p>
+
+    <h3 id="a3"><i>A3</i><span><span class="nb">為什麼沒長大：</span><span class="nb">投影片列的原因</span></span></h3>
+    <p>課本說，幼稚產業論沒有原本想的那麼站得住：新產業保護了很多年，還是沒有競爭力。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">New industries did not become competitive despite or because of trade restrictions.<span lang="zh-Hant">新產業沒有變得有競爭力，不管是「雖然有」還是「正因為有」貿易限制。</span></blockquote>
+      <p><span class="t" lang="en">because of</span> 是說保護反而害了它：對手被擋在門外，廠商沒有壓力降低成本。這就是第 21 關說的，有了保護，幼稚產業可能永遠長不大（<span class="t" lang="en">never "grow up"</span>）。</p>
+    </div>
+
+    <p>課本接著說，進口替代還有代價，會<strong>浪費資源</strong>（<span class="t" lang="en">wasteful use of resources</span>）。投影片列了三點：</p>
+    <ul class="dots">
+      <li><strong>法規複雜又曠日費時</strong>（<span class="t" lang="en">complex, time-consuming regulations</span>）。誰能進口、進口多少，都要政府核准。老師在旁邊寫了 <span class="t" lang="en">Rent-seeking</span>（<strong>尋租</strong>）：廠商把力氣花在爭取執照和配額這類特權，而不是把東西做得更好。</li>
+      <li><strong>很高的關稅，連需要進口零件的廠商也要付</strong>（<span class="t" lang="en">high tariff rates for consumers, including firms that needed to buy imported inputs</span>）。零件變貴，做出來的東西更難和外國比。第 13 關的有效保護率講的就是這件事。</li>
+      <li><strong>扶植出沒效率的小產業</strong>（<span class="t" lang="en">inefficiently small industries</span>）。這一點下面用圖說明。</li>
+    </ul>
+
+    <p>第三點要連回 Ch7 和 Ch8 的<strong>規模經濟</strong>（<span class="t" lang="en">economies of scale</span>）：工業產品要做得夠多，每單位成本才會低。關稅把工廠關在國內市場裡，而很多開發中國家的國內市場很小。規模做不大，成本降不下來，只好一直靠關稅撐著。</p>
+    <p>下面用汽車工廠來說明（數字是為了說明而舉的例子）：每台成本（萬元）＝ 6 ＋ 240 ÷ 每家的產量（千台），產量越大越便宜。外國大廠規模夠大，每台 8 萬元就能賣，這是世界價格。</p>
+
+    <figure class="fig wide rv" id="fig1">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>1</b></span>
+        <div><h4><span class="nb">市場太小，</span><span class="nb">工廠就長不大，</span><span class="nb">關稅就拿不掉</span></h4><p>拉滑桿改國內市場的大小，再切換有幾家工廠來分這個市場</p></div>
+      </header>
+      <div id="f1-chart"></div>
+      <div class="legend"><span><i class="sw-l"></i>每台成本（平均成本）</span><span><i class="sw-l sw-l--dash"></i>世界價格 8 萬元</span></div>
+      <div class="fig__ctrl">
+        <label for="f1-m">國內市場一年買幾台</label>
+        <input class="rng" id="f1-m" type="range" min="40" max="240" step="20" value="60">
+        <output for="f1-m" id="f1-mo">60<small>千台</small></output>
+      </div>
+      <div class="seg" role="group" aria-label="幾家工廠分這個市場" id="f1-n">
+        <button type="button" data-v="1" aria-pressed="false">只有 1 家</button>
+        <button type="button" data-v="2" aria-pressed="true">2 家平分</button>
+        <button type="button" data-v="4" aria-pressed="false">4 家平分</button>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>每家一年做</dt><dd id="f1-q">30<small>千台</small></dd></div>
+        <div class="stat"><dt>每台成本</dt><dd id="f1-ac">14<small>萬元</small></dd></div>
+        <div class="stat"><dt>世界價格</dt><dd>8<small>萬元</small></dd></div>
+        <div class="stat stat--hot"><dt>撐得住要多少關稅</dt><dd id="f1-t">75<small>%</small></dd></div>
+      </dl>
+      <p class="fig__note" id="f1-note"></p>
+      <figcaption>一開始：市場一年 6 萬台，2 家平分，每家 3 萬台，每台 14 萬元，比世界價格貴 6 萬，要 75% 的關稅才撐得住。市場越小、分的家數越多，需要的關稅越高；1 家要做到 12 萬台以上，成本才追得上外國。</figcaption>
+    </figure>
+
+    <p>下面每一句是不是「大家對進口替代失望」的原因，自己分分看。有幾句是圈題的錯誤選項改寫的。</p>
+
+    <figure class="fig wide rv" id="fig2">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>2</b></span>
+        <div><h4><span class="nb">失望的原因只有一種：</span><span class="nb">實際成績不好</span></h4><p>每一句按一個分類，按下去就會告訴你對不對</p></div>
+      </header>
+      <div id="f2"></div>
+      <figcaption>是原因的句子，都在講實際發生的事：成長慢、產業長不大、浪費資源。不是的句子，要嘛方向相反，要嘛和成績無關。</figcaption>
+    </figure>
+
+    <div class="key">
+      <p class="key__label">一句話記住</p>
+      <p>進口替代的目標是 <span class="t" lang="en">economic development</span>，結果採用的國家 <span class="t" lang="en">grew more slowly than others</span>（<span class="t" lang="en">stagnation</span>），新產業也沒有長大。</p>
+    </div>
+  </section>
+
+  <!-- ═════════ B ═════════ -->
+  <section class="part" id="part-b" data-label="B 周圍的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">B</span>
+      <p class="eyebrow">周圍的相關知識</p>
+      <h2><span class="nb">改走自由化之後，</span><span class="nb">成績好壞參半</span></h2>
+    </header>
+    <p>這一題的錯誤選項不是亂寫的，「成長又快又穩」「創造出世界級的競爭者」都是把事實倒過來。老師的練習題和去年期末考，接著問的是後來的故事：放棄進口替代、改走自由化之後如何。</p>
+
+    <h3 id="b1"><i>B1</i><span><span class="nb">1980 年代中期：</span><span class="nb">對進口替代失去信心</span></span></h3>
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">By the mid-1980s, many governments had lost faith in import substitution and began to liberalize trade.<span lang="zh-Hant">到了 1980 年代中期，很多政府已經對進口替代失去信心，開始讓貿易自由化。</span></blockquote>
+    </div>
+
+    <p><strong>貿易自由化</strong>（<span class="t" lang="en">trade liberalization</span>）就是把關稅和進口限制降下來。投影片說，印度和巴西的關稅「大幅下降」（<span class="t" lang="en">dramatic fall in tariff rates</span>），其他很多開發中國家也降了，只是沒那麼劇烈。下面是課本 Fig. 11-1 的資料。</p>
+
+    <figure class="fig wide rv" id="fig3">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>3</b></span>
+        <div><h4><span class="nb">印度的關稅從 100% 左右，</span><span class="nb">一路降到 10% 左右</span></h4><p>拉滑桿選年份，或直接在圖上左右拖曳</p></div>
+      </header>
+      <div id="f3-chart"></div>
+      <div class="legend"><span><i class="l24-sw-in"></i>印度 India</span><span><i class="l24-sw-br"></i>巴西 Brazil</span><span><i class="sw-l sw-l--hull"></i>全部開發中國家 All developing</span></div>
+      <div class="fig__ctrl">
+        <label for="f3-y">年份</label>
+        <input class="rng" id="f3-y" type="range" min="1981" max="2009" step="1" value="1986">
+        <output for="f3-y" id="f3-yo">1986</output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt><i class="l24-sw-in"></i>印度</dt><dd id="f3-in">約 100<small>%</small></dd></div>
+        <div class="stat"><dt><i class="l24-sw-br"></i>巴西</dt><dd id="f3-br">約 51<small>%</small></dd></div>
+        <div class="stat stat--hot"><dt>全部開發中國家</dt><dd id="f3-all">約 30<small>%</small></dd></div>
+      </dl>
+      <figcaption>資料是課本 Fig. 11-1（World Bank），數字是從投影片的圖上讀出的約略值，印度有些年份沒有資料。重點是趨勢：1980 年代中期以後，關稅一路往下。</figcaption>
+    </figure>
+
+    <p>關稅降下來，貿易量大幅增加。投影片說，開發中國家的貿易佔 GDP 的比率（<span class="t" lang="en">share of trade in GDP</span>）在 1970 到 1998 年間變成 3 倍，大部分發生在 1985 年以後。老師在這裡旁註 (Export+Import)/GDP，也就是<strong>開放程度</strong>（<span class="t" lang="en">openness</span>）。投影片還說，有好幾個開發中國家在變得更開放的同時，達到了「異乎尋常」（<span class="t" lang="en">extraordinary</span>）的成長。注意，這只說兩件事同時發生，沒有說開放造成了成長。</p>
+
+    <h3 id="b2"><i>B2</i><span><span class="nb">自由化有沒有幫助發展：</span><span class="nb">證據是 mixed</span></span></h3>
+    <p>改成自由化，問題就解決了嗎？課本的答案是：<mark>The evidence is mixed</mark>，證據好壞參半。老師在 <span class="t" lang="en">mixed</span> 旁邊註了「不確定」。</p>
+    <p>投影片列了三件事：</p>
+    <ul class="dots">
+      <li><strong>巴西和拉丁美洲</strong>：自由化後成長反而比進口替代時期慢。但<span class="t" lang="en">unstable macroeconomic policies and financial crises</span>（總體政策不穩定、金融危機）也有份，不能全怪自由化。</li>
+      <li><strong>印度</strong>：1980 年代自由化後成長很快，但 <span class="t" lang="en">it is unclear to what degree</span>，說不清楚有多少是自由化的功勞。</li>
+      <li><strong>所得分配</strong>：有些經濟學家認為自由化加劇<strong>所得不平等</strong>（<span class="t" lang="en">income inequality</span>），和 Heckscher-Ohlin 模型的預測一致：貿易讓有的生產要素得利、有的受損。</li>
+    </ul>
+    <p>下面的證據板，自己挑要看哪幾件證據，看結論怎麼變。</p>
+
+    <figure class="fig wide rv" id="fig4">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>4</b></span>
+        <div><h4><span class="nb">只挑一邊的證據，</span><span class="nb">結論就會偏一邊</span></h4><p>按每一張證據卡，把它放進來或拿出去</p></div>
+      </header>
+      <div class="l24-ev" id="f4-cards">
+        <button type="button" data-e="india" aria-pressed="true"><b>印度：自由化後成長很快</b></button>
+        <button type="button" data-e="brazil" aria-pressed="false"><b>巴西：自由化後比進口替代時期慢</b></button>
+        <button type="button" data-e="crisis" aria-pressed="false"><b>但拉美變慢，總體政策和金融危機也有份</b></button>
+        <button type="button" data-e="unclear" aria-pressed="false"><b>但印度的成長有多少來自自由化，說不清楚</b></button>
+        <button type="button" data-e="ineq" aria-pressed="false"><b>有些經濟學家認為自由化加劇所得不平等</b></button>
+      </div>
+      <div class="l24-meter" aria-hidden="true">
+        <div class="l24-meter__track"><span class="l24-meter__pin" id="f4-pin"></span></div>
+        <div class="l24-meter__ends"><span>自由化有幫助</span><span>mixed</span><span>自由化沒幫助</span></div>
+      </div>
+      <p class="fig__note" id="f4-note" aria-live="polite"></p>
+      <figcaption>只放印度，自由化看起來很有效；只放巴西，看起來害了成長。兩張都放、再加上兩張「但是」，就是投影片的結論：好壞參半。</figcaption>
+    </figure>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p>2025 期末考第 18 題問「哪一個不是 mixed 的證據」，把最後一句的 <span class="t" lang="en">inequality</span>（不平等）偷換成 <span class="t" lang="en">equality</span>（平等）。只差兩個字母，意思完全相反。看到 <span class="t" lang="en">income equality</span>，它就不是投影片列的證據。</p>
+    </div>
+
+    <h3 id="b3"><i>B3</i><span><span class="nb">另一條路：</span><span class="nb">東亞的出口導向</span></span></h3>
+    <p>同一時期，東亞走了不一樣的路。第 25 關會細講，這裡先記兩件事。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Instead of import substitution, several countries in East Asia adopted trade policies that promoted exports in targeted industries.<span lang="zh-Hant">東亞有幾個國家沒有走進口替代，而是採取推廣特定目標產業出口的貿易政策。</span></blockquote>
+      <blockquote lang="en">So it is possible to develop through export-oriented growth.<span lang="zh-Hant">所以，透過出口導向的成長來發展是可能的。</span></blockquote>
+    </div>
+
+    <ul class="dots">
+      <li><strong>第一件：發展不一定要靠進口替代。</strong>這些<strong>高績效亞洲經濟體</strong>（<span class="t" lang="en">high-performance Asian economies</span>，HPAE）沒走進口替代，照樣快速成長。一個成功的反例，就推翻了「發展<em>一定需要</em>進口替代」（<span class="t" lang="en">requires</span>）的說法。</li>
+      <li><strong>第二件：但也不能說發展一定要自由貿易。</strong>HPAE 推廣的是 targeted industries 的出口，有政府介入，並不是自由貿易。另外，墨西哥、巴西也大幅自由化、轉向出口，卻沒有同樣的起飛，表示光靠開放不夠，亞洲的奇蹟還有其他重要因素。</li>
+    </ul>
+
+    <p>把成績單放在一起：進口替代的國家成長慢；自由化的國家有的變好、有的沒有。練習題把這個結論濃縮成一句：<span class="t" lang="en">neither trade liberalization nor import substitution is a foolproof strategy for economic development</span>，兩條路都不保證成功。練習題第 11 題拿撒哈拉以南非洲和「其他亞洲國家」來比，投影片沒有這兩個地區的細節，抓住這個大結論就能答。</p>
+  </section>
+
+  <!-- ═════════ C ═════════ -->
+  <section class="part" id="part-c" data-label="C 題目怎麼變">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">C</span>
+      <p class="eyebrow">題目會怎麼變</p>
+      <h2><span class="nb">老師換個問法，</span><span class="nb">你要知道什麼</span></h2>
+    </header>
+    <p>這一章的題目大多在考「哪一種政策，得到什麼評價」。最常見的變法是把主角換掉，或把評價說得太滿。下面的句子有兩個地方可以換，每一種組合都會告訴你對不對。</p>
+
+    <figure class="fig wide rv morph" id="fig5">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>5</b></span>
+        <div><h4>題目變形器</h4><p>換掉句子裡的政策和結果</p></div>
+      </header>
+      <p class="morph__sent" lang="en">Countries that adopted <b data-out="pol">import substitution</b> <b data-out="res">grew more slowly than others</b>.</p>
+      <div class="morph__rows">
+        <div class="morph__row">
+          <span>哪一種政策</span>
+          <div class="seg" role="group" aria-label="哪一種政策" data-slot="pol">
+            <button type="button" data-v="import substitution" aria-pressed="true" lang="en">import substitution</button>
+            <button type="button" data-v="trade liberalization" aria-pressed="false" lang="en">trade liberalization</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>結果怎樣</span>
+          <div class="seg" role="group" aria-label="結果怎樣" data-slot="res">
+            <button type="button" data-v="grew more slowly than others" aria-pressed="true" lang="en">grew more slowly than others</button>
+            <button type="button" data-v="all grew rapidly" aria-pressed="false" lang="en">all grew rapidly</button>
+            <button type="button" data-v="had mixed results" aria-pressed="false" lang="en">had mixed results</button>
+          </div>
+        </div>
+      </div>
+      <div class="verdict is-true" aria-live="polite">
+        <span class="verdict__mark" aria-hidden="true">
+          <svg class="i-yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19.5 7"/></svg>
+          <svg class="i-no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6.5 6.5 17.5 17.5M17.5 6.5 6.5 17.5"/></svg>
+        </span>
+        <h5></h5><p></p>
+      </div>
+    </figure>
+
+    <div class="ways wide">
+      <article class="way rv">
+        <p class="way__no">換法 1</p>
+        <h4>換成「哪一個不是」</h4>
+        <p>把投影片的幾句證據當選項，其中一句偷改一個字。去年改的是 <span class="t" lang="en">inequality</span> 變成 <span class="t" lang="en">equality</span>。遇到這種題目，逐句和投影片原句比對，被改過的那一句就是答案。</p>
+        <p class="src">2025 期末考第 18 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 2</p>
+        <h4>換主角</h4>
+        <p>主角從進口替代換成自由化，評價就從「成長比較慢」變成「好壞參半」。問兩條路放在一起的結論，答案是 <span class="t" lang="en">neither … nor … is a foolproof strategy</span>，帶有 <span class="t" lang="en">always</span> 的選項都太滿。</p>
+        <p class="src">老師練習題 Ch11 第 11 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 3</p>
+        <h4>換成反例</h4>
+        <p>不問進口替代自己，改問東亞的成功說明了什麼。一個沒走進口替代也成功的例子，推翻的是「發展<strong>需要</strong>進口替代」。它不能證明「發展<strong>需要</strong>自由貿易」，因為 HPAE 推廣的是政府挑選的 targeted industries，不是自由貿易，照樣發展起來。拉丁美洲自由化了也沒有起飛，說明的是自由化不保證成功。</p>
+        <p class="src">老師練習題 Ch11 第 12 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 4</p>
+        <h4>換說法</h4>
+        <p>「失望的原因」可以寫成 <span class="t" lang="en">stagnation</span>、<span class="t" lang="en">grew more slowly</span>、<span class="t" lang="en">did not become competitive</span>，或問浪費資源的三個原因。錯誤選項常把事實倒過來，例如「創造了世界級的競爭者」。</p>
+        <p class="src">圈題的選項 A、D；自編變化題</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ D ═════════ -->
+  <section class="part" id="part-d" data-label="D 一頁整理">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">D</span>
+      <p class="eyebrow">一頁整理</p>
+      <h2>考前只看這一頁</h2>
+    </header>
+
+    <div class="sheet rv">
+      <ol>
+        <li>進口替代鼓勵了製造業，但目標是 <span class="t" lang="en">economic development</span>；採用的國家 <span class="t" lang="en">grew more slowly than others</span>（<span class="t" lang="en">stagnation</span>），所以大家失望。</li>
+        <li>浪費資源：<span class="t" lang="en">complex regulations</span>、<span class="t" lang="en">high tariff rates</span>（連進口零件）、<span class="t" lang="en">inefficiently small industries</span>。</li>
+        <li>1980 年代中期以後改走自由化，證據 <span class="t" lang="en">mixed</span>：巴西變慢、印度變快、<span class="t" lang="en">income inequality</span>（不是 <span class="t" lang="en">equality</span>）。</li>
+        <li>東亞推翻「發展需要進口替代」，但不證明「需要自由貿易」，兩條路都不是 <span class="t" lang="en">foolproof</span>。</li>
+      </ol>
+    </div>
+
+    <p class="subhead wide">名詞解釋可以這樣寫</p>
+    <div class="terms wide">
+      <article class="term rv">
+        <h4 lang="en">Import-substituting industrialization</h4>
+        <p class="term__zh">進口替代工業化</p>
+        <p>1980 年代以前很多中低所得國家採用的貿易政策，用關稅和配額限制進口，讓本國產業取代進口品。理論基礎是幼稚產業論，但採用的國家成長得比較慢。</p>
+        <p class="en" lang="en">A trade policy adopted by many low- and middle-income countries before the 1980s that encouraged domestic industries by limiting competing imports. Countries adopting it grew more slowly than others.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Trade liberalization</h4>
+        <p class="term__zh">貿易自由化</p>
+        <p>降低關稅和進口限制，讓貿易更自由。很多開發中國家在 1980 年代中期以後開始這樣做，貿易量大增，但對發展的效果好壞參半。</p>
+        <p class="en" lang="en">Reducing tariffs and other trade barriers. Many developing countries began to liberalize trade in the mid-1980s; the evidence on whether it promoted development is mixed.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Rent-seeking</h4>
+        <p class="term__zh">尋租</p>
+        <p>廠商把資源花在爭取政府給的特權（例如進口許可、配額），而不是用來改善生產。進口替代的複雜法規會鼓勵這種浪費。</p>
+        <p class="en" lang="en">Spending resources to obtain government-granted privileges, such as import licenses, instead of producing more efficiently.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ E ═════════ -->
+  <section class="part" id="part-e" data-label="E 做題">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">E</span>
+      <p class="eyebrow">做題</p>
+      <h2><span class="nb">換你了：</span><span class="nb">1 題圈題，</span><span class="nb">4 題變化題</span></h2>
+    </header>
+
+    <div class="gate" id="gate">
+      <h3>都讀完了嗎</h3>
+      <p><span class="nb">題目是考卷上的英文原文，</span><span class="nb">可以隨時打開中文對照。</span><span class="nb">每答一題，會逐一解釋每個選項。</span></p>
+      <div class="gate__list">
+        <span class="src src--circled">老師圈題 1 題</span>
+        <span class="src">老師練習題 2 題</span>
+        <span class="src src--exam">2025 期末考 1 題</span>
+        <span class="src">自編變化題 1 題</span>
+      </div>
+      <button class="btn" id="gate-btn" type="button">開始做題<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+
+    <div class="quiz" id="quiz" hidden></div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  內容依據 Krugman, Obstfeld and Melitz《International Economics: Theory and Policy》第 12 版第 11 章，以及老師的上課投影片與練習題。
+</footer>
+
+<script src="js/stops.js"></script>
+<script src="js/site.js"></script>
+<script src="js/figs.js"></script>
+<script src="js/l24.js"></script>
+</body>
+</html>

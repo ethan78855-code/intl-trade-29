@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-ch="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 25 關｜東亞奇蹟與出口導向：一起發生，不等於因果｜國貿通關</title>
+<meta name="description" content="國貿期末 29 題，一題一關。第 25 關：老師圈題 Ch11 第 9 題，東亞的出口成長和經濟成長，相關不等於因果。">
+<meta name="theme-color" content="#A34A14">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('gm29.theme'); } catch (e) {}
+  if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t;
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Big+Shoulders+Stencil+Display:wght@900&family=LXGW+WenKai+TC&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<style>
+/* 第 25 關專用：因果關係圖、反例檢查器 */
+.l25-seg-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 12px; }
+.l25-seg-row > span { font-size: 14px; font-weight: 700; color: var(--steel); }
+.l25-dia svg { display: block; width: 100%; max-width: 400px; height: auto; margin: 0 auto; }
+.l25-node rect { fill: var(--paper); stroke: var(--box); stroke-width: 2.5; transition: opacity .3s; }
+.l25-node text { font-size: 15px; font-weight: 700; fill: var(--hull); }
+.l25-node.is-dim { opacity: .28; }
+.l25-node--hot rect { fill: var(--box-tint); }
+.l25-edge { stroke: var(--box); stroke-width: 4; fill: none; stroke-linecap: round; transition: opacity .3s; }
+.l25-edge.is-off { opacity: 0; }
+.l25-ah { fill: var(--box); }
+.l25-corr { stroke: var(--mist); stroke-width: 2.5; stroke-dasharray: 6 6; fill: none; }
+.l25-cap { font-size: 13px; font-weight: 700; fill: var(--steel); }
+.l25-bars-head { margin: 0 0 10px; font-size: 14px; font-weight: 700; color: var(--steel); }
+.l25-claim { margin-top: 14px; padding: 12px 16px; border-left: 4px solid var(--box); background: var(--wash); border-radius: 0 10px 10px 0; font-family: var(--f-en); font-size: 17px; font-weight: 600; line-height: 1.6; }
+.l25-ev { margin-top: 14px; }
+.l25-ev .card { transition: background .25s, box-shadow .25s; }
+.l25-tag { display: inline-block; margin-top: 8px; padding: 2px 12px; border-radius: 99px; background: var(--wash); font-size: 14px; font-weight: 900; color: var(--steel); }
+.l25-ev .card--go .l25-tag { background: var(--go); color: #fff; }
+.l25-ev .card--stop .l25-tag { background: var(--stop); color: #fff; }
+[data-theme="dark"] .l25-ev .card--go .l25-tag, [data-theme="dark"] .l25-ev .card--stop .l25-tag { color: #06122A; }
+.l25-src { font-size: 13px; color: var(--steel); }
+#fig5 .morph__sent b { white-space: normal; }
+</style>
+</head>
+<body data-stop="25">
+
+<div class="bar">
+  <a class="bar__brand" href="index.html"><span class="bar__glyph" aria-hidden="true"></span>國貿通關</a>
+  <div class="bar__where">
+    <span class="bar__stop">25 / 29</span>
+    <span class="bar__part" id="bar-part">東亞奇蹟與出口導向</span>
+  </div>
+  <button class="bar__theme" id="theme-btn" type="button" aria-label="切換深色或淺色">
+    <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>
+    <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg>
+  </button>
+  <span class="bar__read" aria-hidden="true"></span>
+</div>
+
+<div class="hero-wrap">
+  <header class="boxhero">
+    <div class="boxhero__rail" aria-hidden="true"></div>
+    <div class="boxhero__body">
+      <div class="boxhero__code" aria-hidden="true">CH11·Q09<small>25 / 29</small></div>
+      <div>
+        <p class="boxhero__chips"><span class="chip chip--solid">第 25 關</span><span class="chip chip--line">老師圈題 Ch11 第 9 題</span></p>
+        <h1 style="--h1n:5">一起發生，<br>不等於因果</h1>
+        <p class="boxhero__sub">東亞奇蹟與出口導向<span lang="en">Export-oriented growth in East Asia</span></p>
+        <dl class="plate">
+          <div><dt>閱讀</dt><dd>12<small>分鐘</small></dd></div>
+          <div><dt>互動圖</dt><dd>5<small>張</small></dd></div>
+          <div><dt>題目</dt><dd>5<small>題</small></dd></div>
+        </dl>
+      </div>
+      <svg class="boxhero__curve" viewBox="0 0 440 290" role="img" aria-label="南韓 1960 到 2008 年的兩條線一起往上：出口佔 GDP 從約 4% 升到約 53%，每人所得從美國的約 11% 升到約 61%。上方寫著 correlated 不等於 caused。">
+        <path class="hc-axis" d="M40 70V250H400"/>
+        <rect class="hc-box--hot" x="46" y="12" width="144" height="40" rx="6"/>
+        <text class="hc-mid hc-ink" x="118" y="40" text-anchor="middle">correlated</text>
+        <text class="hc-mid" x="206" y="40" text-anchor="middle">≠</text>
+        <rect class="hc-box" x="222" y="12" width="118" height="40" rx="6"/>
+        <text class="hc-mid" x="281" y="40" text-anchor="middle">caused</text>
+        <line class="hc-line" x1="50" y1="80" x2="80" y2="80"/>
+        <text class="hc-cap" x="90" y="85">南韓出口佔 GDP</text>
+        <line class="hc-line2" x1="50" y1="104" x2="80" y2="104"/>
+        <text class="hc-cap" x="90" y="109">南韓所得（美國 = 100）</text>
+        <path class="hc-line2" d="M50 217.9 75 217.6 100 213.7 125 203.8 150 188.8 175 183.7 200 170.2 225 148.9 250 124 275 99.7 300 100.3 325 83.5 350 66.1"/>
+        <path class="hc-line" d="M50 239.2 75 232.6 100 212.8 125 190.9 150 159.1 175 153.7 200 148.9 225 140.2 250 169.3 275 165.4 300 133.3 325 127.3 350 91.9"/>
+        <text class="hc-cap" x="50" y="274" text-anchor="middle">1960</text>
+        <text class="hc-cap" x="350" y="274" text-anchor="middle">2008</text>
+        <g class="hc-pt"><circle class="hc-dot" cx="350" cy="91.9" r="8"/><text x="364" y="102"><tspan class="hc-mid">53</tspan><tspan class="hc-unit" dx="2">%</tspan></text><text class="hc-cap" x="364" y="124">出口</text></g>
+        <g class="hc-pt"><circle class="hc-dot" cx="350" cy="66.1" r="8"/><text x="364" y="76"><tspan class="hc-mid">61</tspan><tspan class="hc-unit" dx="2">%</tspan></text><text class="hc-cap" x="364" y="52">所得</text></g>
+      </svg>
+    </div>
+    <div class="boxhero__rail" aria-hidden="true"></div>
+  </header>
+</div>
+
+<nav class="route" aria-label="這一關的路線">
+  <ol>
+    <li><a href="#part-a" data-part="a"><b>A</b>需要的知識</a></li>
+    <li><a href="#part-b" data-part="b"><b>B</b>周圍的知識</a></li>
+    <li><a href="#part-c" data-part="c"><b>C</b>題目怎麼變</a></li>
+    <li><a href="#part-d" data-part="d"><b>D</b>一頁整理</a></li>
+    <li><a href="#part-e" data-part="e"><b>E</b>做題</a></li>
+  </ol>
+</nav>
+
+<main class="lesson">
+
+  <section class="intro">
+    <p class="lead">前面幾關講的是進口替代：把進口擋在門外，讓本國工廠慢慢長大。結果令人失望，採用的國家成長得比較慢。同一個時期，東亞走了另一條路，<mark>拚命把東西賣到全世界</mark>，出口和整體經濟都長得飛快。</p>
+    <p>老師圈的這一題給你一個觀察：出口成長快的國家，經濟成長也快。然後問這個觀察「證明」了什麼。答對的關鍵不在背歷史，而在分清楚「一起發生」和「誰造成誰」。</p>
+    <div class="takeaway">
+      <h2>讀完這一關，你會</h2>
+      <ul>
+        <li>知道 <span class="t" lang="en">HPAE</span> 是哪些經濟體、走的是推廣出口而不是進口替代，並看懂投影片的兩張資料圖</li>
+        <li>分清 <span class="t" lang="en">correlated</span> 和 <span class="t" lang="en">caused</span>，知道為什麼選項裡的 <span class="t" lang="en">proves</span> 幾乎都說得太滿</li>
+        <li>知道東亞成功的其他因素和拉丁美洲的反例，老師換成問共同點、問政策名稱、問好處，都答得出來</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═════════ A ═════════ -->
+  <section class="part" id="part-a" data-label="A 需要的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">A</span>
+      <p class="eyebrow">這題需要的知識</p>
+      <h2><span class="nb">先看東亞發生了什麼，</span><span class="nb">再問誰造成誰</span></h2>
+    </header>
+
+    <h3 id="a1"><i>A1</i><span><span class="nb">東亞的起飛：</span><span class="nb">出口和經濟一起長大</span></span></h3>
+    <p>1950、60 年代，很多開發中國家走進口替代：用關稅和配額擋住外國貨，把國內市場留給自己的工廠。東亞有幾個經濟體後來改走另一條路（台灣也曾經實行過進口替代）。它們挑出一些產業，幫這些產業把東西賣到國外，這叫<strong>出口推廣</strong>（<span class="t" lang="en">export promotion</span>）。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Instead of import substitution, several countries in East Asia adopted trade policies that promoted exports in targeted industries.<span lang="zh-Hant">東亞有幾個國家不走進口替代，而是採用推廣「目標產業」出口的貿易政策。</span></blockquote>
+      <p>注意 <span class="t" lang="en">targeted industries</span>：政府有挑選、有扶植特定的產業。這和「政府什麼都不管」的自由貿易不一樣，B 段會再用到。</p>
+    </div>
+
+    <p>投影片列出的名單是：日本、香港、台灣、南韓、新加坡、馬來西亞、泰國、印尼、中國。它們的特色是出口部門成長很快，整體經濟也成長很快。課本把它們叫做<strong>高績效亞洲經濟體</strong>（<span class="t" lang="en">high-performance Asian economies</span>，簡稱 <span class="t" lang="en">HPAE</span>），也常說成「亞洲奇蹟」（<span class="t" lang="en">Asian miracle</span>）。台灣和南韓就在名單裡，考題常拿它們當出口推廣的代表。</p>
+    <p>出口有多重要，要看出口佔整個經濟的比例，也就是<strong>出口佔 GDP 的比率</strong>（<span class="t" lang="en">share of exports in GDP</span>）。投影片用這個比率來量一個國家有多<strong>開放</strong>（<span class="t" lang="en">openness</span>）。下面這張圖把投影片的兩張圖放在一起：一張是出口佔 GDP，一張是每人所得相當於美國的幾成。</p>
+
+    <figure class="fig wide rv" id="fig1">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>1</b></span>
+        <div><h4><span class="nb">南韓的出口比率往上衝，</span><span class="nb">所得也一路追上來</span></h4><p>切換兩張圖，拉滑桿或在圖上左右拖曳，看某一年的數字</p></div>
+      </header>
+      <div class="seg" role="group" aria-label="看哪一張圖" id="f1-mode">
+        <button type="button" data-v="exp" aria-pressed="true">出口佔 GDP</button>
+        <button type="button" data-v="gdp" aria-pressed="false">每人所得</button>
+      </div>
+      <div id="f1-chart"></div>
+      <div class="legend"><span><i class="sw-l"></i>南韓</span><span><i class="sw-l sw-l--hull"></i>中國</span><span><i class="sw-l sw-l--dash"></i>印度</span></div>
+      <div class="fig__ctrl">
+        <label for="f1-y">年份</label>
+        <input class="rng" id="f1-y" type="range" min="1960" max="2008" step="1" value="2008">
+        <output for="f1-y" id="f1-yo">2008</output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat stat--hot"><dt>南韓</dt><dd id="f1-kr">52.7<small>%</small></dd></div>
+        <div class="stat"><dt>中國</dt><dd id="f1-cn">37.2<small>%</small></dd></div>
+        <div class="stat"><dt>印度</dt><dd id="f1-in">22.8<small>%</small></dd></div>
+      </dl>
+      <p class="fig__note" id="f1-note"></p>
+      <figcaption>出口佔 GDP 來自投影片 Fig. 11-4，每人所得來自 Fig. 11-3（資料來源 Total Economy Database），數字都是從圖上讀出來的近似值；Fig. 11-3 原本用對數刻度，這裡改成一般刻度。南韓的出口比率在 1960 年代末到 1970 年代初猛衝，所得也從美國的一成左右一路爬到六成；中國從 1970 年代末開始走同一條路；印度兩條線都起得比較晚、比較慢。</figcaption>
+    </figure>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Their policy reforms were followed by a large increase in openness, as measured by their share of exports in GDP.<span lang="zh-Hant">它們的政策改革之後，開放程度大幅上升，開放程度是用出口佔 GDP 的比率來衡量。</span></blockquote>
+      <blockquote lang="en">So it is possible to develop through export-oriented growth.<span lang="zh-Hant">所以，透過出口導向的成長來發展經濟是可能的。</span></blockquote>
+      <p>老師在 <span class="t" lang="en">export-oriented growth</span> 下面寫了「出口導向型經濟成長」。注意投影片用的字是 <span class="t" lang="en">possible</span>（可能），不是 <span class="t" lang="en">always</span>（一定）。</p>
+    </div>
+
+    <div class="quick" data-right="b">
+      <p class="quick__label">先猜猜看</p>
+      <p class="quick__q">看完圖 1，南韓的出口比率和所得一起往上。可以說「出口造成了南韓的成長」嗎？</p>
+      <div class="quick__opts"><button type="button" data-k="a">可以，兩條線一起動</button><button type="button" data-k="b">不能確定</button><button type="button" data-k="c">不行，是成長造成出口</button></div>
+      <p class="quick__why" hidden>兩條線一起動，只告訴你它們「相關」。是出口推動成長、成長推動出口，還是別的東西同時推動兩者，光看這張圖分不出來。說「一定是成長造成出口」也一樣說得太滿。</p>
+    </div>
+
+    <h3 id="a2"><i>A2</i><span><span class="nb">一起發生，</span><span class="nb">不等於誰造成誰</span></span></h3>
+    <p>先看一個和貿易無關的例子。夏天的時候，冰淇淋賣得越多，海邊溺水的人也越多。兩個數字一起上升，但沒有人會說「冰淇淋害人溺水」。真正的原因是天氣熱：天氣熱，買冰淇淋的人變多，去玩水的人也變多。</p>
+    <p>兩個東西一起變動，叫做<strong>相關</strong>（<span class="t" lang="en">correlated</span>，名詞是 <span class="t" lang="en">correlation</span>）。一個東西真的讓另一個東西改變，叫做<strong>因果</strong>（<span class="t" lang="en">caused</span>，名詞是 <span class="t" lang="en">causation</span>）。資料只能直接看到相關。<mark>看到兩件事一起發生，背後至少有三種可能。</mark></p>
+    <ol class="chain wide">
+      <li><b>出口帶動成長</b><small lang="en">exports → growth</small></li>
+      <li><b>成長帶動出口</b><small lang="en">growth → exports</small></li>
+      <li class="is-end"><b>第三個因素帶動兩者</b><small lang="en">something else → both</small></li>
+    </ol>
+    <p>第一種是大家直覺會想到的：拚出口，賺到外國市場，經濟就長大。第二種倒過來：經濟先長大，工廠變多、變有效率，東西才賣得出去，叫<strong>反向因果</strong>（<span class="t" lang="en">reverse causation</span>）。第三種是冰淇淋那種情況：有別的東西同時推動出口和成長。投影片就舉了這樣的因素：高儲蓄和高投資，可能同時讓整體經濟和出口部門都快速成長。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">It's unclear if the high volume of exports and imports caused rapid economic growth or was merely correlated with rapid economic growth.<span lang="zh-Hant">大量的出口和進口，到底是「造成」了快速的經濟成長，還是只是和快速成長「一起出現」，目前並不清楚。</span></blockquote>
+      <p>投影片把 <span class="t" lang="en">caused</span> 和 <span class="t" lang="en">correlated</span> 兩個字印成斜體，就是要你注意這兩個字的差別。老師圈的題目整題都在考這一句。</p>
+    </div>
+
+    <p>三種故事都會產生一模一樣的資料，所以光看資料分不出來。要分出來，得「動手改一個東西」，看另一個東西會不會跟著變。下面這張圖讓你自己做這個實驗。</p>
+
+    <figure class="fig wide rv" id="fig2">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>2</b></span>
+        <div><h4><span class="nb">同樣的資料，</span><span class="nb">三種故事，</span><span class="nb">實驗結果不一樣</span></h4><p>先選一個故事，再按「實驗」，看 B 國的經濟成長會不會跟著變</p></div>
+      </header>
+      <div class="l25-seg-row">
+        <span>假設真相是</span>
+        <div class="seg" role="group" aria-label="假設哪一個故事是真的" id="f2-story">
+          <button type="button" data-v="ex" aria-pressed="true">出口帶動成長</button>
+          <button type="button" data-v="gr" aria-pressed="false">成長帶動出口</button>
+          <button type="button" data-v="sv" aria-pressed="false">儲蓄投資帶動兩者</button>
+        </div>
+      </div>
+      <div class="split" style="margin-top:16px">
+        <div class="l25-dia" id="f2-dia"></div>
+        <div>
+          <p class="l25-bars-head">每年成長率（為了說明而舉的例子）</p>
+          <div id="f2-bars"></div>
+        </div>
+      </div>
+      <div class="l25-seg-row">
+        <span>做什麼</span>
+        <div class="seg" role="group" aria-label="要不要做實驗" id="f2-exp">
+          <button type="button" data-v="0" aria-pressed="true">只看資料</button>
+          <button type="button" data-v="1" aria-pressed="false">實驗：硬把 B 國的出口推高</button>
+        </div>
+      </div>
+      <p class="fig__note" id="f2-note"></p>
+      <figcaption>只看資料的時候，三個故事的長條完全一樣：A 國兩個都快，B 國兩個都慢。差別只有在實驗之後才看得出來：只有在「出口帶動成長」的世界，把出口推高才會讓成長變快。數字是為了說明而舉的例子。</figcaption>
+    </figure>
+
+    <aside class="tag">
+      <p class="tag__label">白話說</p>
+      <p>班上補習最多的同學成績最好，不代表補習一定有用。可能是成績好的人本來就比較認真，認真讓他既去補習、又考得好。</p>
+    </aside>
+
+    <h3 id="a3"><i>A3</i><span><span class="nb">為什麼「proves」的選項</span><span class="nb">都說得太滿</span></span></h3>
+    <p>回到老師圈的題目。題幹給的是 <span class="t" lang="en">high correlation</span>，也就是「高度相關」。五個選項裡有四個用 <span class="t" lang="en">proves</span>（證明）開頭，各自「證明」了一件比相關更強的事：</p>
+    <ul class="dots">
+      <li>推廣出口的政策會帶來快速成長：這是因果，方向是「出口 → 成長」。</li>
+      <li>自由貿易導向會帶來快速成長：一樣是因果，而且 HPAE 推的是 <span class="t" lang="en">targeted industries</span>，不等於自由貿易。</li>
+      <li>出口幫助成長、進口阻礙成長：HPAE 的進口也很多，資料看不到「進口有害」。</li>
+      <li>貿易政策是最重要的政策：投影片還列了其他因素（B1）。</li>
+    </ul>
+    <p>只有一個選項反過來說：這個相關<strong>不能證明</strong>貿易自由化<strong>一定</strong>帶來快速成長（<span class="t" lang="en">does not prove … always leads to</span>）。這句話很保守，而且有反例撐腰：墨西哥和巴西也開放了，卻沒有起飛。</p>
+
+    <figure class="fig wide rv" id="fig3">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>3</b></span>
+        <div><h4><span class="nb">相關只撐得住「有關」和「可能」，</span><span class="nb">撐不住「證明」和「一定」</span></h4><p>每一句按一個分類，馬上會告訴你為什麼</p></div>
+      </header>
+      <div id="f3"></div>
+      <figcaption>判斷的方法：先找句子裡的強度字。positively related、possible、could have 都是資料撐得住的說法；proves、always、most important、impede 都比資料說得多。</figcaption>
+    </figure>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p>「不能證明一定會」不等於「證明了不會」。選項 E 沒有說貿易自由化沒用，它只說相關證明不了「一定有用」。如果老師把 E 改成 <span class="t" lang="en">proves that trade liberalization never helps growth</span>，那又說得太滿了，因為東亞的出口和成長確實是正相關。</p>
+    </div>
+
+    <div class="key">
+      <p class="key__label">一句話記住</p>
+      <p>資料給你 <span class="t" lang="en">correlation</span>，只能說 <span class="t" lang="en">related</span>。看到 <span class="t" lang="en">proves</span>、<span class="t" lang="en">always</span>、<span class="t" lang="en">most important</span>，先懷疑它說得太滿。</p>
+    </div>
+  </section>
+
+  <!-- ═════════ B ═════════ -->
+  <section class="part" id="part-b" data-label="B 周圍的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">B</span>
+      <p class="eyebrow">周圍的相關知識</p>
+      <h2><span class="nb">東亞成功的其他原因，</span><span class="nb">和幾個容易混的字</span></h2>
+    </header>
+    <p>這一題的錯誤選項不是亂寫的，每一個都對應到一個真的觀念：其他成功因素、拉丁美洲的反例、自由貿易和開放的差別。把它們也弄懂，老師換個方向問就不會被騙。</p>
+
+    <h3 id="b1"><i>B1</i><span><span class="nb">除了出口，</span><span class="nb">東亞還有什麼</span></span></h3>
+    <p>投影片在講完「不清楚是因果還是相關」之後，馬上列了三個可能也很重要的因素：</p>
+    <div class="cards cards--3 wide rv">
+      <div class="card card--box">
+        <h5>高儲蓄與高投資</h5>
+        <p lang="en">High saving and investment rates</p>
+        <p>大家把錢存起來，拿去蓋工廠、買機器。這可能同時讓整體經濟和出口部門一起快速成長，正好是 A2 的第三種故事。</p>
+      </div>
+      <div class="card card--box">
+        <h5>教育快速普及</h5>
+        <p lang="en">Rapid growth in education</p>
+        <p>教育讓識字和算術能力普遍提高，勞工更有生產力。老師在投影片上把 <span lang="en">literacy and numeracy rates</span> 註記成「高識字與算術率」。</p>
+      </div>
+      <div class="card card--box">
+        <h5>其他經濟改革</h5>
+        <p lang="en">Other economic reforms</p>
+        <p>這些國家改的不只是貿易政策，還做了其他經濟方面的改革。</p>
+      </div>
+    </div>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">High saving and investment rates could have led to both rapid economic growth in general and rapid economic growth in export sectors.<span lang="zh-Hant">高儲蓄率和高投資率，可能同時帶來整體經濟的快速成長，以及出口部門的快速成長。</span></blockquote>
+      <blockquote lang="en">However, Latin American nations such as Mexico and Brazil, which also sharply liberalized trade and shifted toward exports, did not see comparable economic takeoffs.<span lang="zh-Hant">然而，墨西哥、巴西等拉丁美洲國家也大幅開放貿易、轉向出口，卻沒有出現可以相比的經濟起飛。</span></blockquote>
+      <blockquote lang="en">These Latin American results suggest that other factors must have played a crucial role in the Asian miracle.<span lang="zh-Hant">拉丁美洲的結果顯示，在亞洲奇蹟裡，一定還有其他因素扮演了關鍵角色。</span></blockquote>
+    </div>
+
+    <p>如果「開放貿易、轉向出口」就一定能起飛，墨西哥和巴西也應該起飛。它們沒有，所以光靠貿易政策解釋不了東亞。「貿易政策最重要」（<span class="t" lang="en">the most important policy area</span>）、「貿易政策壓過其他因素」（<span class="t" lang="en">dominated other considerations</span>）這類選項都不能選。</p>
+
+    <h3 id="b2"><i>B2</i><span><span class="nb">「一定」只要一個反例</span><span class="nb">就推翻</span></span></h3>
+    <p>題目裡常出現兩種很強的說法：「一定會」（<span class="t" lang="en">always</span>）和「一定需要」（<span class="t" lang="en">requires</span>）。這種話很好推翻，只要找到<strong>一個反例</strong>就夠了。反過來，「可能」（<span class="t" lang="en">possible</span>）很好成立，只要找到<strong>一個成功的例子</strong>就夠了。</p>
+    <p>這一章剛好有三筆證據，都來自投影片。下面選一句說法，看每一筆證據對它是支持、反例，還是沒關係。</p>
+
+    <figure class="fig wide rv" id="fig4">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>4</b></span>
+        <div><h4><span class="nb">「一定」怕反例，</span><span class="nb">「可能」只要一個例子</span></h4><p>選一句說法，看三筆證據怎麼判它</p></div>
+      </header>
+      <div class="seg" role="group" aria-label="選一句說法" id="f4-claim">
+        <button type="button" data-v="req" aria-pressed="true">發展一定需要進口替代</button>
+        <button type="button" data-v="alw" aria-pressed="false">自由化一定帶來快速成長</button>
+        <button type="button" data-v="isi" aria-pressed="false">進口替代促進了發展</button>
+        <button type="button" data-v="pos" aria-pressed="false">可以靠出口導向發展</button>
+      </div>
+      <p class="l25-claim" lang="en" id="f4-en">Economic development requires import substitution policies.</p>
+      <div class="cards cards--3 l25-ev">
+        <div class="card" id="f4-e1">
+          <h5>東亞 HPAE</h5>
+          <p class="l25-src">投影片 11-19、11-20</p>
+          <p>不走進口替代，改推廣出口，出口和經濟都快速成長。</p>
+          <p><span class="l25-tag" id="f4-t1">反例</span></p>
+        </div>
+        <div class="card" id="f4-e2">
+          <h5>墨西哥、巴西</h5>
+          <p class="l25-src">投影片 11-20</p>
+          <p>大幅開放貿易、轉向出口，卻沒有類似的經濟起飛。</p>
+          <p><span class="l25-tag" id="f4-t2">沒關係</span></p>
+        </div>
+        <div class="card" id="f4-e3">
+          <h5>1950–60 年代的拉丁美洲</h5>
+          <p class="l25-src">投影片 11-11</p>
+          <p>走進口替代，製造業發展起來了，但成長得比其他國家慢。</p>
+          <p><span class="l25-tag" id="f4-t3">不支持</span></p>
+        </div>
+      </div>
+      <p class="fig__note" id="f4-note"></p>
+      <figcaption>同一筆證據，對不同的說法有不同的意義。東亞的成功推翻「一定需要進口替代」，卻證明不了「自由化一定成功」；墨西哥和巴西推翻「自由化一定成功」，卻不推翻「可以靠出口導向發展」。</figcaption>
+    </figure>
+
+    <p>練習題第 12 題就是第一句的考法：HPAE 的成功 <span class="t" lang="en">rejects the belief that economic development requires import substitution policies</span>。它也有陷阱選項說成功的發展「需要」自由貿易，那又說得太滿了。這一題在第 24 關做。</p>
+
+    <h3 id="b3"><i>B3</i><span><span class="nb">出口導向、開放、自由貿易，</span><span class="nb">三個不一樣的字</span></span></h3>
+    <p>這幾個字在選項裡很常一起出現，意思卻不同：</p>
+    <ul class="dots">
+      <li><strong>出口導向</strong>（<span class="t" lang="en">export-oriented growth</span>，練習題也寫成 <span class="t" lang="en">export-led growth</span>）和<strong>出口推廣</strong>（<span class="t" lang="en">export promotion</span>）：講的是發展的路線，靠把東西賣到世界市場來成長。和它對立的是<strong>進口替代</strong>（<span class="t" lang="en">import substitution</span>）。</li>
+      <li><strong>開放</strong>（<span class="t" lang="en">openness</span>）：講的是結果，貿易量相對於經濟規模有多大。投影片 11-20 用出口佔 GDP 來量；老師在投影片 11-14 寫的是（出口 + 進口）÷ GDP。兩種都是「貿易佔經濟的比例」。</li>
+      <li><strong>自由貿易</strong>（<span class="t" lang="en">free trade</span>）：講的是政策，政府不用關稅、配額、補貼去干預貿易。</li>
+    </ul>
+    <p><mark>開放是結果，自由貿易是政策，兩個不一樣。</mark>HPAE 全都很開放，進出口相對於產出都很多；但它們推廣的是政府挑出來的 <span class="t" lang="en">targeted industries</span>，不能說它們「全都一貫支持自由貿易」。練習題第 14 題就在考這個差別。</p>
+
+    <div class="cmp wide rv">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col"><span class="sr">比較項目</span></th>
+            <th scope="col"><span lang="en">Import substitution</span>進口替代</th>
+            <th scope="col"><span lang="en">Export promotion</span>出口推廣</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">政府做什麼</th><td>用關稅、配額擋住進口，把國內市場留給本國廠商</td><td>挑出目標產業，推廣它們的出口<br><span class="t" lang="en">targeted industries</span></td></tr>
+          <tr><th scope="row">廠商主要賣給誰</th><td>國內市場</td><td>世界市場</td></tr>
+          <tr><th scope="row">代表</th><td>1950–60 年代的拉丁美洲</td><td>日本、台灣、南韓等 HPAE</td></tr>
+          <tr><th scope="row">投影片上的結果</th><td>成長得比其他國家慢</td><td>出口和整體經濟都快速成長</td></tr>
+          <tr><th scope="row">在哪一關</th><td>第 23、24 關</td><td>這一關</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>最後是出口導向的好處（練習題第 10 題）。期中考學過，一個國家在自己相對做得比較好的東西上有<strong>比較利益</strong>（<span class="t" lang="en">comparative advantage</span>）。把資源放在這些產業，再賣到全世界，就是在<strong>發揮本國的比較利益</strong>（<span class="t" lang="en">exploit domestic comparative advantages</span>）。另外，世界市場比國內市場大得多，工廠可以做大量，享受第 1 關的規模經濟。進口替代剛好相反，投影片說它養出了「沒效率的小產業」（<span class="t" lang="en">inefficiently small industries</span>）。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">These high-performance Asian economies (HPAE) generated a high volume of exports and imports relative to total production.<span lang="zh-Hant">這些高績效亞洲經濟體的出口和進口，相對於總產出都很大。</span></blockquote>
+      <p>出口<strong>和進口</strong>都很大，所以「降低整體進口」「進口阻礙成長」這類選項都和投影片衝突。</p>
+    </div>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p>練習題第 10 題有個選項是 <span class="t" lang="en">diseconomies of large-scale production</span>。<span class="t" lang="en">Diseconomies</span> 是規模不經濟，越做越貴，沒有人能從中得到好處。賣到世界市場能享受的是 <span class="t" lang="en">economies of scale</span>。只差一個字首，要看清楚。</p>
+    </div>
+  </section>
+
+  <!-- ═════════ C ═════════ -->
+  <section class="part" id="part-c" data-label="C 題目怎麼變">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">C</span>
+      <p class="eyebrow">題目會怎麼變</p>
+      <h2><span class="nb">老師換個問法，</span><span class="nb">你要知道什麼</span></h2>
+    </header>
+    <p>這一題的句子有兩個地方可以換：動詞是「證明」還是「不能證明」，後面接的說法是哪一句。先自己換換看。每一種組合，下面都會告訴你這句話對不對，錯的話錯在哪裡。</p>
+
+    <figure class="fig wide rv morph" id="fig5">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>5</b></span>
+        <div><h4>題目變形器</h4><p>換掉句子裡的兩個詞</p></div>
+      </header>
+      <p class="morph__sent" lang="en">The high correlation between rapid growth in exports and rapid economic growth in East Asia <b data-out="v">does not prove</b> that <b data-out="c">trade liberalization always leads to rapid growth</b>.</p>
+      <div class="morph__rows">
+        <div class="morph__row">
+          <span>動詞</span>
+          <div class="seg" role="group" aria-label="動詞" data-slot="v">
+            <button type="button" data-v="proves" aria-pressed="false" lang="en">proves</button>
+            <button type="button" data-v="does not prove" aria-pressed="true" lang="en">does not prove</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>說法</span>
+          <div class="seg" role="group" aria-label="說法" data-slot="c">
+            <button type="button" data-v="export promotion leads to rapid growth" aria-pressed="false" lang="en">export promotion leads to rapid growth</button>
+            <button type="button" data-v="trade liberalization always leads to rapid growth" aria-pressed="true" lang="en">trade liberalization always leads to rapid growth</button>
+            <button type="button" data-v="trade policy is the most important factor" aria-pressed="false" lang="en">trade policy is the most important factor</button>
+            <button type="button" data-v="exports and growth were positively related" aria-pressed="false" lang="en">exports and growth were positively related</button>
+          </div>
+        </div>
+      </div>
+      <div class="verdict is-true" aria-live="polite">
+        <span class="verdict__mark" aria-hidden="true">
+          <svg class="i-yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19.5 7"/></svg>
+          <svg class="i-no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6.5 6.5 17.5 17.5M17.5 6.5 6.5 17.5"/></svg>
+        </span>
+        <h5></h5><p></p>
+      </div>
+    </figure>
+
+    <div class="ways wide">
+      <article class="way rv">
+        <p class="way__no">換法 1</p>
+        <h4>倒過來問：能清楚說明什麼</h4>
+        <p>不問「證明不了什麼」，改問 HPAE 的奇蹟「清楚說明了」什麼（<span class="t" lang="en">illustrates a clear case in which</span>）。能清楚說的只有相關：出口和成長是正相關（<span class="t" lang="en">positively related</span>）。「出口被成長帶動」和「成長由出口決定」都是在講因果方向，投影片說那不清楚。</p>
+        <p class="src">老師練習題 Ch11 第 15 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 2</p>
+        <h4>換成問政策的名字</h4>
+        <p>題目給台灣和南韓，問它們走的是哪一種工業化政策。答案是出口推廣（<span class="t" lang="en">export promotion</span>）。進口替代是拉丁美洲那一條路；傾銷是廠商的定價行為，不是國家的工業化政策。</p>
+        <p class="src">老師練習題 Ch11 第 13 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 3</p>
+        <h4>換成問共同點</h4>
+        <p>問 HPAE「全都」有什麼共同點（<span class="t" lang="en">have all …</span>）。唯一撐得住的是全都對國際貿易保持開放（<span class="t" lang="en">maintained openness to international trade</span>）。「全都一貫支持自由貿易」錯在開放不等於自由貿易；「全都一貫進口替代」方向完全相反。</p>
+        <p class="src">老師練習題 Ch11 第 14 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 4</p>
+        <h4>換成問好處</h4>
+        <p>問出口導向的成長會帶來什麼（<span class="t" lang="en">Export-led growth tends to</span>）。答案是發揮本國的比較利益（<span class="t" lang="en">exploit domestic comparative advantages</span>）。小心 <span class="t" lang="en">diseconomies</span> 這個字首陷阱，也小心「降低整體進口」，HPAE 的進口也很多。</p>
+        <p class="src">老師練習題 Ch11 第 10 題</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ D ═════════ -->
+  <section class="part" id="part-d" data-label="D 一頁整理">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">D</span>
+      <p class="eyebrow">一頁整理</p>
+      <h2>考前只看這一頁</h2>
+    </header>
+
+    <div class="sheet rv">
+      <ol>
+        <li><span class="t" lang="en">HPAE</span>：日本、香港、台灣、南韓、新加坡、馬來西亞、泰國、印尼、中國。不走進口替代，推廣 <span class="t" lang="en">targeted industries</span> 的出口（<span class="t" lang="en">export promotion</span>）。</li>
+        <li>出口快速成長和經濟快速成長 <span class="t" lang="en">correlated</span>，但是否 <span class="t" lang="en">caused</span> 不清楚。所以 <span class="t" lang="en">proves …</span> 的選項都錯，<span class="t" lang="en">does not prove … always</span> 對，<span class="t" lang="en">positively related</span> 對。</li>
+        <li>其他因素：高儲蓄與投資（可能同時帶動兩者）、教育、其他經濟改革。墨西哥、巴西也開放、轉向出口卻沒起飛，所以貿易政策不是唯一或最重要的原因。</li>
+        <li>開放（<span class="t" lang="en">openness</span>，出口佔 GDP）是結果，自由貿易是政策。HPAE 全都開放，但不是全都一貫自由貿易。</li>
+        <li><span class="t" lang="en">Export-led growth</span> 發揮 <span class="t" lang="en">comparative advantage</span>；HPAE 進口也很多。<span class="t" lang="en">Possible</span> 只要一個例子，<span class="t" lang="en">always</span>、<span class="t" lang="en">requires</span> 一個反例就推翻。</li>
+      </ol>
+    </div>
+
+    <p class="subhead wide">名詞解釋可以這樣寫</p>
+    <div class="terms wide">
+      <article class="term rv">
+        <h4 lang="en">High-performance Asian economies (HPAE)</h4>
+        <p class="term__zh">高績效亞洲經濟體</p>
+        <p>日本、香港、台灣、南韓、新加坡等東亞經濟體。它們不走進口替代，推廣目標產業的出口，出口部門和整體經濟都快速成長，進出口相對於產出都很大。</p>
+        <p class="en" lang="en">East Asian economies such as Japan, Taiwan and South Korea that promoted exports in targeted industries instead of import substitution, and experienced rapid growth in exports and in the economy as a whole.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Export-oriented growth</h4>
+        <p class="term__zh">出口導向型經濟成長</p>
+        <p>靠把產品賣到世界市場來帶動經濟發展的路線，也叫 export-led growth。東亞的經驗顯示這條路是可能的，但不保證一定成功。</p>
+        <p class="en" lang="en">Economic development driven by selling goods to world markets. The HPAE experience shows that it is possible to develop through export-oriented growth.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Export promotion</h4>
+        <p class="term__zh">出口推廣</p>
+        <p>政府挑出目標產業，推廣它們的出口的工業化政策。和進口替代相反，台灣和南韓是代表。</p>
+        <p class="en" lang="en">An industrialization policy that promotes exports in targeted industries, in contrast to import substitution.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Openness</h4>
+        <p class="term__zh">開放程度</p>
+        <p>一國的貿易量相對於經濟規模有多大，投影片用出口佔 GDP 的比率來量。開放是結果，不等於自由貿易政策。</p>
+        <p class="en" lang="en">The size of a country's trade relative to its economy, measured by the share of exports in GDP.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Correlation versus causation</h4>
+        <p class="term__zh">相關與因果</p>
+        <p>兩件事一起變動是相關；一件事真的造成另一件事改變是因果。東亞的出口和成長高度相關，但不清楚是出口造成成長、成長帶動出口，還是儲蓄投資等因素同時造成兩者。</p>
+        <p class="en" lang="en">Two variables can move together without one causing the other. It is unclear if high exports caused rapid growth in Asia or were merely correlated with it.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ E ═════════ -->
+  <section class="part" id="part-e" data-label="E 做題">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">E</span>
+      <p class="eyebrow">做題</p>
+      <h2><span class="nb">換你了：</span><span class="nb">1 題圈題，</span><span class="nb">4 題變化題</span></h2>
+    </header>
+
+    <div class="gate" id="gate">
+      <h3>都讀完了嗎</h3>
+      <p><span class="nb">題目是考卷上的英文原文，</span><span class="nb">可以隨時打開中文對照。</span><span class="nb">每答一題，會逐一解釋每個選項。</span></p>
+      <div class="gate__list">
+        <span class="src src--circled">老師圈題 1 題</span>
+        <span class="src">老師練習題 4 題</span>
+      </div>
+      <button class="btn" id="gate-btn" type="button">開始做題<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+
+    <div class="quiz" id="quiz" hidden></div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  內容依據 Krugman, Obstfeld and Melitz《International Economics: Theory and Policy》第 12 版第 11 章，以及老師的上課投影片與練習題。
+</footer>
+
+<script src="js/stops.js"></script>
+<script src="js/site.js"></script>
+<script src="js/figs.js"></script>
+<script src="js/l25.js"></script>
+</body>
+</html>

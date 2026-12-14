@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-ch="9">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 13 關｜有效保護率：零件也課稅，保護就縮水｜國貿通關</title>
+<meta name="description" content="國貿期末 29 題，一題一關。第 13 關：老師圈題 Ch9 第 9 題，附加價值與有效保護率。">
+<meta name="theme-color" content="#6D28D9">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('gm29.theme'); } catch (e) {}
+  if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t;
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Big+Shoulders+Stencil+Display:wght@900&family=LXGW+WenKai+TC&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<style>
+/* 第 13 關專用：把售價疊成「零件 + 附加價值」的直條 */
+.l13-cols { display: flex; align-items: flex-end; justify-content: center; gap: clamp(20px, 7vw, 64px); padding: 50px 4px 0; }
+.l13-col { flex: 0 1 156px; min-width: 0; text-align: center; transition: opacity .3s; }
+.l13-col.is-off { opacity: 0; }
+.l13-col__stack { position: relative; height: 250px; display: flex; flex-direction: column-reverse; border-bottom: 2px solid var(--hull); }
+.l13-col__sum { position: absolute; left: 0; right: 0; bottom: calc(var(--v) / var(--max) * 100% + 6px); font-family: var(--f-code); font-weight: 800; font-size: 24px; line-height: 1; color: var(--hull); }
+.l13-col__sum small { display: block; margin-bottom: 3px; font-family: var(--f-body); font-size: 12.5px; font-weight: 700; letter-spacing: .04em; color: var(--steel); }
+.l13-seg { flex: none; height: calc(var(--v) / var(--max) * 100%); min-height: 0; display: grid; place-content: center; gap: 3px; overflow: hidden; font-size: 12.5px; font-weight: 700; line-height: 1.2; }
+.l13-seg b { display: block; font-family: var(--f-code); font-weight: 800; font-size: 22px; line-height: 1; letter-spacing: 0; }
+.l13-seg--parts { background: color-mix(in srgb, var(--mist) 34%, var(--paper)); color: var(--hull); }
+.l13-seg--tax { background: color-mix(in srgb, var(--stop) 46%, var(--paper)); color: var(--hull); }
+.l13-seg--whole { background: color-mix(in srgb, var(--box) 26%, var(--paper)); color: var(--hull); border-radius: 4px 4px 0 0; }
+.l13-seg--va { background: var(--box); color: #fff; border-radius: 4px 4px 0 0; }
+[data-theme="dark"] .l13-seg--va { color: #06122A; }
+.l13-seg.is-thin span { display: none; }
+.l13-seg.is-tiny > * { display: none; }
+.l13-col__cap { margin-top: 8px; font-size: 14px; font-weight: 700; line-height: 1.5; color: var(--steel); }
+.l13-side { align-self: center; }
+.l13-side .stats { margin-top: 0; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.l13-tblnote { margin-top: 10px; font-size: 14px; line-height: 1.7; color: var(--steel); }
+/* 大標第一行有六個字，雙欄版面時縮小一點才不會斷成三行 */
+@media (min-width: 861px) {
+}
+@media (max-width: 860px) {
+  .l13-side .stats { margin-top: 14px; }
+}
+@media (max-width: 640px) {
+  .l13-col__stack { height: 220px; }
+  .l13-seg b { font-size: 20px; }
+}
+</style>
+</head>
+<body data-stop="13">
+
+<div class="bar">
+  <a class="bar__brand" href="index.html"><span class="bar__glyph" aria-hidden="true"></span>國貿通關</a>
+  <div class="bar__where">
+    <span class="bar__stop">13 / 29</span>
+    <span class="bar__part" id="bar-part">有效保護率</span>
+  </div>
+  <button class="bar__theme" id="theme-btn" type="button" aria-label="切換深色或淺色">
+    <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>
+    <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg>
+  </button>
+  <span class="bar__read" aria-hidden="true"></span>
+</div>
+
+<div class="hero-wrap">
+  <header class="boxhero">
+    <div class="boxhero__rail" aria-hidden="true"></div>
+    <div class="boxhero__body">
+      <div class="boxhero__code" aria-hidden="true">CH09·Q09<small>13 / 29</small></div>
+      <div>
+        <p class="boxhero__chips"><span class="chip chip--solid">第 13 關</span><span class="chip chip--line">老師圈題 Ch9 第 9 題</span></p>
+        <h1 style="--h1n:6">零件也課稅，<br>保護就縮水</h1>
+        <p class="boxhero__sub">有效保護率<span lang="en">Effective rate of protection</span></p>
+        <dl class="plate">
+          <div><dt>閱讀</dt><dd>15<small>分鐘</small></dd></div>
+          <div><dt>互動圖</dt><dd>6<small>張</small></dd></div>
+          <div><dt>題目</dt><dd>5<small>題</small></dd></div>
+        </dl>
+      </div>
+      <svg class="boxhero__curve" viewBox="0 0 440 290" role="img" aria-label="兩根長條比較一台車的售價怎麼分。自由貿易時車價 8,000，零件 6,000，附加價值 2,000。課 25% 關稅後車價 10,000，零件一樣是 6,000，附加價值變成 4,000，多了 100%。">
+        <path class="hc-axis" d="M24 252H256"/>
+        <rect class="hc-box" x="40" y="132" width="88" height="120"/>
+        <text class="hc-cap" x="84" y="190" text-anchor="middle">零件</text>
+        <text class="hc-mid" x="84" y="216" text-anchor="middle">6,000</text>
+        <g class="hc-pt"><rect class="hc-box--hot" x="40" y="92" width="88" height="40"/><text class="hc-mid hc-ink" x="84" y="120" text-anchor="middle">2,000</text></g>
+        <text class="hc-cap" x="84" y="274" text-anchor="middle">自由貿易</text>
+        <rect class="hc-box" x="152" y="132" width="88" height="120"/>
+        <text class="hc-cap" x="196" y="190" text-anchor="middle">零件</text>
+        <text class="hc-mid" x="196" y="216" text-anchor="middle">6,000</text>
+        <g class="hc-pt"><rect class="hc-box--hot" x="152" y="52" width="88" height="80"/><text class="hc-cap hc-ink" x="196" y="84" text-anchor="middle">附加價值</text><text class="hc-mid hc-ink" x="196" y="110" text-anchor="middle">4,000</text></g>
+        <text class="hc-cap" x="196" y="274" text-anchor="middle">課 25% 關稅</text>
+        <g class="hc-pt"><text class="hc-cap" x="272" y="112">附加價值多了</text><text class="hc-big" x="270" y="168">+100%</text></g>
+        <text class="hc-cap" x="272" y="198">關稅稅率只有 25%</text>
+      </svg>
+    </div>
+    <div class="boxhero__rail" aria-hidden="true"></div>
+  </header>
+</div>
+
+<nav class="route" aria-label="這一關的路線">
+  <ol>
+    <li><a href="#part-a" data-part="a"><b>A</b>需要的知識</a></li>
+    <li><a href="#part-b" data-part="b"><b>B</b>周圍的知識</a></li>
+    <li><a href="#part-c" data-part="c"><b>C</b>題目怎麼變</a></li>
+    <li><a href="#part-d" data-part="d"><b>D</b>一頁整理</a></li>
+    <li><a href="#part-e" data-part="e"><b>E</b>做題</a></li>
+  </ol>
+</nav>
+
+<main class="lesson">
+
+  <section class="intro">
+    <p class="lead">前兩關算的是整個市場的帳：關稅讓國內價格上升，生產者賺，消費者賠。這一關把鏡頭拉近到一家工廠。關稅表上一樣寫著 25%，這家工廠實際受到的保護可能是 100%，可能只有 25%，也可能是負的，要看<mark>它買的零件有沒有也被課稅</mark>。</p>
+    <p>衡量這件事的指標叫<strong>有效保護率</strong>。老師圈的這一題只問方向：電腦的關稅沒有變，政府另外對進口的半導體零件開始課稅，電腦產業受到的保護會變多還是變少。題目只有一句話，但要先懂「附加價值」這個詞才答得出來。</p>
+    <div class="takeaway">
+      <h2>讀完這一關，你會</h2>
+      <ul>
+        <li>算得出 <span class="t" lang="en">value added</span>（附加價值）：成品的售價減掉零件的成本</li>
+        <li>會用投影片的汽車例子算 <span class="t" lang="en">effective rate of protection</span>，也說得出它為什麼和關稅稅率不一樣</li>
+        <li>看到題目就能判斷方向：稅課在成品上，保護變多；稅課在零件上，保護縮水</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═════════ A ═════════ -->
+  <section class="part" id="part-a" data-label="A 需要的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">A</span>
+      <p class="eyebrow">這題需要的知識</p>
+      <h2><span class="nb">先懂「附加價值」，</span><span class="nb">再看關稅保護到誰</span></h2>
+    </header>
+
+    <h3 id="a1"><i>A1</i><span><span class="nb">附加價值：</span><span class="nb">售價裡自己留下的那一段</span></span></h3>
+    <p>想像你開了一間組裝筆電的工廠。面板、晶片、電池都是向別人買的，組一台要花 24,000 元的零件。組好之後，一台賣 30,000 元。</p>
+    <p>這 30,000 元裡，有 24,000 元一轉手就付給零件供應商了。剩下的 6,000 元才是你這間工廠自己「加上去」的價值，要拿來付員工薪水和廠房租金，再剩下的才是利潤。工廠值不值得繼續開，看的是這一段。它叫<strong>附加價值</strong>（<span class="t" lang="en">value added</span>）。</p>
+    <div class="formula">
+      <b>附加價值 ＝ <em>成品的售價</em> − <em>零件的成本</em></b>
+      <span lang="en">value added = price of the final good − cost of the parts</span>
+    </div>
+    <p>下面是你的筆電工廠。拉拉看售價和零件成本，注意紫色那一段怎麼變。</p>
+
+    <figure class="fig wide rv" id="fig1">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>1</b></span>
+        <div><h4><span class="nb">售價減掉零件，</span><span class="nb">剩下的才是附加價值</span></h4><p>拉兩支滑桿，看長條裡哪一段在變</p></div>
+      </header>
+      <div class="split split--even">
+        <div class="l13-cols" id="f1-cols"></div>
+        <div class="l13-side">
+          <dl class="stats" aria-live="polite">
+            <div class="stat"><dt>一台的售價</dt><dd id="f1-price">30,000<small>元</small></dd></div>
+            <div class="stat"><dt><i class="sw-var"></i>付給零件供應商</dt><dd id="f1-cost">24,000<small>元</small></dd></div>
+            <div class="stat stat--hot"><dt><i></i>附加價值</dt><dd id="f1-va">6,000<small>元</small></dd></div>
+            <div class="stat"><dt>附加價值佔售價</dt><dd id="f1-share">20<small>%</small></dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="fig__ctrl">
+        <label for="f1-p">一台賣多少</label>
+        <input class="rng" id="f1-p" type="range" min="28000" max="36000" step="1000" value="30000">
+        <output for="f1-p" id="f1-po">30,000<small>元</small></output>
+      </div>
+      <div class="fig__ctrl">
+        <label for="f1-c">零件花多少</label>
+        <input class="rng" id="f1-c" type="range" min="20000" max="26000" step="1000" value="24000">
+        <output for="f1-c" id="f1-co">24,000<small>元</small></output>
+      </div>
+      <figcaption>售價每多 1,000 元，附加價值就多 1,000 元；零件每貴 1,000 元，附加價值就少 1,000 元。會讓附加價值變動的只有這兩件事，而關稅兩件都做得到。數字是為了說明而舉的例子。</figcaption>
+    </figure>
+
+    <h3 id="a2"><i>A2</i><span><span class="nb">有效保護率：</span><span class="nb">附加價值被墊高幾成</span></span></h3>
+    <p>政府對進口的成品課關稅，國內的成品就能跟著賣貴一點。這對國內的工廠到底幫了多少？答案不是看稅率，而是看<mark>工廠的附加價值比自由貿易時多了幾成</mark>。這個比例叫<strong>有效保護率</strong>（<span class="t" lang="en">effective rate of protection</span>），老師在投影片上寫的中文是「關稅有效保護率」。</p>
+    <div class="formula">
+      <b>有效保護率 ＝ <em>附加價值的變化</em> ÷ <em>自由貿易時的附加價值</em></b>
+      <span lang="en">effective rate of protection = change in value added ÷ value added under free trade</span>
+    </div>
+    <p>課本用汽車當例子。汽車在世界市場賣 8,000 美元，做一台要用掉價值 6,000 美元的投入（投影片寫 <span class="t" lang="en">factors of production worth $6,000</span>，可以想成買來的零件）。一步一步看：</p>
+
+    <figure class="fig wide rv steps" id="fig2">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>2</b></span>
+        <div><h4><span class="nb">課本的汽車例子：</span><span class="nb">25% 的關稅，</span><span class="nb">100% 的保護</span></h4><p>按「下一步」，看右邊那根長條怎麼長出來</p></div>
+      </header>
+      <div class="l13-cols" id="f2-cols"></div>
+      <p class="fig__note" id="f2-note" aria-live="polite"></p>
+      <ol class="steps__list">
+        <li><b>自由貿易</b>汽車在世界市場賣 8,000 美元，零件 6,000 美元。車廠自己加上去的價值是 8,000 − 6,000 = 2,000 美元。</li>
+        <li><b>對進口車課 25% 的關稅</b>進口車在國內要賣到 8,000 × 1.25 = 10,000 美元，國內的車廠也可以跟著賣到 10,000 美元。</li>
+        <li><b>零件沒有課稅</b>零件還是 6,000 美元。車價多出來的 2,000 美元全部留在車廠，附加價值變成 4,000 美元。</li>
+        <li><b>算有效保護率</b>附加價值從 2,000 變成 4,000，多了 2,000。除以原本的 2,000，是 100%，關稅稅率 25% 的四倍。</li>
+      </ol>
+      <div class="steps__nav"><button type="button" data-dir="-1">上一步</button><span class="steps__count">1 / 4</span><button type="button" data-dir="1">下一步</button></div>
+      <figcaption>數字出自課本投影片 9-19、9-20，單位是美元。</figcaption>
+    </figure>
+
+    <p>為什麼 25% 會變成 100%？關稅是照整台車的價格算的：8,000 的 25% 是 2,000 美元。但這 2,000 美元全部落在車廠自己的附加價值上，而附加價值原本只有 2,000 美元。同一筆錢，除以比較小的底，比例就大得多。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">The effective rate of protection measures how much protection a tariff (or other trade policy) provides.<span lang="zh-Hant">有效保護率衡量的是，一項關稅（或其他貿易政策）提供了多少保護。</span></blockquote>
+      <blockquote lang="en">In this case, the effective rate of protection is greater than the tariff rate.<span lang="zh-Hant">在這個例子裡，有效保護率比關稅稅率高。</span></blockquote>
+      <p>第二句的 <span class="t" lang="en">in this case</span> 很重要：只有「這個例子」是比較高。換一種課稅方式，結果就不一樣，下一節就是。</p>
+    </div>
+
+    <h3 id="a3"><i>A3</i><span><span class="nb">零件也課稅：</span><span class="nb">售價沒變，成本變貴</span></span></h3>
+    <p>現在政府想順便扶植國內的零件業，於是對進口零件也課關稅。假設稅率是 10%，零件就從 6,000 美元漲到 6,600 美元。</p>
+    <p>車子這邊的關稅沒有動，車價還是 10,000 美元。車廠的附加價值變成 10,000 − 6,600 = 3,400 美元，有效保護率是 (3,400 − 2,000) ÷ 2,000 = 70%。<mark>成品的稅率一點都沒變，保護卻從 100% 掉到 70%</mark>。</p>
+
+    <ol class="chain wide">
+      <li><b>對進口零件課稅</b><small lang="en">tariff on components</small></li>
+      <li><b>零件變貴</b>成品廠的成本上升</li>
+      <li><b>成品的售價沒變</b>成品的關稅沒有動</li>
+      <li><b>附加價值變小</b><small lang="en">value added falls</small></li>
+      <li class="is-end"><b>有效保護率下降</b><small lang="en">decrease</small></li>
+    </ol>
+
+    <div class="quick" data-right="c">
+      <p class="quick__label">先猜猜看</p>
+      <p class="quick__q">如果汽車完全不課稅，只對進口零件課 10% 的關稅，車廠的有效保護率是多少？</p>
+      <div class="quick__opts"><button type="button" data-k="a">10%</button><button type="button" data-k="b">0%</button><button type="button" data-k="c">−30%</button></div>
+      <p class="quick__why" hidden>車價還是 8,000，零件漲到 6,600，附加價值剩下 1,400，比自由貿易少了 600。(1,400 − 2,000) ÷ 2,000 = −30%。這個關稅保護的是零件廠，對車廠來說是負的保護。</p>
+    </div>
+
+    <p>下面可以自己調兩種稅率。先把零件的稅率往右拉，看附加價值怎麼被吃掉；再把汽車的稅率降到 0，驗證剛才猜的答案。</p>
+
+    <figure class="fig wide rv" id="fig3">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>3</b></span>
+        <div><h4><span class="nb">成品的稅把附加價值撐大，</span><span class="nb">零件的稅把它吃掉</span></h4><p>拉兩支滑桿，比較左右兩根長條的紫色部分</p></div>
+      </header>
+      <div class="split split--even">
+        <div class="l13-cols" id="f3-cols"></div>
+        <div class="l13-side">
+          <dl class="stats" aria-live="polite">
+            <div class="stat"><dt>國內的車價</dt><dd id="f3-price">10,000</dd></div>
+            <div class="stat"><dt><i class="sw-var"></i>零件成本（含稅）</dt><dd id="f3-cost">6,000</dd></div>
+            <div class="stat"><dt><i></i>附加價值</dt><dd id="f3-va">4,000</dd></div>
+            <div class="stat stat--hot"><dt>有效保護率</dt><dd id="f3-erp">100<small>%</small></dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="legend"><span><i class="sw-mist"></i>零件</span><span><i class="sw-stop"></i>零件多付的關稅</span><span><i></i>附加價值</span></div>
+      <div class="fig__ctrl">
+        <label for="f3-tf">汽車（成品）的關稅</label>
+        <input class="rng" id="f3-tf" type="range" min="0" max="50" step="5" value="25">
+        <output for="f3-tf" id="f3-tfo">25<small>%</small></output>
+      </div>
+      <div class="fig__ctrl">
+        <label for="f3-ti">零件的關稅</label>
+        <input class="rng" id="f3-ti" type="range" min="0" max="30" step="5" value="0">
+        <output for="f3-ti" id="f3-tio">0<small>%</small></output>
+      </div>
+      <p class="fig__note" id="f3-note" aria-live="polite"></p>
+      <figcaption>左邊是自由貿易，固定不動。右邊紅色那一段是零件多付的關稅，它長多高，紫色的附加價值就少多高。汽車的數字出自投影片，零件的稅率是為了說明而加的，單位是美元。</figcaption>
+    </figure>
+
+    <p>對回老師圈的題目。題目裡的 <span class="t" lang="en">computers</span> 就是例子裡的汽車，是成品；<span class="t" lang="en">semi-conductor components</span> 是做電腦要用的零件。</p>
+    <ul class="dots">
+      <li><span class="t" lang="en">the tariff on computers is not changed</span>：電腦的關稅沒有變，所以電腦在國內的售價沒有變。</li>
+      <li><span class="t" lang="en">adds hitherto nonexistent tariffs on imported semi-conductor components</span>：<span class="t" lang="en">hitherto nonexistent</span> 的意思是「到目前為止不存在的」，也就是原本沒有、現在開始課。零件變貴了。</li>
+      <li>售價沒變，零件變貴，電腦廠的附加價值變小，所以 <span class="t" lang="en">effective rate of protection</span> 會 <span class="t" lang="en">decrease</span>。</li>
+    </ul>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p>看到 <span class="t" lang="en">tariff</span> 就選「保護變多」，是這一題最常見的錯。先看這個稅課在誰身上：課在這個產業<strong>賣</strong>的東西上，保護變多；課在這個產業<strong>買</strong>的東西上，保護變少。</p>
+    </div>
+
+    <div class="key">
+      <p class="key__label">一句話記住</p>
+      <p>成品課稅，<span class="t" lang="en">value added</span> 變大；零件課稅，<span class="t" lang="en">value added</span> 變小。<span class="t" lang="en">Effective rate of protection</span> 看的是它變了幾成。</p>
+    </div>
+  </section>
+
+  <!-- ═════════ B ═════════ -->
+  <section class="part" id="part-b" data-label="B 周圍的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">B</span>
+      <p class="eyebrow">周圍的相關知識</p>
+      <h2><span class="nb">稅率寫 25%，</span><span class="nb">保護不一定是 25%</span></h2>
+    </header>
+    <p>這一題和練習題第 8 題的錯誤選項不是亂寫的，每一個都對應到一個真的觀念。把它們也弄懂，題目換個方向問就不會被騙。</p>
+
+    <h3 id="b1"><i>B1</i><span><span class="nb">名目稅率和有效保護率</span><span class="nb">可以差很多</span></span></h3>
+    <p>關稅表上寫的那個稅率，例如「汽車 25%」，叫<strong>名目稅率</strong>（<span class="t" lang="en">nominal tariff</span>；投影片直接寫 <span class="t" lang="en">tariff rate</span>）。它只告訴你成品的價格被墊高幾成。有效保護率還要把零件算進去，所以兩個數字常常不一樣。同一組汽車的數字，配上不同的稅率，結果差很多：</p>
+
+    <div class="tbl wide rv">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">關稅怎麼課</th>
+            <th scope="col">附加價值<span lang="en">Value added</span></th>
+            <th scope="col">有效保護率<span lang="en">Effective rate</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">都不課（自由貿易）</th><td>2,000</td><td class="flat">0%</td></tr>
+          <tr class="is-hot"><th scope="row">汽車 25%、零件 0%</th><td>4,000</td><td class="up">100%</td></tr>
+          <tr><th scope="row">汽車 25%、零件 10%</th><td>3,400</td><td class="up">70%</td></tr>
+          <tr><th scope="row">汽車 25%、零件 25%</th><td>2,500</td><td class="amb">25%</td></tr>
+          <tr><th scope="row">汽車 0%、零件 10%</th><td>1,400</td><td class="down">−30%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="l13-tblnote">黃色那一列是投影片的例子。其他幾列沿用同一組數字（車價 8,000、零件 6,000）算出來，單位是美元。</p>
+
+    <p>規律很整齊。零件的稅率比成品低，有效保護率就比名目稅率高；兩種稅率一樣，有效保護率剛好等於名目稅率；零件的稅率比成品高，有效保護率就比名目稅率低，甚至變成負的。</p>
+    <p>下一張圖把這個關係畫成一條線。汽車的關稅固定在 25%，橫軸是零件的稅率，縱軸是有效保護率。</p>
+
+    <figure class="fig wide rv" id="fig4">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>4</b></span>
+        <div><h4><span class="nb">零件的稅率越高，</span><span class="nb">有效保護率越低</span></h4><p>拉滑桿，或直接在圖上左右拖曳；再調調看零件佔車價幾成</p></div>
+      </header>
+      <div id="f4-chart"></div>
+      <div class="legend"><span><i class="sw-l"></i>有效保護率</span><span><i class="sw-l sw-l--dash"></i>名目稅率 25%</span><span><i class="sw-stop2"></i>負的保護</span></div>
+      <div class="fig__ctrl">
+        <label for="f4-t">零件的關稅</label>
+        <input class="rng" id="f4-t" type="range" min="0" max="40" step="5" value="10">
+        <output for="f4-t" id="f4-to">10<small>%</small></output>
+      </div>
+      <div class="fig__ctrl">
+        <label for="f4-a">零件佔車價幾成</label>
+        <input class="rng" id="f4-a" type="range" min="50" max="80" step="5" value="75">
+        <output for="f4-a" id="f4-ao">75<small>%</small></output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>自由貿易的附加價值</dt><dd id="f4-v0">2,000</dd></div>
+        <div class="stat"><dt>課稅後的附加價值</dt><dd id="f4-v1">3,400</dd></div>
+        <div class="stat stat--hot"><dt>有效保護率</dt><dd id="f4-erp">70<small>%</small></dd></div>
+      </dl>
+      <figcaption>不管零件佔車價幾成，這條線都在零件稅率 25% 的地方碰到虛線（黃點）：兩種稅率一樣，有效保護率就等於名目稅率。零件佔得越多，附加價值越薄，線就越陡。零件佔 75% 是投影片的例子，其他比例是為了對照。</figcaption>
+    </figure>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Effective rates of protection often differ from tariff rates because tariffs affect sectors other than the protected sector, causing indirect effects on the prices and value added for the protected sector.<span lang="zh-Hant">有效保護率常常和關稅稅率不同，因為關稅會影響到受保護部門以外的部門，間接改變受保護部門的價格和附加價值。</span></blockquote>
+      <p>句子裡的 <span class="t" lang="en">sectors other than the protected sector</span>，在汽車的例子裡就是零件業；<span class="t" lang="en">indirect effects</span> 就是零件變貴，壓縮了車廠的附加價值。</p>
+    </div>
+
+    <details class="more">
+      <summary>想多知道一點：用一條式子直接算</summary>
+      <p>設成品的關稅稅率是 t<sub>f</sub>，零件的是 t<sub>i</sub>，零件佔成品世界價格的比例是 a，那麼有效保護率 = (t<sub>f</sub> − a × t<sub>i</sub>) ÷ (1 − a)。這只是把 A2 的步驟整理成一行：售價多了 t<sub>f</sub>，零件多了 a × t<sub>i</sub>，兩個相減，再除以原本附加價值佔的比例 1 − a。</p>
+      <p>汽車的例子 a = 6,000 ÷ 8,000 = 0.75。成品 25%、零件 10%：(0.25 − 0.75 × 0.10) ÷ 0.25 = 70%，和前面算的一樣。投影片沒有這條式子，考試照 A2 的步驟算就可以。</p>
+    </details>
+
+    <h3 id="b2"><i>B2</i><span><span class="nb">定義題：</span><span class="nb">它衡量的是對誰的保護</span></span></h3>
+    <p>老師練習題第 8 題直接問定義：<span class="t" lang="en">The effective rate of protection measures</span>。答案是 <span class="t" lang="en">the protection given by the tariff to domestic value added</span>，關稅給國內附加價值的保護。另外四個選項各自在講別的東西：</p>
+    <ul class="dots">
+      <li><span class="t" lang="en">the "true" ad valorum value of a tariff</span>：<span class="t" lang="en">ad valorem</span>（原卷拼成 ad valorum）是「從價」，照價值的百分比課稅（第 11 關）。它還是對成品價格的稅率，沒有扣掉零件。</li>
+      <li><span class="t" lang="en">the efficiency with which the tariff is collected at the customhouse</span>：<span class="t" lang="en">effective</span> 和 <span class="t" lang="en">efficiency</span>（效率）只是長得像。海關收稅快不快，和保護多少無關。</li>
+      <li><span class="t" lang="en">the quota equivalent value of a tariff</span>：把關稅換成效果相同的進口配額，是在比較關稅和配額（第 15 關）。</li>
+      <li><span class="t" lang="en">the difference between domestic and foreign prices of the import</span>：國內外的價差是關稅本身造成的，只看成品的價格。</li>
+    </ul>
+    <p>五個選項裡只有正確答案提到 <span class="t" lang="en">value added</span>。定義題看到這個詞就可以選。</p>
+
+    <h3 id="b3"><i>B3</i><span><span class="nb">保護零件業的另一種做法：</span><span class="nb">自製率規定</span></span></h3>
+    <p>想扶植國內的零件業，政府也可以不課關稅，直接規定成品裡至少要有多少比例在國內生產。這叫<strong>自製率規定</strong>（<span class="t" lang="en">local content requirement</span>），老師在投影片上寫的中文是「本地自製率要求」，舉的例子是臺灣向美國採購戰機、潛水艇或軍艦時，同時要求美國軍火商提供技術轉移，並符合自製率要求。</p>
+    <p>比例可以用實物單位訂，也可以用價值訂，也就是成品的價值裡至少要有多少是本國的附加價值（投影片用的詞正是 <span class="t" lang="en">home value added</span>）。對國內的零件廠來說，它的保護效果像進口配額。但政府收不到錢：</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Local content requirement provides neither (a) government revenue (as a tariff would) nor (b) quota rents.<span lang="zh-Hant">自製率規定既不會帶來政府收入（關稅會），也不會產生配額租。</span></blockquote>
+      <p>投影片接著說，國產品和進口品之間的價差會平均攤進成品的價格，轉嫁給消費者。<span class="t" lang="en">Quota rents</span>（配額租）是進口配額才有的東西，第 15 關會講。</p>
+    </div>
+  </section>
+
+  <!-- ═════════ C ═════════ -->
+  <section class="part" id="part-c" data-label="C 題目怎麼變">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">C</span>
+      <p class="eyebrow">題目會怎麼變</p>
+      <h2><span class="nb">先看稅課在誰身上，</span><span class="nb">再看附加價值</span></h2>
+    </header>
+    <p>老師出題常常只動句子裡的一兩個詞。這一題的句子有三個地方可以換：政府是加稅還是取消、動的是零件還是成品、最後問的方向。先自己換換看，每一種組合下面都會告訴你對不對。</p>
+
+    <figure class="fig wide rv morph" id="fig5">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>5</b></span>
+        <div><h4>題目變形器</h4><p>換掉句子裡紫色的詞</p></div>
+      </header>
+      <p class="morph__sent" lang="en">If the tariff on <b id="f5-keep">computers</b> is not changed, but the government then <b data-out="act">adds</b> tariffs on imported <b data-out="good">semi-conductor components</b>, then the effective rate of protection in the computer industry will <b data-out="dir">decrease</b>.</p>
+      <div class="morph__rows">
+        <div class="morph__row">
+          <span>政府的動作</span>
+          <div class="seg" role="group" aria-label="政府的動作" data-slot="act">
+            <button type="button" data-v="adds" aria-pressed="true" lang="en">adds</button>
+            <button type="button" data-v="removes" aria-pressed="false" lang="en">removes</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>動到誰的稅</span>
+          <div class="seg" role="group" aria-label="動到誰的稅" data-slot="good">
+            <button type="button" data-v="semi-conductor components" aria-pressed="true" lang="en">semi-conductor components</button>
+            <button type="button" data-v="computers" aria-pressed="false" lang="en">computers</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>保護怎麼變</span>
+          <div class="seg" role="group" aria-label="保護怎麼變" data-slot="dir">
+            <button type="button" data-v="decrease" aria-pressed="true" lang="en">decrease</button>
+            <button type="button" data-v="increase" aria-pressed="false" lang="en">increase</button>
+            <button type="button" data-v="remain the same" aria-pressed="false" lang="en">remain the same</button>
+          </div>
+        </div>
+      </div>
+      <div class="verdict is-true" aria-live="polite">
+        <span class="verdict__mark" aria-hidden="true">
+          <svg class="i-yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19.5 7"/></svg>
+          <svg class="i-no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6.5 6.5 17.5 17.5M17.5 6.5 6.5 17.5"/></svg>
+        </span>
+        <h5></h5><p></p>
+      </div>
+    </figure>
+
+    <p>換成不同的英文說法，判斷的方法還是一樣。下面六句話講的都是做成品的產業（車廠或電腦廠）遇到的關稅變動，判斷它的有效保護率往哪邊走。</p>
+
+    <figure class="fig wide rv" id="fig6">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>6</b></span>
+        <div><h4>六種說法，同一個判斷</h4><p>每一句選一個：成品廠的有效保護率上升、下降，還是不變</p></div>
+      </header>
+      <div id="f6-sorter"></div>
+      <figcaption><span lang="en">input</span>、<span lang="en">components</span>、<span lang="en">parts</span>、<span lang="en">chips</span> 都是買來的投入。六句都是自編的練習句。</figcaption>
+    </figure>
+
+    <div class="ways wide">
+      <article class="way rv">
+        <p class="way__no">換法 1</p>
+        <h4>換方向</h4>
+        <p>把 <span class="t" lang="en">adds</span> 換成取消零件的關稅，或改成提高成品的關稅，有效保護率就變成上升。判斷的方法只有一個：附加價值變大還是變小。</p>
+        <p class="src">自編變化題（把圈題倒過來問）</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 2</p>
+        <h4>換成問定義</h4>
+        <p>不問方向，直接問 <span class="t" lang="en">the effective rate of protection measures</span> 什麼。答案的關鍵字是 <span class="t" lang="en">domestic value added</span>。</p>
+        <p class="src">老師練習題 Ch9 第 8 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 3</p>
+        <h4>換成數字</h4>
+        <p>給你世界價格、零件成本和稅率，要你算出百分比。照四步算：自由貿易的附加價值、課稅後的售價和零件成本、課稅後的附加價值、變了幾成。</p>
+        <p class="src">投影片 9-19、9-20 的汽車例子</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 4</p>
+        <h4>換說法</h4>
+        <p>拿它和名目稅率比。<span class="t" lang="en">Nominal tariff</span> 是關稅表上的稅率，<span class="t" lang="en">effective</span> 看的是附加價值。2025 期末考第 4 題把 <span class="t" lang="en">nominal tariff</span> 和 <span class="t" lang="en">effective protection tariff</span> 放在錯誤選項裡，那一題的答案是 <span class="t" lang="en">specific tariff</span>。</p>
+        <p class="src">2025 期末考第 4 題的選項（題目在第 11 關）</p>
+      </article>
+    </div>
+
+    <p>數字題再示範一次。腳踏車的世界價格是 200 美元，零件 150 美元；政府對進口腳踏車課 20%，對進口零件課 10%。這組數字是為了說明而舉的例子。</p>
+    <div class="calc">
+      <p class="calc__label">算給你看</p>
+      <ol>
+        <li>自由貿易的附加價值。<code>200 − 150 = <b>50</b></code></li>
+        <li>課稅後的售價和零件成本。<code>200 × 1.2 = 240，150 × 1.1 = 165</code></li>
+        <li>課稅後的附加價值。<code>240 − 165 = <b>75</b></code></li>
+        <li>附加價值變了幾成。<code>(75 − 50) ÷ 50 = <b>50%</b></code></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ═════════ D ═════════ -->
+  <section class="part" id="part-d" data-label="D 一頁整理">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">D</span>
+      <p class="eyebrow">一頁整理</p>
+      <h2>考前只看這一頁</h2>
+    </header>
+
+    <div class="sheet rv">
+      <ol>
+        <li><span class="t" lang="en">Value added</span>（附加價值）＝ 成品的售價 − 零件的成本。工廠在乎的是這一段。</li>
+        <li><span class="t" lang="en">Effective rate of protection</span> ＝ 附加價值的變化 ÷ 自由貿易時的附加價值。投影片的例子：(4,000 − 2,000) ÷ 2,000 = 100%，比 25% 的關稅稅率高。</li>
+        <li>成品的關稅提高，附加價值變大，有效保護率 <span class="t" lang="en">increase</span>。零件的關稅提高或從無到有，附加價值變小，有效保護率 <span class="t" lang="en">decrease</span>，甚至變成負的。</li>
+        <li>零件的稅率比成品低，有效保護率高於名目稅率；一樣高就相等；比成品高就低於名目稅率。</li>
+        <li><span class="t" lang="en">Local content requirement</span>（自製率規定）保護國內零件廠，效果像進口配額；政府沒有收入，也沒有 <span class="t" lang="en">quota rents</span>，成本轉嫁給消費者。</li>
+      </ol>
+    </div>
+
+    <p class="subhead wide">名詞解釋可以這樣寫</p>
+    <div class="terms wide">
+      <article class="term rv">
+        <h4 lang="en">Effective rate of protection</h4>
+        <p class="term__zh">有效保護率</p>
+        <p>關稅（或其他貿易政策）讓一個產業的附加價值比自由貿易時多了幾成。它常常和關稅稅率不同，因為零件的價格也會受關稅影響。老師的投影片寫作「關稅有效保護率」。</p>
+        <p class="en" lang="en">It measures the protection a tariff gives to domestic value added: the percentage change in an industry's value added caused by trade policy, compared with free trade.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Value added</h4>
+        <p class="term__zh">附加價值</p>
+        <p>成品的售價減掉買來的零件或投入的成本，是廠商在生產過程中自己加上去的價值。例如汽車賣 8,000 美元、零件 6,000 美元，附加價值是 2,000 美元。</p>
+        <p class="en" lang="en">The price of a final good minus the cost of the parts used to make it; the value that firms add in the production process.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Nominal tariff</h4>
+        <p class="term__zh">名目關稅（名目稅率）</p>
+        <p>關稅表上寫的、課在成品上的稅率，例如進口汽車 25%。它不考慮零件有沒有被課稅，所以不等於廠商實際受到的保護。</p>
+        <p class="en" lang="en">The tariff rate stated on the final good itself, such as a 25% tariff on imported autos. It ignores tariffs on the inputs.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Local content requirement</h4>
+        <p class="term__zh">自製率規定</p>
+        <p>規定成品裡必須有一定比例在國內生產，可以用價值或實物單位來訂。它保護國內的零件廠，但政府沒有收入，也沒有配額租，成本轉嫁給消費者。老師的投影片寫作「本地自製率要求」。</p>
+        <p class="en" lang="en">A regulation that requires a specified fraction of a final good to be produced domestically.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ E ═════════ -->
+  <section class="part" id="part-e" data-label="E 做題">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">E</span>
+      <p class="eyebrow">做題</p>
+      <h2><span class="nb">換你了：</span><span class="nb">1 題圈題，</span><span class="nb">4 題變化題</span></h2>
+    </header>
+
+    <div class="gate" id="gate">
+      <h3>都讀完了嗎</h3>
+      <p><span class="nb">題目都是英文，和考卷一樣，</span><span class="nb">可以隨時打開中文對照。</span><span class="nb">每答一題，會逐一解釋每個選項。</span></p>
+      <div class="gate__list">
+        <span class="src src--circled">老師圈題 1 題</span>
+        <span class="src">老師練習題 1 題</span>
+        <span class="src">自編變化題 3 題</span>
+      </div>
+      <button class="btn" id="gate-btn" type="button">開始做題<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+
+    <div class="quiz" id="quiz" hidden></div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  內容依據 Krugman, Obstfeld and Melitz《International Economics: Theory and Policy》第 12 版第 9 章，以及老師的上課投影片與練習題。
+</footer>
+
+<script src="js/stops.js"></script>
+<script src="js/site.js"></script>
+<script src="js/figs.js"></script>
+<script src="js/l13.js"></script>
+</body>
+</html>

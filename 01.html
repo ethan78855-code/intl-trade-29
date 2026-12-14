@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-ch="7">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 1 關｜規模經濟：做越多，越便宜｜國貿通關</title>
+<meta name="description" content="國貿期末 29 題，一題一關。第 1 關：老師圈題 Ch7 第 1 題，內部與外部規模經濟。">
+<meta name="theme-color" content="#1D4ED8">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('gm29.theme'); } catch (e) {}
+  if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t;
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Big+Shoulders+Stencil+Display:wght@900&family=LXGW+WenKai+TC&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body data-stop="01">
+
+<div class="bar">
+  <a class="bar__brand" href="index.html"><span class="bar__glyph" aria-hidden="true"></span>國貿通關</a>
+  <div class="bar__where">
+    <span class="bar__stop">01 / 29</span>
+    <span class="bar__part" id="bar-part">規模經濟</span>
+  </div>
+  <button class="bar__theme" id="theme-btn" type="button" aria-label="切換深色或淺色">
+    <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>
+    <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg>
+  </button>
+  <span class="bar__read" aria-hidden="true"></span>
+</div>
+
+<div class="hero-wrap">
+  <header class="boxhero">
+    <div class="boxhero__rail" aria-hidden="true"></div>
+    <div class="boxhero__body">
+      <div class="boxhero__code" aria-hidden="true">CH07·Q01<small>01 / 29</small></div>
+      <div>
+        <p class="boxhero__chips"><span class="chip chip--solid">第 1 關</span><span class="chip chip--line">老師圈題 Ch7 第 1 題</span></p>
+        <h1 style="--h1n:4">做越多，<br>越便宜</h1>
+        <p class="boxhero__sub">規模經濟<span lang="en">Economies of scale</span></p>
+        <dl class="plate">
+          <div><dt>閱讀</dt><dd>12<small>分鐘</small></dd></div>
+          <div><dt>互動圖</dt><dd>6<small>張</small></dd></div>
+          <div><dt>題目</dt><dd>5<small>題</small></dd></div>
+        </dl>
+      </div>
+      <svg class="boxhero__curve" viewBox="0 0 440 290" role="img" aria-label="一條往右下走的成本曲線：一天做 40 個麵包，每個成本 80 元；做 100 個，44 元；做 200 個，32 元；做 320 個，27.5 元。">
+        <path class="hc-axis" d="M40 14V250H436"/>
+        <text class="hc-cap" x="50" y="20">每個的成本</text>
+        <path class="hc-line" d="M86 50 91.8 66.7 97.5 80 103.3 90.9 109 100 120.5 114.3 132 125 143.5 133.3 155 140 178 150 201 157.1 224 162.5 247 166.7 270 170 316 175 362 178.6 408 181.3 426 182.1"/>
+        <g class="hc-pt"><circle class="hc-dot" cx="86" cy="50" r="8"/><text x="104" y="60"><tspan class="hc-num">80</tspan><tspan class="hc-unit" dx="4">元</tspan></text><text class="hc-cap" x="86" y="272" text-anchor="middle">40 個</text></g>
+        <g class="hc-pt"><circle class="hc-dot" cx="155" cy="140" r="8"/><text x="170" y="134"><tspan class="hc-num">44</tspan><tspan class="hc-unit" dx="4">元</tspan></text><text class="hc-cap" x="155" y="272" text-anchor="middle">100 個</text></g>
+        <g class="hc-pt"><circle class="hc-dot" cx="270" cy="170" r="8"/><text x="270" y="152" text-anchor="middle"><tspan class="hc-num">32</tspan><tspan class="hc-unit" dx="4">元</tspan></text><text class="hc-cap" x="270" y="272" text-anchor="middle">200 個</text></g>
+        <g class="hc-pt"><circle class="hc-dot" cx="408" cy="181.3" r="8"/><text x="398" y="164" text-anchor="middle"><tspan class="hc-num">27.5</tspan><tspan class="hc-unit" dx="4">元</tspan></text><text class="hc-cap" x="408" y="272" text-anchor="middle">320 個</text></g>
+      </svg>
+    </div>
+    <div class="boxhero__rail" aria-hidden="true"></div>
+  </header>
+</div>
+
+<nav class="route" aria-label="這一關的路線">
+  <ol>
+    <li><a href="#part-a" data-part="a"><b>A</b>需要的知識</a></li>
+    <li><a href="#part-b" data-part="b"><b>B</b>周圍的知識</a></li>
+    <li><a href="#part-c" data-part="c"><b>C</b>題目怎麼變</a></li>
+    <li><a href="#part-d" data-part="d"><b>D</b>一頁整理</a></li>
+    <li><a href="#part-e" data-part="e"><b>E</b>做題</a></li>
+  </ol>
+</nav>
+
+<main class="lesson">
+
+  <section class="intro">
+    <p class="lead">期中考之前，貿易的理由都是「國家之間不一樣」：技術不一樣，或資源不一樣。Ch7 開始換一個全新的理由：就算兩個國家一模一樣，只要東西<mark>做越多、越便宜</mark>，貿易還是對兩邊都有好處。</p>
+    <p>這個「做越多、越便宜」就叫<strong>規模經濟</strong>，是 Ch7 和 Ch8 兩章的地基。老師圈的這一題考的是它的定義，題目很短，但選項裡每個字都有陷阱。先把下面的內容讀懂，最後再做題。</p>
+    <div class="takeaway">
+      <h2>讀完這一關，你會</h2>
+      <ul>
+        <li>看懂 <span class="t" lang="en">cost per unit</span> 是什麼，以及為什麼產量變大它就下降</li>
+        <li>分得出 <span class="t" lang="en">internal</span> 和 <span class="t" lang="en">external</span>：關鍵只有一個問題，是誰變大</li>
+        <li>遇到老師換主角、換方向、換說法，都知道要怎麼判斷</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═════════ A ═════════ -->
+  <section class="part" id="part-a" data-label="A 需要的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">A</span>
+      <p class="eyebrow">這題需要的知識</p>
+      <h2><span class="nb">先懂「每單位成本」，</span><span class="nb">再問「誰變大」</span></h2>
+    </header>
+
+    <h3 id="a1"><i>A1</i>每單位成本是什麼</h3>
+    <p>題目裡的 <span class="t" lang="en">cost per unit</span>，意思是「平均做一個要花多少錢」，課本也叫它 <span class="t" lang="en">average cost</span>（平均成本）。算法只有一個：</p>
+    <div class="formula">
+      <b>每單位成本 ＝ <em>總成本</em> ÷ <em>產量</em></b>
+      <span lang="en">cost per unit = total cost ÷ output</span>
+    </div>
+    <p>想像你開了一間麵包店。不管今天做幾個麵包，店租加烤箱一天都要付 2,400 元，這種做多做少都一樣的錢叫<strong>固定成本</strong>（<span class="t" lang="en">fixed cost</span>）。另外，每做一個麵包要用掉 20 元的麵粉和奶油，做越多付越多，這叫<strong>變動成本</strong>（<span class="t" lang="en">variable cost</span>）。</p>
+    <p>下面這張圖可以自己動手：把產量拉大，看每個麵包的成本怎麼變。</p>
+
+    <figure class="fig wide rv" id="fig1">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>1</b></span>
+        <div><h4>產量越大，每個麵包越便宜</h4><p>拉滑桿，或直接在圖上左右拖曳</p></div>
+      </header>
+      <div id="f1-chart"></div>
+      <div class="legend"><span><i></i>每個麵包分攤到的店租</span><span><i class="sw-var"></i>每個麵包的材料</span><span><i class="sw-floor"></i>虛線是材料費 20 元</span></div>
+      <div class="fig__ctrl">
+        <label for="f1-q">一天做幾個</label>
+        <input class="rng" id="f1-q" type="range" min="40" max="600" step="20" value="80">
+        <output for="f1-q" id="f1-qo">80<small>個</small></output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>一天的總成本</dt><dd id="f1-tc">4,000<small>元</small></dd></div>
+        <div class="stat"><dt><i></i>每個分攤的店租</dt><dd id="f1-fx">30<small>元</small></dd></div>
+        <div class="stat"><dt><i class="sw-var"></i>每個的材料</dt><dd>20<small>元</small></dd></div>
+        <div class="stat stat--hot"><dt>每個的成本</dt><dd id="f1-ac">50<small>元</small></dd></div>
+      </dl>
+      <figcaption>藍色那一段是每個麵包分攤到的店租。產量越大，同一筆店租由越多個麵包一起分，藍色就越薄。灰色的材料費每個都是 20 元，不會變，所以每個的成本會越來越靠近 20 元，但不會低於它。</figcaption>
+    </figure>
+
+    <aside class="tag">
+      <p class="tag__label">白話說</p>
+      <p>同樣 2,400 元的店租，40 個麵包分，每個要扛 60 元；600 個麵包分，每個只要扛 4 元。成本下降不是因為你變厲害，是固定的錢被攤薄了。</p>
+    </aside>
+
+    <h3 id="a2"><i>A2</i><span><span class="nb">規模經濟：</span><span class="nb">產量變大，</span><span class="nb">每單位成本下降</span></span></h3>
+    <p>像麵包店這樣，<mark>產量越大，每單位成本越低</mark>，就叫<strong>規模經濟</strong>（<span class="t" lang="en">economies of scale</span>）。課本用一張很小的表來說明：有個產業只靠勞工生產，要做出不同的產量，各需要投入多少小時的勞動。</p>
+
+    <figure class="fig wide rv" id="fig2">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>2</b></span>
+        <div><h4><span class="nb">課本 Table 7-1：</span><span class="nb">投入加倍，</span><span class="nb">產出不只加倍</span></h4><p>按「加倍成 30 小時」，看表格裡亮起來的兩列</p></div>
+      </header>
+      <div class="t71" id="f2">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">產量<span lang="en">Output</span></th>
+              <th scope="col">總勞動投入（小時）<span lang="en">Total labor input</span></th>
+              <th scope="col">平均每個要幾小時<span lang="en">Average labor input</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-l="10"><td>5</td><td>10</td><td><span class="avg"><i style="width:72px"></i>2</span></td></tr>
+            <tr data-l="15" class="on"><td>10</td><td>15</td><td><span class="avg"><i style="width:54px"></i>1.5</span></td></tr>
+            <tr data-l="20"><td>15</td><td>20</td><td><span class="avg"><i style="width:48px"></i>1.33</span></td></tr>
+            <tr data-l="25"><td>20</td><td>25</td><td><span class="avg"><i style="width:45px"></i>1.25</span></td></tr>
+            <tr data-l="30"><td>25</td><td>30</td><td><span class="avg"><i style="width:43px"></i>1.2</span></td></tr>
+            <tr data-l="35"><td>30</td><td>35</td><td><span class="avg"><i style="width:42px"></i>1.17</span></td></tr>
+          </tbody>
+        </table>
+        <div class="t71__side">
+          <div class="seg" role="group" aria-label="投入的勞動">
+            <button type="button" data-x="1" aria-pressed="true">投入 15 小時</button>
+            <button type="button" data-x="2" aria-pressed="false">加倍成 30 小時</button>
+          </div>
+          <dl class="swap"><dt>投入的勞動</dt><dd><span>15<small>小時</small></span><span class="then">→ 30<small>小時</small> <em>×2</em></span></dd></dl>
+          <dl class="swap"><dt>做出來的產量</dt><dd><span>10<small>個</small></span><span class="then">→ 25<small>個</small> <em>×2.5</em></span></dd></dl>
+          <dl class="swap"><dt>平均每個要</dt><dd><span>1.5<small>小時</small></span><span class="then">→ 1.2<small>小時</small></span></dd></dl>
+        </div>
+      </div>
+      <figcaption>最右邊那一欄就是這個產業的「每單位成本」。產量從 5 個增加到 30 個，平均每個需要的勞動從 2 小時降到 1.17 小時。</figcaption>
+    </figure>
+
+    <p>所以規模經濟有兩種說法，意思完全一樣，考試兩種都會出現：</p>
+    <ul class="dots">
+      <li><strong>從成本看</strong>：產量變大，每單位成本下降（<span class="t" lang="en">cost per unit falls</span>）。</li>
+      <li><strong>從投入和產出看</strong>：投入加倍，產出超過加倍。這種說法叫<strong>規模報酬遞增</strong>（<span class="t" lang="en">increasing returns to scale</span>，簡稱 IRTS）。</li>
+    </ul>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">A larger scale is more efficient: the cost per unit of output falls as a firm or industry increases output.<span lang="zh-Hant">規模越大越有效率：當一家廠商或一個產業增加產量，每單位產出的成本就下降。</span></blockquote>
+      <p>注意最後幾個字：<span class="t" lang="en">a firm or industry</span>。變大的可以是「廠商」，也可以是「產業」。這正是老師圈的這一題在考的地方。</p>
+    </div>
+
+    <h3 id="a3"><i>A3</i>關鍵的問題：是誰變大</h3>
+    <p>規模經濟分成兩種，差別只在於<mark>成本看的是誰的規模</mark>：</p>
+    <ul class="dots">
+      <li><strong>內部規模經濟</strong>（<span class="t" lang="en">internal economies of scale</span>）：每單位成本看的是<strong>一家廠商自己</strong>的規模。這家廠商做得越大，它自己的成本就越低。</li>
+      <li><strong>外部規模經濟</strong>（<span class="t" lang="en">external economies of scale</span>）：每單位成本看的是<strong>整個產業</strong>的規模。產業越大，裡面每一家廠商的成本都越低，就算每一家自己的規模完全沒變。</li>
+    </ul>
+
+    <figure class="fig wide rv" id="fig3">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>3</b></span>
+        <div><h4>一樣是成本下降，差在誰變大</h4><p>兩邊各拉一次，看是哪些工廠的成本在動</p></div>
+      </header>
+      <div class="who">
+        <div class="who__pane">
+          <p class="who__title"><span lang="en">Internal</span>一家廠商自己變大</p>
+          <div id="f3-int"></div>
+          <div class="who__ctrl">
+            <label for="f3-size">藍色這一家的規模</label>
+            <input class="rng" id="f3-size" type="range" min="1" max="5" step="1" value="1">
+            <output for="f3-size" id="f3-size-o">×1</output>
+          </div>
+          <div class="who__read" aria-live="polite">
+            <div><span>藍色這一家的每單位成本</span><b id="f3-int-me">60<small>元</small></b></div>
+            <div class="same"><span>其他家的每單位成本</span><b>60 元，沒變</b></div>
+          </div>
+        </div>
+        <div class="who__pane">
+          <p class="who__title"><span lang="en">External</span>整個產業變大</p>
+          <div id="f3-ext"></div>
+          <div class="who__ctrl">
+            <label for="f3-n">這個地區有幾家同行</label>
+            <input class="rng" id="f3-n" type="range" min="3" max="12" step="1" value="3">
+            <output for="f3-n" id="f3-n-o">3 家</output>
+          </div>
+          <div class="who__read" aria-live="polite">
+            <div><span>每一家的每單位成本</span><b id="f3-ext-all">60<small>元</small></b></div>
+            <div class="same"><span>每一家自己的規模</span><b>沒變</b></div>
+          </div>
+        </div>
+      </div>
+      <figcaption>左邊只有變大的那一家成本下降，其他家不受影響。右邊每一家的大小都沒變，成本卻一起下降，因為好處來自「很多同行聚在一起」，不是來自哪一家自己變大。</figcaption>
+    </figure>
+
+    <p><span class="t" lang="en">Internal</span> 的道理和麵包店一樣。飛機、汽車、晶圓廠這類產業，蓋廠要先砸下一大筆固定成本，產量越大攤得越薄，所以大廠比小廠便宜。</p>
+    <p><span class="t" lang="en">External</span> 的好處來自聚在一起：同行多了，專門的供應商會出現、人才比較好找、技術和點子也傳得快（這三個原因後面有一關會專門講）。老師上課把它叫做「聚集經濟」，舉的例子是台灣的竹科、中科、南科；課本的例子是矽谷的半導體、紐約的投資銀行、好萊塢的娛樂產業。</p>
+
+    <div class="key">
+      <p class="key__label">一句話記住</p>
+      <p><span class="t" lang="en">Internal</span> 看 <span class="t" lang="en">firm</span>，<span class="t" lang="en">external</span> 看 <span class="t" lang="en">industry</span>。兩種都是變大以後，<span class="t" lang="en">cost per unit falls</span>。</p>
+    </div>
+  </section>
+
+  <!-- ═════════ B ═════════ -->
+  <section class="part" id="part-b" data-label="B 周圍的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">B</span>
+      <p class="eyebrow">周圍的相關知識</p>
+      <h2><span class="nb">選項裡的其他說法，</span><span class="nb">各自是什麼</span></h2>
+    </header>
+    <p>這一題的錯誤選項不是亂寫的，每一個都對應到一個真的觀念。把它們也弄懂，題目換個方向問就不會被騙。</p>
+
+    <h3 id="b1"><i>B1</i>三種規模報酬</h3>
+    <p>規模經濟只是三種可能的其中一種。判斷的方法是：把所有投入都加倍，看產出變成幾倍。</p>
+
+    <figure class="fig wide rv" id="fig4">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>4</b></span>
+        <div><h4>投入加倍，產出變幾倍</h4><p>三種情況的投入一樣，都從 15 小時加倍成 30 小時</p></div>
+      </header>
+      <div class="seg" role="group" aria-label="投入的勞動">
+        <button type="button" data-x="1" aria-pressed="true">投入 15 小時</button>
+        <button type="button" data-x="2" aria-pressed="false">加倍成 30 小時</button>
+      </div>
+      <div class="rts" id="f4">
+        <div class="rts__card">
+          <h5>規模報酬遞增</h5>
+          <p lang="en">Increasing returns to scale</p>
+          <div class="rts__plot">
+            <div class="rts__bars"><div class="rts__bar" data-a="15" data-b="30" style="--v:15"><b>15</b></div><div class="rts__bar rts__bar--out" data-a="10" data-b="25" style="--v:10"><b>10</b></div></div>
+            <div class="rts__axis"><span>投入</span><span>產出</span></div>
+          </div>
+          <div class="rts__res"><p class="was">加倍之前，平均每個要 1.5 小時。</p><span><b class="down">每單位成本下降</b>產出變成 2.5 倍。平均每個從 1.5 小時降到 1.2 小時，這就是規模經濟。</span></div>
+        </div>
+        <div class="rts__card">
+          <h5>固定規模報酬</h5>
+          <p lang="en">Constant returns to scale</p>
+          <div class="rts__plot">
+            <div class="rts__bars"><div class="rts__bar" data-a="15" data-b="30" style="--v:15"><b>15</b></div><div class="rts__bar rts__bar--out" data-a="10" data-b="20" style="--v:10"><b>10</b></div></div>
+            <div class="rts__axis"><span>投入</span><span>產出</span></div>
+          </div>
+          <div class="rts__res"><p class="was">加倍之前，平均每個要 1.5 小時。</p><span><b class="flat">每單位成本不變</b>產出剛好 2 倍。平均每個還是 1.5 小時。期中前的模型都假設這一種。</span></div>
+        </div>
+        <div class="rts__card">
+          <h5>規模報酬遞減</h5>
+          <p lang="en">Decreasing returns to scale</p>
+          <div class="rts__plot">
+            <div class="rts__bars"><div class="rts__bar" data-a="15" data-b="30" style="--v:15"><b>15</b></div><div class="rts__bar rts__bar--out" data-a="10" data-b="15" style="--v:10"><b>10</b></div></div>
+            <div class="rts__axis"><span>投入</span><span>產出</span></div>
+          </div>
+          <div class="rts__res"><p class="was">加倍之前，平均每個要 1.5 小時。</p><span><b class="up">每單位成本上升</b>產出只有 1.5 倍。平均每個從 1.5 小時升到 2 小時，又叫規模不經濟。</span></div>
+        </div>
+      </div>
+      <figcaption>投入的單位是小時，產出的單位是個。左邊用的是課本 Table 7-1 的數字，中間和右邊是為了對照而舉的例子。</figcaption>
+    </figure>
+
+    <p>對回老師圈的這一題：選項說成本 <span class="t" lang="en">remains constant</span>，講的是中間那種；說成本 <span class="t" lang="en">rises</span>，講的是右邊那種，也叫<strong>規模不經濟</strong>（<span class="t" lang="en">diseconomies of scale</span>）。兩個都不是規模經濟。</p>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p>老師會把句子倒過來問。「<strong>產出</strong>增加的比例比投入大」是遞增；「<strong>投入</strong>增加的比例比產出大」是遞減。兩句只差在誰比較大。去年期末考第 1 題就是倒過來的版本，作答前先看清楚是誰比較大。</p>
+    </div>
+
+    <h3 id="b2"><i>B2</i><span><span class="nb">規模經濟會決定</span><span class="nb">市場長什麼樣子</span></span></h3>
+    <p><span class="t" lang="en">Internal</span> 和 <span class="t" lang="en">external</span> 不只定義不同，還會讓產業長成完全不一樣的樣子。</p>
+    <ul class="dots">
+      <li>如果是 <span class="t" lang="en">internal</span>：大廠的成本比小廠低，小廠拚不過，最後市場上只剩少數幾家大廠。這叫<strong>不完全競爭</strong>（<span class="t" lang="en">imperfect competition</span>），是 Ch8 的主題。</li>
+      <li>如果是 <span class="t" lang="en">external</span>：成本的好處來自整個產業，每一家都可以很小。產業可以由很多小廠組成，維持<strong>完全競爭</strong>（<span class="t" lang="en">perfect competition</span>），是 Ch7 的主題。</li>
+    </ul>
+
+    <div class="cmp wide rv">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col"><span class="sr">比較項目</span></th>
+            <th scope="col"><span lang="en">Internal</span>內部規模經濟</th>
+            <th scope="col"><span lang="en">External</span>外部規模經濟</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">看誰的規模</th><td>一家廠商自己<br><span class="t" lang="en">size of a firm</span></td><td>整個產業<br><span class="t" lang="en">size of the industry</span></td></tr>
+          <tr><th scope="row">成本怎麼降</th><td>這家變大，它自己的成本下降</td><td>產業變大，每一家的成本都下降</td></tr>
+          <tr><th scope="row">產業的樣子</th><td>少數幾家大廠</td><td>很多小廠聚在一起</td></tr>
+          <tr><th scope="row">市場結構</th><td>不完全競爭<br><span class="t" lang="en">imperfectly competitive</span></td><td>可以是完全競爭<br><span class="t" lang="en">perfectly competitive</span></td></tr>
+          <tr><th scope="row">例子</th><td>飛機、汽車、晶圓廠</td><td>竹科、矽谷、好萊塢</td></tr>
+          <tr><th scope="row">哪一章</th><td>Ch8</td><td>Ch7</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">An industry where economies of scale are purely external will typically consist of many small firms and be perfectly competitive.<span lang="zh-Hant">規模經濟純粹來自外部的產業，通常由許多小廠商組成，而且是完全競爭。</span></blockquote>
+      <blockquote lang="en">Internal economies of scale result when large firms have a cost advantage over small firms, causing the industry to become imperfectly competitive.<span lang="zh-Hant">大廠商比小廠商有成本優勢時，就有內部規模經濟，產業會因此變成不完全競爭。</span></blockquote>
+    </div>
+
+    <h3 id="b3"><i>B3</i>這跟貿易有什麼關係</h3>
+    <p>規模經濟給了貿易一個全新的理由。假設美國和英國的技術一模一樣，都照 Table 7-1 生產，而且全世界總共拿 30 小時的勞動來做這項產品。有兩種分法：</p>
+
+    <figure class="fig wide rv" id="fig5">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>5</b></span>
+        <div><h4>同樣 30 小時，集中在一國做得更多</h4><p>切換兩種分法，看全世界的總產量</p></div>
+      </header>
+      <div class="seg" role="group" aria-label="生產的分法">
+        <button type="button" data-m="two" aria-pressed="true">兩國各做各的</button>
+        <button type="button" data-m="one" aria-pressed="false">集中在美國做</button>
+      </div>
+      <div class="conc" id="f5">
+        <div class="conc__land">
+          <h5>美國</h5>
+          <p class="conc__hrs">投入 <b id="f5-us-h">15</b> 小時</p>
+          <div class="conc__grid" id="f5-us" aria-hidden="true"></div>
+          <p class="conc__out">做出 <b id="f5-us-o">10</b>個</p>
+        </div>
+        <div class="conc__land">
+          <h5>英國</h5>
+          <p class="conc__hrs">投入 <b id="f5-uk-h">15</b> 小時</p>
+          <div class="conc__grid" id="f5-uk" aria-hidden="true"></div>
+          <p class="conc__out">做出 <b id="f5-uk-o">10</b>個</p>
+        </div>
+        <div class="conc__world" aria-live="polite">
+          <p>全世界一共做出</p>
+          <strong id="f5-w">20</strong>
+          <em>多了 25%</em>
+        </div>
+      </div>
+      <figcaption>兩國各用 15 小時，各做出 10 個，全世界 20 個。把 30 小時集中在美國，可以做出 25 個，多了 25%。英國省下來的勞動可以去專做另一樣產品，同樣的道理，那樣產品也會變多。</figcaption>
+    </figure>
+
+    <p>所以就算兩國完全一樣，只要各自專做少數幾樣、每樣都做大量，再互相交換，兩邊都能用同樣的勞動得到更多東西，而且買得到的種類不會變少。老師把這個結果叫做「互惠性貿易」（<span class="t" lang="en">mutually beneficial trade</span>）。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">International trade permits each country to produce a limited range of goods without sacrificing variety in consumption.<span lang="zh-Hant">國際貿易讓每個國家只生產少數幾種商品，卻不必犧牲消費的多樣性。</span></blockquote>
+    </div>
+  </section>
+
+  <!-- ═════════ C ═════════ -->
+  <section class="part" id="part-c" data-label="C 題目怎麼變">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">C</span>
+      <p class="eyebrow">題目會怎麼變</p>
+      <h2><span class="nb">老師換個問法，</span><span class="nb">你要知道什麼</span></h2>
+    </header>
+    <p>老師出題常常只動句子裡的一兩個詞。這一題的句子有三個地方可以換，先自己換換看。每一種組合，下面都會告訴你這句話對不對，錯的話它其實在講什麼。</p>
+
+    <figure class="fig wide rv morph" id="fig6">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>6</b></span>
+        <div><h4>題目變形器</h4><p>換掉句子裡藍色的三個詞</p></div>
+      </header>
+      <p class="morph__sent" lang="en"><b id="m-who">Internal</b> economies of scale arise when the cost per unit <b id="m-dir">falls</b> as the <b id="m-size">average firm</b> grows larger.</p>
+      <div class="morph__rows">
+        <div class="morph__row">
+          <span>哪一種</span>
+          <div class="seg" role="group" aria-label="哪一種規模經濟" data-slot="who">
+            <button type="button" data-v="Internal" aria-pressed="true" lang="en">Internal</button>
+            <button type="button" data-v="External" aria-pressed="false" lang="en">External</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>成本怎麼變</span>
+          <div class="seg" role="group" aria-label="成本怎麼變" data-slot="dir">
+            <button type="button" data-v="falls" aria-pressed="true" lang="en">falls</button>
+            <button type="button" data-v="rises" aria-pressed="false" lang="en">rises</button>
+            <button type="button" data-v="remains constant" aria-pressed="false" lang="en">remains constant</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>誰變大</span>
+          <div class="seg" role="group" aria-label="誰變大" data-slot="size">
+            <button type="button" data-v="average firm" aria-pressed="true" lang="en">average firm</button>
+            <button type="button" data-v="industry" aria-pressed="false" lang="en">industry</button>
+          </div>
+        </div>
+      </div>
+      <div class="verdict is-true" id="m-verdict" aria-live="polite">
+        <span class="verdict__mark" aria-hidden="true">
+          <svg class="i-yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19.5 7"/></svg>
+          <svg class="i-no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6.5 6.5 17.5 17.5M17.5 6.5 6.5 17.5"/></svg>
+        </span>
+        <h5 id="m-title">這句話是對的</h5>
+        <p id="m-text">廠商自己變大，每單位成本下降，正是內部規模經濟的定義。這就是圈題的正確答案。</p>
+      </div>
+    </figure>
+
+    <div class="ways wide">
+      <article class="way rv">
+        <p class="way__no">換法 1</p>
+        <h4>換主角</h4>
+        <p>題目從 <span class="t" lang="en">internal</span> 換成 <span class="t" lang="en">external</span>，答案裡的 <span class="t" lang="en">firm</span> 就要跟著換成 <span class="t" lang="en">industry</span>。成本的方向不變，還是下降。</p>
+        <p class="src">老師練習題 Ch7 第 4 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 2</p>
+        <h4>換方向</h4>
+        <p>選項把 <span class="t" lang="en">falls</span> 換成 <span class="t" lang="en">rises</span> 或 <span class="t" lang="en">remains constant</span>。前者是規模不經濟，後者是固定規模報酬。規模經濟永遠是 <span class="t" lang="en">falls</span>，看到另外兩個可以直接刪掉。</p>
+        <p class="src">圈題的選項 A、B、D</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 3</p>
+        <h4>換說法</h4>
+        <p>不講成本，改講「投入加倍，產出變幾倍」。產出超過加倍是 <span class="t" lang="en">increasing returns to scale</span>，和規模經濟是同一件事。要小心倒過來問的版本。</p>
+        <p class="src">老師練習題 Ch7 第 2 題、2025 期末考第 1 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 4</p>
+        <h4>換問題</h4>
+        <p>不問定義，改問後果。問市場結構：<span class="t" lang="en">internal</span> 走向不完全競爭，<span class="t" lang="en">external</span> 可以完全競爭。問貿易：各國專業化之後，可以享受規模經濟。</p>
+        <p class="src">老師練習題 Ch7 第 3 題（市場結構留到下一關）</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ D ═════════ -->
+  <section class="part" id="part-d" data-label="D 一頁整理">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">D</span>
+      <p class="eyebrow">一頁整理</p>
+      <h2>考前只看這一頁</h2>
+    </header>
+
+    <div class="sheet rv">
+      <ol>
+        <li><span class="t" lang="en">Economies of scale</span>：產量變大，<span class="t" lang="en">cost per unit falls</span>。換個說法就是 <span class="t" lang="en">increasing returns to scale</span>。</li>
+        <li><span class="t" lang="en">Internal</span> 看 <span class="t" lang="en">firm</span>，會走向不完全競爭（Ch8）。<span class="t" lang="en">External</span> 看 <span class="t" lang="en">industry</span>，可以維持完全競爭（Ch7）。</li>
+        <li>成本 <span class="t" lang="en">rises</span> 是規模不經濟，<span class="t" lang="en">remains constant</span> 是固定規模報酬，兩個都不是規模經濟。</li>
+        <li>規模經濟讓一模一樣的國家也有理由貿易：各自專做幾樣、做大量，再互相交換。</li>
+      </ol>
+    </div>
+
+    <p class="subhead wide">名詞解釋可以這樣寫</p>
+    <div class="terms wide">
+      <article class="term rv">
+        <h4 lang="en">Economies of scale</h4>
+        <p class="term__zh">規模經濟</p>
+        <p>產量越大，每單位產出的成本越低。</p>
+        <p class="en" lang="en">The cost per unit of output falls as a firm or industry increases its output.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">External economies of scale</h4>
+        <p class="term__zh">外部規模經濟<em>2025 期末考考過</em></p>
+        <p>每單位成本取決於整個產業的規模，而不是個別廠商的規模。產業越大、越集中，每家廠商的成本越低，所以產業可以由很多小廠組成，維持完全競爭。</p>
+        <p class="en" lang="en">The cost per unit depends on the size of the industry, not of any one firm. The industry can consist of many small firms and be perfectly competitive.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Internal economies of scale</h4>
+        <p class="term__zh">內部規模經濟</p>
+        <p>每單位成本取決於個別廠商的規模。廠商越大成本越低，大廠有成本優勢，產業會變成不完全競爭。</p>
+        <p class="en" lang="en">The cost per unit depends on the size of an individual firm. Large firms have a cost advantage, so the industry becomes imperfectly competitive.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Increasing returns to scale</h4>
+        <p class="term__zh">規模報酬遞增</p>
+        <p>投入增加某個比例，產出增加的比例更大。例如投入加倍，產出超過加倍。</p>
+        <p class="en" lang="en">When inputs increase at a certain rate, output increases at a faster rate.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Constant returns to scale</h4>
+        <p class="term__zh">固定規模報酬</p>
+        <p>投入增加某個比例，產出也增加同樣的比例。例如投入加倍，產出剛好加倍。</p>
+        <p class="en" lang="en">When inputs increase at a certain rate, output increases at the same rate.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Decreasing returns to scale</h4>
+        <p class="term__zh">規模報酬遞減</p>
+        <p>投入增加某個比例，產出增加的比例比較小。例如投入加倍，產出不到加倍。</p>
+        <p class="en" lang="en">When inputs increase at a certain rate, output increases at a slower rate.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ E ═════════ -->
+  <section class="part" id="part-e" data-label="E 做題">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">E</span>
+      <p class="eyebrow">做題</p>
+      <h2><span class="nb">換你了：</span><span class="nb">1 題圈題，</span><span class="nb">4 題變化題</span></h2>
+    </header>
+
+    <div class="gate" id="gate">
+      <h3>都讀完了嗎</h3>
+      <p><span class="nb">題目是考卷上的英文原文，</span><span class="nb">可以隨時打開中文對照。</span><span class="nb">每答一題，會逐一解釋每個選項。</span></p>
+      <div class="gate__list">
+        <span class="src src--circled">老師圈題 1 題</span>
+        <span class="src">老師練習題 3 題</span>
+        <span class="src src--exam">2025 期末考 1 題</span>
+      </div>
+      <button class="btn" id="gate-btn" type="button">開始做題<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+
+    <div class="quiz" id="quiz" hidden></div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  內容依據 Krugman, Obstfeld and Melitz《International Economics: Theory and Policy》第 12 版第 7 章，以及老師的上課投影片與練習題。
+</footer>
+
+<script src="js/stops.js"></script>
+<script src="js/site.js"></script>
+<script src="js/l01.js"></script>
+</body>
+</html>

@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-ch="7">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 2 關｜外部規模經濟與完全競爭：很多小廠，也能便宜｜國貿通關</title>
+<meta name="description" content="國貿期末 29 題，一題一關。第 2 關：老師圈題 Ch7 第 5 題，外部規模經濟為什麼可以和完全競爭並存。">
+<meta name="theme-color" content="#1D4ED8">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('gm29.theme'); } catch (e) {}
+  if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t;
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Big+Shoulders+Stencil+Display:wght@900&family=LXGW+WenKai+TC&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<style>
+/* 第 2 關專用：圖 1 的小吃街、圖 2 收掉的工廠、圖 4 的原本均衡點 */
+.l02-street { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; align-items: start; padding: 14px 14px 14px; background: var(--wash); border-radius: 10px; }
+.l02-street__cap { grid-column: 1 / -1; margin: 0 0 6px; font-size: 13.5px; font-weight: 700; letter-spacing: .06em; color: var(--steel); text-align: center; }
+.l02-stall { display: grid; justify-items: center; gap: 6px; min-width: 0; text-align: center; }
+.l02-tag { padding: 1px 8px 2px; border-radius: 4px; background: var(--paper); box-shadow: inset 0 0 0 1.5px var(--line); font-family: var(--f-code); font-weight: 800; font-size: 22px; line-height: 1.25; white-space: nowrap; }
+.l02-tag small { margin-left: 2px; font-family: var(--f-body); font-size: 12px; font-weight: 700; }
+.l02-stall svg { width: 100%; max-width: 62px; height: auto; }
+.l02-roof { fill: var(--steel); }
+.l02-wall { fill: var(--mist); }
+.l02-door { fill: var(--wash); }
+.l02-queue { display: flex; flex-wrap: wrap; justify-content: center; gap: 3px; width: 100%; max-width: 46px; min-height: 22px; align-content: start; }
+.l02-queue i { width: 9px; height: 9px; border-radius: 50%; background: var(--steel); }
+.l02-queue i.is-mine { background: var(--box); }
+.l02-queue i.is-none { background: transparent; box-shadow: inset 0 0 0 1.5px var(--steel); }
+.legend i.l02-dot { width: 11px; height: 11px; border-radius: 50%; background: var(--steel); }
+.legend i.l02-dot--me { background: var(--box); }
+.legend i.l02-dot--none { background: transparent; box-shadow: inset 0 0 0 1.5px var(--steel); }
+.l02-stall em { font-style: normal; font-size: 13px; font-weight: 700; line-height: 1.5; color: var(--steel); }
+.l02-stall.is-me .l02-tag { background: var(--box); box-shadow: none; color: #fff; }
+[data-theme="dark"] .l02-stall.is-me .l02-tag { color: #06122A; }
+.l02-stall.is-me .l02-roof { fill: var(--box-deep); }
+.l02-stall.is-me .l02-wall { fill: var(--box); }
+.l02-stall.is-me em { color: var(--box-ink); }
+.l02-shut { visibility: hidden; fill: none; stroke: var(--stop); stroke-width: 3; stroke-linecap: round; }
+.l02-peer.is-gone .l02-shut { visibility: visible; }
+.l02-peer.is-gone .fac { opacity: .22; }
+.who__pane .fig__note { margin-top: 10px; font-size: 15px; }
+.who__pane .fig__note.l02-flat { background: var(--paper); }
+.p-dot.l02-ghost { stroke: var(--mist); }
+.stat dd small.l02-about { margin: 0 3px 0 0; }
+@media (max-width: 640px) {
+  .l02-street { gap: 6px; padding: 16px 10px 12px; }
+  .l02-tag { padding: 1px 5px 2px; font-size: 18px; }
+  .l02-tag small { font-size: 11px; }
+  .l02-queue i { width: 8px; height: 8px; }
+  .l02-stall em { font-size: 12px; }
+}
+</style>
+</head>
+<body data-stop="02">
+
+<div class="bar">
+  <a class="bar__brand" href="index.html"><span class="bar__glyph" aria-hidden="true"></span>國貿通關</a>
+  <div class="bar__where">
+    <span class="bar__stop">02 / 29</span>
+    <span class="bar__part" id="bar-part">外部規模經濟與完全競爭</span>
+  </div>
+  <button class="bar__theme" id="theme-btn" type="button" aria-label="切換深色或淺色">
+    <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>
+    <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg>
+  </button>
+  <span class="bar__read" aria-hidden="true"></span>
+</div>
+
+<div class="hero-wrap">
+  <header class="boxhero">
+    <div class="boxhero__rail" aria-hidden="true"></div>
+    <div class="boxhero__body">
+      <div class="boxhero__code" aria-hidden="true">CH07·Q05<small>02 / 29</small></div>
+      <div>
+        <p class="boxhero__chips"><span class="chip chip--solid">第 2 關</span><span class="chip chip--line">老師圈題 Ch7 第 5 題</span></p>
+        <h1 style="--h1n:5">很多小廠，<br>也能便宜</h1>
+        <p class="boxhero__sub">外部規模經濟與完全競爭<span lang="en">External economies and perfect competition</span></p>
+        <dl class="plate">
+          <div><dt>閱讀</dt><dd>15<small>分鐘</small></dd></div>
+          <div><dt>互動圖</dt><dd>5<small>張</small></dd></div>
+          <div><dt>題目</dt><dd>5<small>題</small></dd></div>
+        </dl>
+      </div>
+      <svg class="boxhero__curve" viewBox="0 0 440 290" role="img" aria-label="三堆一樣大的小方塊，一個方塊是一家店：街上 10 家店時，每個便當的成本 60 元；20 家時 50 元；50 家時 44 元。每一家店的大小都沒有變。">
+        <text class="hc-cap" x="20" y="22">每個便當的成本</text>
+        <rect class="hc-box--hot" x="262" y="11" width="11" height="11" rx="1.5"/>
+        <text class="hc-cap" x="280" y="22">同一家店，大小沒變</text>
+        <path class="hc-axis" d="M20 240H420"/>
+        <g class="hc-pt">
+          <rect class="hc-box--hot" x="34" y="221" width="11" height="11" rx="1.5"/><rect class="hc-box" x="50" y="221" width="11" height="11" rx="1.5"/><rect class="hc-box" x="66" y="221" width="11" height="11" rx="1.5"/><rect class="hc-box" x="82" y="221" width="11" height="11" rx="1.5"/><rect class="hc-box" x="98" y="221" width="11" height="11" rx="1.5"/><rect class="hc-box" x="34" y="205" width="11" height="11" rx="1.5"/><rect class="hc-box" x="50" y="205" width="11" height="11" rx="1.5"/><rect class="hc-box" x="66" y="205" width="11" height="11" rx="1.5"/><rect class="hc-box" x="82" y="205" width="11" height="11" rx="1.5"/><rect class="hc-box" x="98" y="205" width="11" height="11" rx="1.5"/>
+          <text x="71" y="190" text-anchor="middle"><tspan class="hc-num">60</tspan><tspan class="hc-unit" dx="4">元</tspan></text>
+          <text class="hc-cap" x="71" y="262" text-anchor="middle">10 家</text>
+        </g>
+        <g class="hc-pt">
+          <rect class="hc-box--hot" x="176" y="221" width="11" height="11" rx="1.5"/><rect class="hc-box" x="192" y="221" width="11" height="11" rx="1.5"/><rect class="hc-box" x="208" y="221" width="11" height="11" rx="1.5"/><rect class="hc-box" x="224" y="221" width="11" height="11" rx="1.5"/><rect class="hc-box" x="240" y="221" width="11" height="11" rx="1.5"/><rect class="hc-box" x="176" y="205" width="11" height="11" rx="1.5"/><rect class="hc-box" x="192" y="205" width="11" height="11" rx="1.5"/><rect class="hc-box" x="208" y="205" width="11" height="11" rx="1.5"/><rect class="hc-box" x="224" y="205" width="11" height="11" rx="1.5"/><rect class="hc-box" x="240" y="205" width="11" height="11" rx="1.5"/><rect class="hc-box" x="176" y="189" width="11" height="11" rx="1.5"/><rect class="hc-box" x="192" y="189" width="11" height="11" rx="1.5"/><rect class="hc-box" x="208" y="189" width="11" height="11" rx="1.5"/><rect class="hc-box" x="224" y="189" width="11" height="11" rx="1.5"/><rect class="hc-box" x="240" y="189" width="11" height="11" rx="1.5"/><rect class="hc-box" x="176" y="173" width="11" height="11" rx="1.5"/><rect class="hc-box" x="192" y="173" width="11" height="11" rx="1.5"/><rect class="hc-box" x="208" y="173" width="11" height="11" rx="1.5"/><rect class="hc-box" x="224" y="173" width="11" height="11" rx="1.5"/><rect class="hc-box" x="240" y="173" width="11" height="11" rx="1.5"/>
+          <text x="213" y="158" text-anchor="middle"><tspan class="hc-num">50</tspan><tspan class="hc-unit" dx="4">元</tspan></text>
+          <text class="hc-cap" x="213" y="262" text-anchor="middle">20 家</text>
+        </g>
+        <g class="hc-pt">
+          <rect class="hc-box--hot" x="318" y="221" width="11" height="11" rx="1.5"/><rect class="hc-box" x="334" y="221" width="11" height="11" rx="1.5"/><rect class="hc-box" x="350" y="221" width="11" height="11" rx="1.5"/><rect class="hc-box" x="366" y="221" width="11" height="11" rx="1.5"/><rect class="hc-box" x="382" y="221" width="11" height="11" rx="1.5"/><rect class="hc-box" x="318" y="205" width="11" height="11" rx="1.5"/><rect class="hc-box" x="334" y="205" width="11" height="11" rx="1.5"/><rect class="hc-box" x="350" y="205" width="11" height="11" rx="1.5"/><rect class="hc-box" x="366" y="205" width="11" height="11" rx="1.5"/><rect class="hc-box" x="382" y="205" width="11" height="11" rx="1.5"/><rect class="hc-box" x="318" y="189" width="11" height="11" rx="1.5"/><rect class="hc-box" x="334" y="189" width="11" height="11" rx="1.5"/><rect class="hc-box" x="350" y="189" width="11" height="11" rx="1.5"/><rect class="hc-box" x="366" y="189" width="11" height="11" rx="1.5"/><rect class="hc-box" x="382" y="189" width="11" height="11" rx="1.5"/><rect class="hc-box" x="318" y="173" width="11" height="11" rx="1.5"/><rect class="hc-box" x="334" y="173" width="11" height="11" rx="1.5"/><rect class="hc-box" x="350" y="173" width="11" height="11" rx="1.5"/><rect class="hc-box" x="366" y="173" width="11" height="11" rx="1.5"/><rect class="hc-box" x="382" y="173" width="11" height="11" rx="1.5"/><rect class="hc-box" x="318" y="157" width="11" height="11" rx="1.5"/><rect class="hc-box" x="334" y="157" width="11" height="11" rx="1.5"/><rect class="hc-box" x="350" y="157" width="11" height="11" rx="1.5"/><rect class="hc-box" x="366" y="157" width="11" height="11" rx="1.5"/><rect class="hc-box" x="382" y="157" width="11" height="11" rx="1.5"/><rect class="hc-box" x="318" y="141" width="11" height="11" rx="1.5"/><rect class="hc-box" x="334" y="141" width="11" height="11" rx="1.5"/><rect class="hc-box" x="350" y="141" width="11" height="11" rx="1.5"/><rect class="hc-box" x="366" y="141" width="11" height="11" rx="1.5"/><rect class="hc-box" x="382" y="141" width="11" height="11" rx="1.5"/><rect class="hc-box" x="318" y="125" width="11" height="11" rx="1.5"/><rect class="hc-box" x="334" y="125" width="11" height="11" rx="1.5"/><rect class="hc-box" x="350" y="125" width="11" height="11" rx="1.5"/><rect class="hc-box" x="366" y="125" width="11" height="11" rx="1.5"/><rect class="hc-box" x="382" y="125" width="11" height="11" rx="1.5"/><rect class="hc-box" x="318" y="109" width="11" height="11" rx="1.5"/><rect class="hc-box" x="334" y="109" width="11" height="11" rx="1.5"/><rect class="hc-box" x="350" y="109" width="11" height="11" rx="1.5"/><rect class="hc-box" x="366" y="109" width="11" height="11" rx="1.5"/><rect class="hc-box" x="382" y="109" width="11" height="11" rx="1.5"/><rect class="hc-box" x="318" y="93" width="11" height="11" rx="1.5"/><rect class="hc-box" x="334" y="93" width="11" height="11" rx="1.5"/><rect class="hc-box" x="350" y="93" width="11" height="11" rx="1.5"/><rect class="hc-box" x="366" y="93" width="11" height="11" rx="1.5"/><rect class="hc-box" x="382" y="93" width="11" height="11" rx="1.5"/><rect class="hc-box" x="318" y="77" width="11" height="11" rx="1.5"/><rect class="hc-box" x="334" y="77" width="11" height="11" rx="1.5"/><rect class="hc-box" x="350" y="77" width="11" height="11" rx="1.5"/><rect class="hc-box" x="366" y="77" width="11" height="11" rx="1.5"/><rect class="hc-box" x="382" y="77" width="11" height="11" rx="1.5"/>
+          <text x="355" y="62" text-anchor="middle"><tspan class="hc-num">44</tspan><tspan class="hc-unit" dx="4">元</tspan></text>
+          <text class="hc-cap" x="355" y="262" text-anchor="middle">50 家</text>
+        </g>
+      </svg>
+    </div>
+    <div class="boxhero__rail" aria-hidden="true"></div>
+  </header>
+</div>
+
+<nav class="route" aria-label="這一關的路線">
+  <ol>
+    <li><a href="#part-a" data-part="a"><b>A</b>需要的知識</a></li>
+    <li><a href="#part-b" data-part="b"><b>B</b>周圍的知識</a></li>
+    <li><a href="#part-c" data-part="c"><b>C</b>題目怎麼變</a></li>
+    <li><a href="#part-d" data-part="d"><b>D</b>一頁整理</a></li>
+    <li><a href="#part-e" data-part="e"><b>E</b>做題</a></li>
+  </ol>
+</nav>
+
+<main class="lesson">
+
+  <section class="intro">
+    <p class="lead">上一關學到，規模經濟分兩種：<span class="t" lang="en">internal</span> 看一家廠商自己的規模，<span class="t" lang="en">external</span> 看整個產業的規模。這一關接著問：<mark>這兩種規模經濟，會讓產業裡的廠商長成什麼樣子</mark>。</p>
+    <p>照直覺，東西做越多越便宜的產業，應該會被幾家大公司佔滿，像飛機製造就是這樣。可是同樣有規模經濟，有些產業卻是一大群小廠擠在一起，誰也吃不掉誰。老師圈的這一題考的就是怎麼分辨這兩種結局。題目只有一行，關鍵字是 <span class="t" lang="en">perfectly competitive industry</span>（完全競爭的產業），所以先從它講起。</p>
+    <div class="takeaway">
+      <h2>讀完這一關，你會</h2>
+      <ul>
+        <li>說得出 <span class="t" lang="en">perfectly competitive</span> 的產業有哪三個特徵</li>
+        <li>解釋為什麼 <span class="t" lang="en">external</span> 可以和完全競爭並存，<span class="t" lang="en">internal</span> 不行</li>
+        <li>看懂往右下走的供給曲線，知道市場變大時，廠商家數和價格怎麼變</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═════════ A ═════════ -->
+  <section class="part" id="part-a" data-label="A 需要的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">A</span>
+      <p class="eyebrow">這題需要的知識</p>
+      <h2><span class="nb">成本看誰的規模，</span><span class="nb">決定廠商是大是小</span></h2>
+    </header>
+
+    <h3 id="a1"><i>A1</i>完全競爭的產業長什麼樣子</h3>
+    <p>題目裡的 <span class="t" lang="en">perfectly competitive industry</span>，是指<strong>完全競爭</strong>（<span class="t" lang="en">perfect competition</span>）的產業。想像學校旁邊有一條小吃街，開了 20 家便當店，賣的都是差不多的雞腿便當，每一家一天做 100 個。這條街有三個特徵：</p>
+    <ul class="dots">
+      <li><strong>很多家，每一家都很小</strong>（<span class="t" lang="en">many small firms</span>）。每一家只佔整條街生意的 5%，沒有哪一家大到可以左右價格。</li>
+      <li><strong>每一家都只能接受市場價格</strong>，課本叫<strong>價格接受者</strong>（<span class="t" lang="en">price taker</span>）。大家賣的東西一樣，你賣貴一塊錢，客人就走去隔壁。</li>
+      <li><strong>想開店就能開，長期賺不到超額利潤</strong>。只要這條街有賺頭，就有新的店開進來搶生意，直到價格剛好等於每個便當的平均成本。</li>
+    </ul>
+    <p>假設現在每個便當的平均成本是 50 元，街上的價格也是 50 元。下面這張圖裡，藍色那一家是你的店。改改看你的定價。</p>
+
+    <figure class="fig wide rv" id="fig1">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>1</b></span>
+        <div><h4><span class="nb">賣貴沒人買，</span><span class="nb">賣便宜自己賠</span></h4><p>拉滑桿改你這一家的定價，看客人往哪裡走</p></div>
+      </header>
+      <div class="l02-street" id="f1-street"></div>
+      <div class="legend"><span><i class="l02-dot"></i>別家的客人，一個圓點是 25 人</span><span><i class="l02-dot l02-dot--me"></i>跟你買的客人</span><span><i class="l02-dot l02-dot--none"></i>沒跟你買到的客人</span></div>
+      <div class="fig__ctrl">
+        <label for="f1-p">你的定價</label>
+        <input class="rng" id="f1-p" type="range" min="44" max="56" step="1" value="50">
+        <output for="f1-p" id="f1-po">50<small>元</small></output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>你賣出</dt><dd id="f1-sold">100<small>個</small></dd></div>
+        <div class="stat"><dt>一天的收入</dt><dd id="f1-rev">5,000<small>元</small></dd></div>
+        <div class="stat"><dt>一天的成本</dt><dd>5,000<small>元</small></dd></div>
+        <div class="stat stat--hot"><dt>一天的利潤</dt><dd id="f1-pro">0<small>元</small></dd></div>
+      </dl>
+      <p class="fig__note" id="f1-note"></p>
+      <figcaption>你每天備好 100 個便當，成本 5,000 元，所以賣不掉或賣太便宜都會賠，唯一不賠的價格就是市價。現實不會這麼極端，但店越多、賣的東西越像，就越接近這個樣子。</figcaption>
+    </figure>
+
+    <p>這裡說的成本，已經把老闆自己的薪水和資金該有的報酬算進去。所以「利潤是零」不代表白做工，而是賺不到比做別的生意更多的錢。<mark>完全競爭的結果，就是價格被壓到等於平均成本</mark>（<span class="t" lang="en">price = average cost</span>）。</p>
+
+    <aside class="tag">
+      <p class="tag__label">白話說</p>
+      <p>完全競爭的店家沒有定價權。價格不是你訂的，是整條街訂的。</p>
+    </aside>
+
+    <h3 id="a2"><i>A2</i><span><span class="nb">讓其中一家變大，</span><span class="nb">兩種產業的下場不一樣</span></span></h3>
+    <p>完全競爭要維持「很多小廠」，前提是<mark>沒有人能靠變大把別人擠掉</mark>。所以要判斷一個有規模經濟的產業能不能完全競爭，可以做一個實驗：讓其中一家變大，看它會不會變得比別人便宜。</p>
+    <p>下面兩個產業一開始一模一樣，都是 4 家一樣大的工廠，每單位成本都是 60 元。差別只有一個：左邊的成本看自己的規模（<span class="t" lang="en">internal</span>），右邊的成本看整個產業的規模（<span class="t" lang="en">external</span>）。兩邊都把藍色那一家拉大。</p>
+
+    <figure class="fig wide rv" id="fig2">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>2</b></span>
+        <div><h4><span class="nb">一樣是一家變大，</span><span class="nb">左邊別家收掉，</span><span class="nb">右邊都還在</span></h4><p>兩邊各拉一次，比較藍色和其他家的成本</p></div>
+      </header>
+      <div class="who">
+        <div class="who__pane">
+          <p class="who__title"><span lang="en">Internal</span>成本看自己的規模</p>
+          <div id="f2-int"></div>
+          <div class="who__ctrl">
+            <label for="f2-si">藍色這一家的規模</label>
+            <input class="rng" id="f2-si" type="range" min="1" max="4" step="1" value="1">
+            <output for="f2-si" id="f2-si-o">×1</output>
+          </div>
+          <div class="who__read" aria-live="polite">
+            <div><span>藍色這一家的每單位成本</span><b id="f2-int-me">60<small>元</small></b></div>
+            <div id="f2-int-otrow"><span>其他家的每單位成本</span><b id="f2-int-ot">60<small>元</small></b></div>
+            <div class="same"><span>市場上還有幾家</span><b id="f2-int-n">4 家</b></div>
+          </div>
+          <p class="fig__note" id="f2-int-note"></p>
+        </div>
+        <div class="who__pane">
+          <p class="who__title"><span lang="en">External</span>成本看整個產業的規模</p>
+          <div id="f2-ext"></div>
+          <div class="who__ctrl">
+            <label for="f2-se">藍色這一家的規模</label>
+            <input class="rng" id="f2-se" type="range" min="1" max="4" step="1" value="1">
+            <output for="f2-se" id="f2-se-o">×1</output>
+          </div>
+          <div class="who__read" aria-live="polite">
+            <div><span>藍色這一家的每單位成本</span><b id="f2-ext-me">60<small>元</small></b></div>
+            <div><span>其他家的每單位成本</span><b id="f2-ext-ot">60<small>元</small></b></div>
+            <div class="same"><span>市場上還有幾家</span><b>4 家</b></div>
+          </div>
+          <p class="fig__note" id="f2-ext-note"></p>
+        </div>
+      </div>
+      <figcaption>左邊只有藍色變便宜，別家被擠掉。右邊每一家一起變便宜，誰也擠不走誰。數字是為了說明而舉的例子：每家工廠原本的產量是 100，左邊市場的總需求固定。現實中左邊通常不會只剩一家，而是剩下少數幾家大廠。</figcaption>
+    </figure>
+
+    <p>左邊就是 <span class="t" lang="en">internal</span> 的產業會走的路。大廠有了成本優勢，就能用小廠跟不起的價格搶客人，小廠陸續退出，市場只剩少數幾家大廠。這些大廠不再是價格接受者，它們自己決定價格，這叫<strong>不完全競爭</strong>（<span class="t" lang="en">imperfect competition</span>）。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Internal economies of scale result when large firms have a cost advantage over small firms, causing the industry to become imperfectly competitive.<span lang="zh-Hant">大廠商比小廠商有成本優勢時，就有內部規模經濟，產業會因此變成不完全競爭。</span></blockquote>
+      <p>關鍵字是 <span class="t" lang="en">cost advantage</span>（成本優勢）。只要有人靠變大就能贏，完全競爭就撐不住。</p>
+    </div>
+
+    <h3 id="a3"><i>A3</i><span><span class="nb">External 的好處屬於整個產業，</span><span class="nb">所以廠商可以很小</span></span></h3>
+    <p>右邊為什麼沒有人被擠掉？因為 <span class="t" lang="en">external</span> 的成本好處不是哪一家自己賺來的，是整個產業一起變大換來的，每一家都分得到。</p>
+    <p>老師在講外部規模經濟的投影片上加註了一個例子：「中正大吃滷味攤 便當店 叫的瓦斯桶」，下面寫著「Q↑ AC↓」，意思是整個產業的產量 Q 越大，平均成本（<span class="t" lang="en">average cost</span>，簡稱 AC）越低。可以這樣想：瓦斯行開車來送一趟，油錢和工錢差不多是固定的。街上只有幾家店，每一桶瓦斯要分攤的運費就高；店多了，一趟車送很多桶，每一桶分攤的運費就低。</p>
+    <p>把它變成數字，下面是為了說明而舉的例子。假設每個便當，店家自己要花 40 元的材料和人工。另外，送貨這類整條街共用的開銷一天合計 20,000 元，由整條街賣出的便當一起分攤。每一家還是一天做 100 個：</p>
+
+    <div class="tbl wide rv"><table>
+      <thead><tr><th scope="col">街上有幾家店</th><th scope="col">整條街一天賣幾個</th><th scope="col">每個便當分攤的共用開銷</th><th scope="col">每個便當的成本</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">10 家</th><td>1,000 個</td><td>20 元</td><td class="amb">60 元</td></tr>
+        <tr><th scope="row">20 家</th><td>2,000 個</td><td>10 元</td><td class="amb">50 元</td></tr>
+        <tr><th scope="row">50 家</th><td>5,000 個</td><td>4 元</td><td class="amb">44 元</td></tr>
+      </tbody>
+    </table></div>
+
+    <p>每一家的大小從頭到尾沒變，成本卻從 60 元降到 44 元。反過來，在 20 家的時候，如果只有你這一家把產量加倍到 200 個，整條街只從 2,000 個變成 2,100 個，每個便當的成本從 50 元降到大約 49.5 元，而且隔壁每一家也一樣降到 49.5 元。你變大了，卻沒有比別人便宜。</p>
+    <p><mark>沒有人能靠變大取得成本優勢，小廠就不會被擠掉</mark>，新的小廠也隨時可以加入。於是產業可以由很多小廠組成，每一家都是價格接受者，這就是完全競爭。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">For a variety of reasons, concentrating production of an industry in one or a few locations can reduce the industry's costs, even if the individual firms in the industry remain small.<span lang="zh-Hant">基於幾個原因，把一個產業的生產集中在一個或少數幾個地點，可以降低整個產業的成本，即使產業裡的個別廠商仍然很小。</span></blockquote>
+      <blockquote lang="en">An industry where economies of scale are purely external will typically consist of many small firms and be perfectly competitive.<span lang="zh-Hant">規模經濟純粹來自外部的產業，通常由許多小廠商組成，而且是完全競爭。</span></blockquote>
+      <p>老師在這一章的大綱頁寫得更直接：「外部規模經濟：完全競爭市場」「內部規模經濟：不完全競爭市場」。</p>
+    </div>
+
+    <p>對回圈題。題目問 <span class="t" lang="en">the existence of external economies of scale</span> 會怎樣，正確的說法是 <span class="t" lang="en">may be associated with a perfectly competitive industry</span>：可以和完全競爭的產業並存。這裡的 <span class="t" lang="en">may</span> 是「可以」，不是「一定」。外部規模經濟只保證小廠不吃虧，沒有規定廠商非小不可，所以投影片的用字也是 <span class="t" lang="en">typically</span>（通常）。</p>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p>選項 A 和 B 只差一個詞：<span class="t" lang="en">may</span> 和 <span class="t" lang="en">cannot</span>。<span class="t" lang="en">Cannot be associated with a perfectly competitive industry</span> 是 <span class="t" lang="en">internal</span> 的結論。老師練習題第 6 題把主角換成 <span class="t" lang="en">internal</span>，答案正是這一句。作答前先看清楚主角是哪一種。</p>
+    </div>
+
+    <div class="key">
+      <p class="key__label">一句話記住</p>
+      <p><span class="t" lang="en">External</span>：變大的是產業，廠商可以很小，所以 <span class="t" lang="en">may be perfectly competitive</span>。<span class="t" lang="en">Internal</span>：大廠比較便宜，所以 <span class="t" lang="en">cannot</span>。</p>
+    </div>
+  </section>
+
+  <!-- ═════════ B ═════════ -->
+  <section class="part" id="part-b" data-label="B 周圍的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">B</span>
+      <p class="eyebrow">周圍的相關知識</p>
+      <h2><span class="nb">四個錯誤選項，</span><span class="nb">和一條往右下走的供給曲線</span></h2>
+    </header>
+    <p>這一題的錯誤選項不是亂寫的，每一個都對應到一個真的觀念。把它們也弄懂，題目換個方向問就不會被騙。</p>
+
+    <h3 id="b1"><i>B1</i><span><span class="nb">圈題的四個錯誤選項，</span><span class="nb">各自在講什麼</span></span></h3>
+    <ul class="dots">
+      <li><strong>選項 B</strong>：<span class="t" lang="en">cannot be associated with a perfectly competitive industry</span>。這是 <span class="t" lang="en">internal</span> 的結論，被搬到 <span class="t" lang="en">external</span> 的題目裡當陷阱。</li>
+      <li><strong>選項 C</strong>：<span class="t" lang="en">tends to result in one huge monopoly</span>。<strong>獨占</strong>（<span class="t" lang="en">monopoly</span>）是整個市場只有一家廠商，也就是圖 2 左邊拉到底的樣子。那是 <span class="t" lang="en">internal</span> 走到極端的結局。<span class="t" lang="en">External</span> 的產業裡沒有人有成本優勢，不會走到這一步。</li>
+      <li><strong>選項 D</strong>：<span class="t" lang="en">tends to result in large profits for each firm</span>，每一家都賺大錢。完全競爭的產業只要有賺頭，就有新廠商進來，價格會被壓到等於平均成本。產業變大省下來的成本，變成比較低的價格，好處落在買的人身上，不是廠商的利潤。</li>
+      <li><strong>選項 E</strong>：<span class="t" lang="en">focuses more on individual firms than the industry as a whole</span>。剛好說反。<span class="t" lang="en">External</span> 看的是整個產業（<span class="t" lang="en">the industry as a whole</span>），看個別廠商的是 <span class="t" lang="en">internal</span>。</li>
+    </ul>
+    <p>有一件事兩種規模經濟是一樣的：它們都是國際貿易的原因。各國專做少數幾樣、每樣做大量，再互相交換。成本下降來自廠商變大還是產業變大，這個道理都成立。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Both external and internal economies of scale are important causes of international trade.<span lang="zh-Hant">外部和內部規模經濟，都是國際貿易的重要原因。</span></blockquote>
+    </div>
+
+    <p>下面有 8 句話，先自己分分看，各是在講哪一種。</p>
+
+    <figure class="fig wide rv" id="fig3">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>3</b></span>
+        <div><h4><span class="nb">這句話在講 internal，</span><span class="nb">還是 external</span></h4><p>每一句按一個分類，馬上告訴你對不對</p></div>
+      </header>
+      <div id="f3-sort"></div>
+      <figcaption>判斷的方法只有一個：好處屬於變大的那一家，是 internal；好處屬於整個產業，是 external。講規模經濟共同的性質，就是兩種都是。</figcaption>
+    </figure>
+
+    <h3 id="b2"><i>B2</i><span><span class="nb">產業越大，</span><span class="nb">願意賣的價格越低</span></span></h3>
+    <p>一般產品的供給曲線往右上走：價格越高，廠商願意賣的越多。有外部規模經濟的產業剛好相反。回到小吃街：整條街賣得越多，每一家的成本越低；而完全競爭下，價格等於平均成本。兩件事合起來，<mark>整個產業的產量越大，廠商願意賣的價格就越低</mark>。</p>
+    <p>把產業的產量畫在橫軸、價格畫在縱軸，這條線往右下走，課本叫它 <span class="t" lang="en">forward-falling supply curve</span>。老師在投影片上註記「負斜率 非正斜率」，提醒它和一般的供給曲線方向相反。它其實就是產業的平均成本曲線，所以課本的圖把它標成 AC。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">There is a forward-falling supply curve: the larger the industry's output, the lower the price at which firms are willing to sell.<span lang="zh-Hant">供給曲線是往右下走的：產業的產量越大，廠商願意賣的價格越低。</span></blockquote>
+    </div>
+
+    <div class="quick" data-right="c">
+      <p class="quick__label">先猜猜看</p>
+      <p class="quick__q">小吃街附近蓋了新宿舍，客人變成原來的兩倍。便當的價格最後會怎樣？</p>
+      <div class="quick__opts"><button type="button" data-k="a">上漲</button><button type="button" data-k="b">不變</button><button type="button" data-k="c">下跌</button></div>
+      <p class="quick__why" hidden>一般的產品，需求增加價格會上漲。但這條街越大，每一家的成本越低，價格會跟著成本往下走。用下面的圖自己拉拉看。</p>
+    </div>
+
+    <figure class="fig wide rv" id="fig4">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>4</b></span>
+        <div><h4><span class="nb">客人變多，</span><span class="nb">店變多，</span><span class="nb">便當反而變便宜</span></h4><p>拉滑桿，或直接在圖上左右拖曳</p></div>
+      </header>
+      <div id="f4-chart"></div>
+      <div class="legend"><span><i class="sw-l"></i>S：產業的供給曲線，也就是平均成本 AC</span><span><i class="sw-l sw-l--hull"></i>D：需求</span><span><i class="sw-l sw-l--dash"></i>客人還沒變多時的需求和均衡</span></div>
+      <div class="fig__ctrl">
+        <label for="f4-s">客人是原來的幾倍</label>
+        <input class="rng" id="f4-s" type="range" min="1" max="3" step="0.25" value="1">
+        <output for="f4-s" id="f4-so">1<small>倍</small></output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>整條街一天賣出</dt><dd id="f4-q">2,000<small>個</small></dd></div>
+        <div class="stat stat--hot"><dt>店家數</dt><dd id="f4-n">20<small>家</small></dd></div>
+        <div class="stat stat--hot"><dt>便當的價格</dt><dd id="f4-p">50<small>元</small></dd></div>
+      </dl>
+      <p class="fig__note" id="f4-note"></p>
+      <figcaption>數字接續小吃街的例子，每一家一天做 100 個。客人變多，同樣的價格有更多人要買，需求線往右邊轉出去，交點沿著 S 往右下滑。多出來的產量全部來自新開的店。交點一直在 S 上，代表價格一直等於平均成本，店家沒有超額利潤。</figcaption>
+    </figure>
+
+    <h3 id="b3"><i>B3</i><span><span class="nb">市場變大：</span><span class="nb">店變多，</span><span class="nb">價格變低</span></span></h3>
+    <p>把圖 4 看到的事情排成一條線：</p>
+    <ol class="chain wide">
+      <li><b>市場變大</b><small lang="en">an increase in the size of the market</small></li>
+      <li><b>產業的產量變大</b></li>
+      <li><b>廠商家數增加</b><small lang="en">the number of firms increases</small></li>
+      <li><b>每一家的成本下降</b></li>
+      <li class="is-end"><b>價格下降</b><small lang="en">the price per unit falls</small></li>
+    </ol>
+    <p>為什麼廠商是變多，不是變大？因為成本看的是整個產業，每一家維持原來的大小就好，多出來的生意由新開的店接走。</p>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p>看到 <span class="t" lang="en">an increase in the size of the market</span>，不要用一般供需的直覺回答「需求增加，價格上漲」。題目前面只要寫著 <span class="t" lang="en">external economies of scale</span>，價格就是下降，廠商是變多。</p>
+    </div>
+
+    <p>國際貿易做的事，正是把兩個國家的市場併成一個比較大的市場。所以有外部規模經濟的產品，開放貿易之後價格會下降。這是第 4 關的主題，這裡先知道方向就好。</p>
+  </section>
+
+  <!-- ═════════ C ═════════ -->
+  <section class="part" id="part-c" data-label="C 題目怎麼變">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">C</span>
+      <p class="eyebrow">題目會怎麼變</p>
+      <h2><span class="nb">老師換個問法，</span><span class="nb">你要知道什麼</span></h2>
+    </header>
+
+    <h3 id="c1"><i>C1</i>句子裡可以換的三個詞</h3>
+    <p>老師出題常常只動句子裡的一兩個詞。把圈題的答案補上理由，寫成一個完整的句子，裡面有三個地方可以換。每一種組合，下面都會告訴你對不對，錯的話錯在哪一半。</p>
+
+    <figure class="fig wide rv morph" id="fig5">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>5</b></span>
+        <div><h4>題目變形器</h4><p>換掉句子裡藍色的三個詞</p></div>
+      </header>
+      <p class="morph__sent" lang="en">The existence of <b data-out="who">external</b> economies of scale <b data-out="modal">may</b> be associated with a perfectly competitive industry, because the cost per unit depends on the size of <b data-out="size">the industry</b>.</p>
+      <div class="morph__rows">
+        <div class="morph__row">
+          <span>哪一種</span>
+          <div class="seg" role="group" aria-label="哪一種規模經濟" data-slot="who">
+            <button type="button" data-v="external" aria-pressed="true" lang="en">external</button>
+            <button type="button" data-v="internal" aria-pressed="false" lang="en">internal</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>能不能並存</span>
+          <div class="seg" role="group" aria-label="能不能和完全競爭並存" data-slot="modal">
+            <button type="button" data-v="may" aria-pressed="true" lang="en">may</button>
+            <button type="button" data-v="cannot" aria-pressed="false" lang="en">cannot</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>看誰的規模</span>
+          <div class="seg" role="group" aria-label="成本看誰的規模" data-slot="size">
+            <button type="button" data-v="the industry" aria-pressed="true" lang="en">the industry</button>
+            <button type="button" data-v="a firm" aria-pressed="false" lang="en">a firm</button>
+          </div>
+        </div>
+      </div>
+      <div class="verdict is-true" aria-live="polite">
+        <span class="verdict__mark" aria-hidden="true">
+          <svg class="i-yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19.5 7"/></svg>
+          <svg class="i-no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6.5 6.5 17.5 17.5M17.5 6.5 6.5 17.5"/></svg>
+        </span>
+        <h5></h5><p></p>
+      </div>
+    </figure>
+
+    <div class="ways wide">
+      <article class="way rv">
+        <p class="way__no">換法 1</p>
+        <h4>換主角</h4>
+        <p>把 <span class="t" lang="en">external</span> 換成 <span class="t" lang="en">internal</span>，答案就從 <span class="t" lang="en">may</span> 變成 <span class="t" lang="en">cannot</span>。這一題另外有兩個干擾選項要認得。<span class="t" lang="en">Only with sophisticated products such as aircraft</span>：太絕對，第 1 關的麵包店也有 internal。<span class="t" lang="en">Cannot form the basis for international trade</span>：錯，兩種規模經濟都是貿易的原因。</p>
+        <p class="src">老師練習題 Ch7 第 6 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 2</p>
+        <h4>換問題</h4>
+        <p>不問競爭的程度，改問市場變大的後果。記住兩個方向：<span class="t" lang="en">number of firms</span> 增加，<span class="t" lang="en">price per unit</span> 下降。五個選項就是這兩件事的排列組合，一次判斷一件。</p>
+        <p class="src">老師練習題 Ch7 第 7 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 3</p>
+        <h4>換說法</h4>
+        <p>不寫 <span class="t" lang="en">perfectly competitive</span>，改用描述的。<span class="t" lang="en">Many small firms</span>、廠商 <span class="t" lang="en">remain small</span>，講的是 external。<span class="t" lang="en">Large firms have a cost advantage</span>、<span class="t" lang="en">one huge monopoly</span>，講的是 internal。</p>
+        <p class="src">圈題的選項 C，投影片的原句</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 4</p>
+        <h4>換題型</h4>
+        <p>不考選擇，改考名詞解釋。2025 期末考的名詞解釋第 5 個就是 <span class="t" lang="en">External economies of scale</span>，要寫出中文翻譯，再用自己的話說明意思。寫法看下面的 C2。</p>
+        <p class="src">2025 期末考名詞解釋第 5 個</p>
+      </article>
+    </div>
+
+    <h3 id="c2"><i>C2</i>改考名詞解釋，要怎麼寫</h3>
+    <p>2025 期末考的名詞解釋一共 5 個，佔 20%。題目要求把名詞翻成中文，並且用自己的話說明意思。照固定的順序寫就不會漏：翻譯、定義、結果、例子。下面用 <span class="t" lang="en">External economies of scale</span> 示範，英文句子的用字來自投影片。</p>
+
+    <div class="calc">
+      <p class="calc__label">寫給你看</p>
+      <ol>
+        <li>先寫翻譯。<code><b>外部規模經濟</b></code></li>
+        <li>再寫定義：成本看誰的規模。<code lang="en">External economies of scale occur when the cost per unit of output depends on <b>the size of the industry</b>, not the size of a firm.</code></li>
+        <li>接著寫結果：產業長什麼樣子。<code lang="en">The industry typically consists of <b>many small firms</b> and is <b>perfectly competitive</b>.</code></li>
+        <li>最後舉一個例子。投影片的例子是矽谷的半導體產業，老師舉的是台灣的竹科、中科、南科。<code lang="en">For example, the semiconductor industry is concentrated in Silicon Valley.</code></li>
+      </ol>
+    </div>
+    <p>考試要求用自己的話，所以重點是把這四件事講清楚，不是把句子背下來。下一關會講外部規模經濟的三個來源，到時候可以補在定義後面。</p>
+  </section>
+
+  <!-- ═════════ D ═════════ -->
+  <section class="part" id="part-d" data-label="D 一頁整理">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">D</span>
+      <p class="eyebrow">一頁整理</p>
+      <h2>考前只看這一頁</h2>
+    </header>
+
+    <div class="sheet rv">
+      <ol>
+        <li><span class="t" lang="en">External</span>：成本看 <span class="t" lang="en">the size of the industry</span>。廠商不必變大，產業由 <span class="t" lang="en">many small firms</span> 組成，<span class="t" lang="en">may be perfectly competitive</span>。</li>
+        <li><span class="t" lang="en">Internal</span>：成本看 <span class="t" lang="en">the size of a firm</span>。<span class="t" lang="en">Large firms have a cost advantage</span>，產業變成 <span class="t" lang="en">imperfectly competitive</span>，所以 <span class="t" lang="en">cannot be perfectly competitive</span>。</li>
+        <li>完全競爭的廠商是價格接受者，長期價格等於平均成本。所以 external 不會帶來 <span class="t" lang="en">one huge monopoly</span>，也不會讓每一家有 <span class="t" lang="en">large profits</span>。</li>
+        <li><span class="t" lang="en">Forward-falling supply curve</span>：產業的產量越大，價格越低。斜率是負的，和一般的供給曲線相反。</li>
+        <li>市場變大（<span class="t" lang="en">an increase in the size of the market</span>）：<span class="t" lang="en">number of firms</span> 增加，<span class="t" lang="en">price per unit</span> 下降。兩種規模經濟都是國際貿易的原因。</li>
+      </ol>
+    </div>
+
+    <p class="subhead wide">名詞解釋可以這樣寫</p>
+    <div class="terms wide">
+      <article class="term rv">
+        <h4 lang="en">External economies of scale</h4>
+        <p class="term__zh">外部規模經濟<em>2025 期末考考過</em></p>
+        <p>每單位成本取決於整個產業的規模，不是個別廠商的規模。產業越大，每一家的成本越低，廠商自己可以維持很小，所以產業通常由很多小廠組成，可以是完全競爭。</p>
+        <p class="en" lang="en">External economies of scale occur when the cost per unit of output depends on the size of the industry, not the size of a firm. The industry typically consists of many small firms and is perfectly competitive.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Perfect competition</h4>
+        <p class="term__zh">完全競爭</p>
+        <p>產業裡有很多小廠商，賣的東西一樣，每一家都只能接受市場價格。廠商可以自由進出，長期價格等於平均成本，沒有超額利潤。</p>
+        <p class="en" lang="en">A market with many small firms, each of which is a price taker. In the long run price equals average cost, so firms earn no excess profits.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Imperfect competition</h4>
+        <p class="term__zh">不完全競爭</p>
+        <p>廠商有能力影響自己產品的價格，不是價格接受者。內部規模經濟讓大廠比小廠便宜，產業剩下少數幾家大廠，就會變成不完全競爭。</p>
+        <p class="en" lang="en">Firms are not price takers. With internal economies of scale, large firms have a cost advantage over small firms, so the industry becomes imperfectly competitive.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Forward-falling supply curve</h4>
+        <p class="term__zh">往右下走的供給曲線</p>
+        <p>有外部規模經濟的產業，供給曲線是負斜率：產業的產量越大，平均成本越低，廠商願意賣的價格也越低。</p>
+        <p class="en" lang="en">With external economies, the larger the industry's output, the lower the price at which firms are willing to sell.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Price taker</h4>
+        <p class="term__zh">價格接受者</p>
+        <p>規模太小、影響不了市場價格的廠商，只能照市場價格賣。完全競爭產業裡的每一家廠商都是價格接受者。</p>
+        <p class="en" lang="en">A firm that is too small to affect the market price and has to accept it as given.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Monopoly</h4>
+        <p class="term__zh">獨占</p>
+        <p>整個市場只有一家廠商，價格由它決定。這是內部規模經濟走到極端的結果，外部規模經濟不會造成獨占。</p>
+        <p class="en" lang="en">A market with only one firm, which sets the price. It can result from internal, not external, economies of scale.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ E ═════════ -->
+  <section class="part" id="part-e" data-label="E 做題">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">E</span>
+      <p class="eyebrow">做題</p>
+      <h2><span class="nb">換你了：</span><span class="nb">1 題圈題，</span><span class="nb">4 題變化題</span></h2>
+    </header>
+
+    <div class="gate" id="gate">
+      <h3>都讀完了嗎</h3>
+      <p><span class="nb">題目是考卷上的英文原文，</span><span class="nb">可以隨時打開中文對照。</span><span class="nb">每答一題，會逐一解釋每個選項。</span></p>
+      <div class="gate__list">
+        <span class="src src--circled">老師圈題 1 題</span>
+        <span class="src">老師練習題 2 題</span>
+        <span class="src">自編變化題 2 題</span>
+      </div>
+      <button class="btn" id="gate-btn" type="button">開始做題<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+
+    <div class="quiz" id="quiz" hidden></div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  內容依據 Krugman, Obstfeld and Melitz《International Economics: Theory and Policy》第 12 版第 7 章，以及老師的上課投影片與練習題。
+</footer>
+
+<script src="js/stops.js"></script>
+<script src="js/site.js"></script>
+<script src="js/figs.js"></script>
+<script src="js/l02.js"></script>
+</body>
+</html>

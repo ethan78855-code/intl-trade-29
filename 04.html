@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-ch="7">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 4 關｜外部規模經濟下的貿易與福利：貿易不一定兩邊都賺｜國貿通關</title>
+<meta name="description" content="國貿期末 29 題，一題一關。第 4 關：老師圈題 Ch7 第 9 題，有外部規模經濟時，貿易為什麼不一定讓兩國都變好。">
+<meta name="theme-color" content="#1D4ED8">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('gm29.theme'); } catch (e) {}
+  if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t;
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Big+Shoulders+Stencil+Display:wght@900&family=LXGW+WenKai+TC&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<style>
+/* 第 4 關專用：需求線用灰色，貿易前的舊均衡用空心灰點 */
+.p-line.l04-dem { stroke: var(--steel); stroke-width: 3.5; }
+.p-line.l04-dem--home { stroke-width: 2.5; }
+.p-dot.l04-ghost { stroke: var(--mist); }
+.legend i.l04-sw-dem { width: 20px; height: 0; border-radius: 0; background: none; border-top: 3px solid var(--steel); }
+</style>
+</head>
+<body data-stop="04">
+
+<div class="bar">
+  <a class="bar__brand" href="index.html"><span class="bar__glyph" aria-hidden="true"></span>國貿通關</a>
+  <div class="bar__where">
+    <span class="bar__stop">04 / 29</span>
+    <span class="bar__part" id="bar-part">外部規模經濟下的貿易與福利</span>
+  </div>
+  <button class="bar__theme" id="theme-btn" type="button" aria-label="切換深色或淺色">
+    <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>
+    <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg>
+  </button>
+  <span class="bar__read" aria-hidden="true"></span>
+</div>
+
+<div class="hero-wrap">
+  <header class="boxhero">
+    <div class="boxhero__rail" aria-hidden="true"></div>
+    <div class="boxhero__body">
+      <div class="boxhero__code" aria-hidden="true">CH07·Q09<small>04 / 29</small></div>
+      <div>
+        <p class="boxhero__chips"><span class="chip chip--solid">第 4 關</span><span class="chip chip--line">老師圈題 Ch7 第 9 題</span></p>
+        <h1 style="--h1n:5">貿易不一定<br>兩邊都賺</h1>
+        <p class="boxhero__sub">外部規模經濟下的貿易與福利<span lang="en">External economies, trade and welfare</span></p>
+        <dl class="plate">
+          <div><dt>閱讀</dt><dd>14<small>分鐘</small></dd></div>
+          <div><dt>互動圖</dt><dd>5<small>張</small></dd></div>
+          <div><dt>題目</dt><dd>5<small>題</small></dd></div>
+        </dl>
+      </div>
+      <svg class="boxhero__curve" viewBox="0 0 440 290" role="img" aria-label="兩條往右下走的成本曲線。上面那條是先開始的瑞士，供應全世界時每支手錶 6 千元；下面那條是泰國，只供應國內時每支 5 千元。貿易之後，泰國買到的手錶反而比較貴。">
+        <path class="hc-axis" d="M40 14V250H436"/>
+        <text class="hc-cap" x="50" y="20">每支手錶的價格</text>
+        <text class="hc-cap" x="430" y="272" text-anchor="end">產業的產量 →</text>
+        <path class="hc-line2" d="M60 118 65.2 121.7 70.4 125.1 75.6 128.2 80.8 131.2 91.2 136.6 101.6 141.3 112 145.5 127.6 151 143.2 155.7 164 161 190 166.5 216 171 247.2 175.5 278.4 179.1 320 183.1 372 187.1 424 190.2"/>
+        <path class="hc-line" d="M60 52 65.2 58.3 70.4 64 75.6 69.2 80.8 74 91.2 82.5 101.6 89.7 112 96 127.6 104 143.2 110.7 164 118 190 125.3 216 131.2 247.2 136.9 278.4 141.4 320 146.3 372 151 424 154.7"/>
+        <g class="hc-pt"><circle class="hc-dot" cx="372" cy="151" r="8"/><text x="372" y="128" text-anchor="middle"><tspan class="hc-num">6</tspan><tspan class="hc-unit" dx="4">千元</tspan></text><text class="hc-cap" x="372" y="94" text-anchor="middle">貿易：跟瑞士買</text></g>
+        <g class="hc-pt"><circle class="hc-dot" cx="195.2" cy="167.5" r="8"/><text x="195" y="213" text-anchor="middle"><tspan class="hc-num">5</tspan><tspan class="hc-unit" dx="4">千元</tspan></text><text class="hc-cap" x="195" y="236" text-anchor="middle">不貿易：泰國自己做</text></g>
+      </svg>
+    </div>
+    <div class="boxhero__rail" aria-hidden="true"></div>
+  </header>
+</div>
+
+<nav class="route" aria-label="這一關的路線">
+  <ol>
+    <li><a href="#part-a" data-part="a"><b>A</b>需要的知識</a></li>
+    <li><a href="#part-b" data-part="b"><b>B</b>周圍的知識</a></li>
+    <li><a href="#part-c" data-part="c"><b>C</b>題目怎麼變</a></li>
+    <li><a href="#part-d" data-part="d"><b>D</b>一頁整理</a></li>
+    <li><a href="#part-e" data-part="e"><b>E</b>做題</a></li>
+  </ol>
+</nav>
+
+<main class="lesson">
+
+  <section class="intro">
+    <p class="lead">有外部規模經濟的產品，一開放貿易就會集中到一個國家生產，價格還會下降。聽起來兩邊都賺，但老師圈的這一題，答案是 <span class="t" lang="en">may or may not</span>：<mark>貿易可能讓兩國都變好，也可能有一國反而變差</mark>。</p>
+    <p>關鍵在於「誰來生產」不一定是成本最低的國家，常常只是誰先開始。這一關先看貿易怎麼把價格壓低，再看先開始的國家怎麼守住市場，最後看課本裡泰國手錶的例子：不貿易的時候，泰國的手錶反而比較便宜。</p>
+    <div class="takeaway">
+      <h2>讀完這一關，你會</h2>
+      <ul>
+        <li>用往右下走的供給曲線，說明貿易後生產為什麼集中在一國、兩國的價格為什麼都下降</li>
+        <li>看懂 <span class="t" lang="en">head start</span>：先開始的國家為什麼守得住，就算別國能做得更便宜</li>
+        <li>知道答案為什麼是 <span class="t" lang="en">may or may not</span>，選項裡的 <span class="t" lang="en">unambiguously</span> 又錯在哪裡</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═════════ A ═════════ -->
+  <section class="part" id="part-a" data-label="A 需要的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">A</span>
+      <p class="eyebrow">這題需要的知識</p>
+      <h2><span class="nb">先看價格怎麼降，</span><span class="nb">再看誰來生產</span></h2>
+    </header>
+
+    <h3 id="a1"><i>A1</i><span><span class="nb">貿易之前：</span><span class="nb">價格等於自己的平均成本</span></span></h3>
+    <p>第 2 關學過：有<strong>外部規模經濟</strong>（<span class="t" lang="en">external economies of scale</span>）的產業，整個產業做得越大，每一家的成本越低。產業又是完全競爭，價格等於平均成本。兩件事合起來，產業的供給曲線往右下走，課本叫它 <span class="t" lang="en">forward-falling supply curve</span>，圖上直接標成 AC（<span class="t" lang="en">average cost</span>，平均成本）。老師在投影片上的註記是「負斜率 非正斜率」。</p>
+    <p>課本用釦子（<span class="t" lang="en">buttons</span>）當例子，兩個國家是中國和美國。還沒開放貿易的時候，各國的廠商只能賣給國內的買家，所以各國的價格落在自己的 AC 和自己的需求線相交的地方。課本假設這時候中國的釦子比美國便宜，圖 1 的前兩步會把這個起點畫出來。</p>
+
+    <h3 id="a2"><i>A2</i><span><span class="nb">開放貿易：</span><span class="nb">生產集中到一國，</span><span class="nb">兩國都變便宜</span></span></h3>
+    <p>開放貿易之後，買家可以跟任何一國買。中國的釦子比較便宜，訂單就往中國跑。接下來發生的事，是外部規模經濟才有的：中國的產業變大，成本再往下降；美國的產業變小，成本反而上升。<mark>便宜的越來越便宜，貴的越來越貴</mark>，中間停不下來。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">This process feeds on itself: As the Chinese industry's output rises, its costs will fall further; as the U.S. industry's output falls, its costs will rise.<span lang="zh-Hant">這個過程會自己加強自己：中國產業的產量增加，成本就再下降；美國產業的產量減少，成本就上升。</span></blockquote>
+      <blockquote lang="en">In the end, all button production will be in China.<span lang="zh-Hant">最後，所有的釦子都在中國生產。</span></blockquote>
+    </div>
+
+    <figure class="fig wide rv steps" id="fig1">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>1</b></span>
+        <div><h4><span class="nb">開放貿易之後，</span><span class="nb">兩國的釦子都變便宜</span></h4><p>按「下一步」，一步一步看價格怎麼變</p></div>
+      </header>
+      <div id="f1-chart"></div>
+      <div class="legend"><span><i class="sw-l"></i>中國的平均成本，也是供給曲線</span><span><i class="sw-l sw-l--hull"></i>美國的平均成本</span><span><i class="l04-sw-dem"></i>需求：細線是一國自己的，粗線是兩國加起來</span></div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>中國的產量</dt><dd id="f1-qc">15<small>億顆</small></dd></div>
+        <div class="stat stat--hot"><dt>中國的價格</dt><dd id="f1-pc">8<small>元</small></dd></div>
+        <div class="stat"><dt>美國的產量</dt><dd id="f1-qu">10<small>億顆</small></dd></div>
+        <div class="stat stat--hot"><dt>美國的價格</dt><dd id="f1-pu">10<small>元</small></dd></div>
+      </dl>
+      <ol class="steps__list">
+        <li><b>貿易之前的中國</b>中國的廠商只賣給國內的買家。供給曲線 AC<sub>CHINA</sub> 和國內的需求 D 交在一年 15 億顆、每顆 8 元。</li>
+        <li><b>貿易之前的美國</b>美國的成本曲線 AC<sub>US</sub> 比較高，和國內的需求交在 10 億顆、每顆 10 元。中國的釦子比美國便宜。</li>
+        <li><b>開放貿易</b>買家面對的變成兩國加起來的需求 D<sub>WORLD</sub>。中國比較便宜，訂單往中國跑：中國的產量沿著曲線往右，成本下降；美國的產量往左，成本上升。差距越拉越大。</li>
+        <li><b>最後的結果</b>全部的釦子都在中國生產。AC<sub>CHINA</sub> 和 D<sub>WORLD</sub> 交在 40 億顆、每顆 6 元。中國從 8 元降到 6 元，美國從 10 元降到 6 元。</li>
+      </ol>
+      <div class="steps__nav"><button type="button" data-dir="-1">上一步</button><span class="steps__count">1 / 4</span><button type="button" data-dir="1">下一步</button></div>
+      <figcaption>曲線的形狀照課本 Figure 7-2 和 Figure 7-3，數字是為了說明而舉的例子。這裡假設兩國的買家一樣多，所以兩國自己的需求是同一條線 D。</figcaption>
+    </figure>
+
+    <p>重點在最後一步的價格。中國原本 8 元，美國原本 10 元，貿易後兩國都是 6 元，比兩國原本的價格都低。中國的產業變大了，價格就沿著往右下走的曲線再往下降。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Trade leads to prices that are lower than the prices in either country before trade!<span lang="zh-Hant">貿易後的價格，比兩國任何一國貿易前的價格都低。</span></blockquote>
+    </div>
+
+    <aside class="tag">
+      <p class="tag__label">白話說</p>
+      <p>美國不做釦子了，但美國人買釦子從 10 元變成 6 元，原本做釦子的人力可以去做別的產品。到這裡為止，貿易讓兩國都變好。這是 <span class="t" lang="en">may or may not</span> 裡 <span class="t" lang="en">may</span> 的那一半。</p>
+    </aside>
+
+    <h3 id="a3"><i>A3</i><span><span class="nb">誰來生產：</span><span class="nb">可能只是誰先開始</span></span></h3>
+    <p>圖 1 裡拿到釦子產業的是中國，因為它貿易前的價格本來就比較低。為什麼它比較低？課本給了兩種可能。</p>
+    <ul class="dots">
+      <li><strong>比較利益</strong>（<span class="t" lang="en">comparative advantage</span>）：兩國的技術或資源本來就不一樣。這是期中前學的理由。</li>
+      <li><strong>歷史的偶然</strong>（<span class="t" lang="en">historical accidents</span>）：它只是碰巧先開始。先開始，產業就先變大，成本就先降下來。</li>
+    </ul>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">If external economies exist, however, the pattern of trade could be due to historical accidents:<span lang="zh-Hant">不過，如果有外部規模經濟，貿易的型態可能來自歷史的偶然：</span></blockquote>
+      <blockquote lang="en">Countries that start as large producers in certain industries tend to remain large producers even if another country could potentially produce more cheaply.<span lang="zh-Hant">一開始就是某些產業大生產國的國家，往往一直是大生產國，就算另一個國家有潛力做得更便宜。</span></blockquote>
+      <p>老師在這一頁的註記是「歷史的巧合」，舉的例子是台積電的晶圓代工。</p>
+    </div>
+
+    <p>課本接著加進第三個國家：越南。假設越南的工資比中國低，所以不管產量是多少，越南做釦子都比中國便宜，圖上的 AC<sub>VIETNAM</sub> 整條都在 AC<sub>CHINA</sub> 下面。照理說，應該由越南供應全世界。但如果中國已經先做起來了呢？</p>
+
+    <figure class="fig wide rv" id="fig2">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>2</b></span>
+        <div><h4><span class="nb">越南的成本比較低，</span><span class="nb">卻進不了市場</span></h4><p>拉滑桿，或直接在圖上左右拖曳，看越南的產業做到多大才比中國便宜</p></div>
+      </header>
+      <div id="f2-chart"></div>
+      <div class="legend"><span><i class="sw-l"></i>中國的平均成本</span><span><i class="sw-l sw-l--hull"></i>越南的平均成本</span><span><i class="l04-sw-dem"></i>全世界的需求</span><span><i class="sw-l sw-l--dash"></i>中國賣的價格 6 元</span></div>
+      <div class="fig__ctrl">
+        <label for="f2-q">假如越南的產業做到</label>
+        <input class="rng" id="f2-q" type="range" min="0" max="45" step="5" value="0">
+        <output for="f2-q" id="f2-qo">0<small>億顆</small></output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>中國賣的價格</dt><dd>6<small>元</small></dd></div>
+        <div class="stat"><dt>越南每顆的成本</dt><dd id="f2-cost">8<small>元</small></dd></div>
+        <div class="stat stat--hot"><dt id="f2-gaplab">越南比中國貴</dt><dd id="f2-gap">2<small>元</small></dd></div>
+      </dl>
+      <p class="fig__note" id="f2-note"></p>
+      <figcaption>曲線的形狀照課本 Figure 7-4，數字是為了說明而舉的例子。點 1 是現在的情況：中國供應全世界，每顆 6 元，課本叫 P<sub>1</sub>。點 2 是由越南供應全世界的結果，每顆 5 元。越南的曲線最左邊是 8 元，課本叫 C<sub>0</sub>。C<sub>0</sub> 比 P<sub>1</sub> 高，越南的產業就起不了步。</figcaption>
+    </figure>
+
+    <p>越南的問題出在起點。外部規模經濟的成本看的是整個產業的規模，單獨一家廠商沒辦法自己把產業變大。越南的第一家工廠開張時，產業的規模是 0，成本是曲線最左邊的 C<sub>0</sub>，比中國已經降下來的價格 P<sub>1</sub> 還高。開了就賠錢，所以沒有人開第一家。</p>
+    <p>中國這種「先開始，所以守得住」的優勢，就是<strong>起步領先</strong>（<span class="t" lang="en">head start</span>）。課本這張圖的標題用的是另一個說法：<span class="t" lang="en">established advantage</span>。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">No guarantee that the right country will produce a good that is subject to external economies.<span lang="zh-Hant">有外部規模經濟的產品，不保證會由「對的」國家來生產。</span></blockquote>
+      <p>投影片接著寫 <span class="t" lang="en">if China has enough of a head start</span>，老師在 <span class="t" lang="en">head start</span> 後面加註「領先」。</p>
+    </div>
+
+    <h3 id="a4"><i>A4</i><span><span class="nb">最壞的情況：</span><span class="nb">貿易讓一國比不貿易還差</span></span></h3>
+    <p>課本再往前推一步：被擋在外面的國家，可能比完全不貿易的時候還差。例子換成手錶：瑞士先開始，泰國的成本潛力比較低。老師在 Figure 7-4 那一頁註記的「鐘錶業 瑞士 vs. 泰國」，指的就是這個例子。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Imagine that Thailand could make watches more cheaply, but Switzerland got there first.<span lang="zh-Hant">想像泰國做手錶可以比較便宜，但瑞士先開始了。</span></blockquote>
+      <blockquote lang="en">The price of watches could be lower in Thailand with no trade.<span lang="zh-Hant">不貿易的話，泰國的手錶價格可能比較低。</span></blockquote>
+    </div>
+
+    <p>「不貿易」的狀態，課本叫<strong>自給自足</strong>（<span class="t" lang="en">autarky</span>）：所有東西都自己生產、自己消費。如果泰國關起門來自己做手錶，國內買不到瑞士錶，泰國的手錶產業就能從 0 開始長大，一路做到自己的 AC 和國內需求相交的地方。</p>
+
+    <figure class="fig wide rv" id="fig3">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>3</b></span>
+        <div><h4><span class="nb">泰國自己做 5 千元，</span><span class="nb">跟瑞士買要 6 千元</span></h4><p>拉滑桿改變泰國國內市場的大小，也可以在圖上左右拖曳</p></div>
+      </header>
+      <div id="f3-chart"></div>
+      <div class="legend"><span><i class="sw-l"></i>瑞士的平均成本</span><span><i class="sw-l sw-l--hull"></i>泰國的平均成本</span><span><i class="l04-sw-dem"></i>需求：細線是泰國自己的，粗線是全世界</span><span><i class="sw-stop"></i>貿易讓泰國的手錶變貴</span><span><i class="sw-go"></i>貿易讓泰國的手錶變便宜</span></div>
+      <div class="fig__ctrl">
+        <label for="f3-s">泰國的市場占全世界</label>
+        <input class="rng" id="f3-s" type="range" min="10" max="50" step="5" value="40">
+        <output for="f3-s" id="f3-so">40<small>%</small></output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>貿易：跟瑞士買的價格</dt><dd>6<small>千元</small></dd></div>
+        <div class="stat"><dt>不貿易：泰國自己做的價格</dt><dd id="f3-p2">5<small>千元</small></dd></div>
+        <div class="stat stat--hot"><dt id="f3-gaplab">貿易讓泰國的手錶貴了</dt><dd id="f3-gap">1<small>千元</small></dd></div>
+      </dl>
+      <p class="fig__note" id="f3-note"></p>
+      <figcaption>曲線的形狀照課本 Figure 7-5，數字是為了說明而舉的例子。點 1 是貿易時的情況：瑞士供應全世界，每支 6 千元，課本叫 P<sub>1</sub>。點 2 是泰國不貿易、只供應國內時的情況，課本把這個價格叫 P<sub>2</sub>。泰國的曲線最左邊是 8 千元，比 6 千元高，所以貿易時泰國的產業起不了步，只能買瑞士錶。</figcaption>
+    </figure>
+
+    <p>滑桿一開始的位置就是課本 Figure 7-5 畫的樣子：貿易時泰國人買瑞士錶，每支 6 千元；不貿易時泰國自己做，每支 5 千元。<mark>貿易讓泰國的手錶變貴了</mark>。</p>
+    <p>把滑桿往左拉，泰國的市場變小，自己做的價格就變高。小到一個程度，自己做比跟瑞士買還貴，這時候貿易對泰國又是好事。所以結論不是「貿易一定讓進口國變差」，而是兩種結果都有可能。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Trade based on external economies has an ambiguous effect on national welfare.<span lang="zh-Hant">建立在外部規模經濟上的貿易，對一國福利的影響是不確定的。</span></blockquote>
+      <blockquote lang="en">It's possible that a country is worse off with trade than it would have been without trade: a country may be better off if it produces everything for its domestic market rather than pay for imports.<span lang="zh-Hant">一個國家有可能在貿易之後，比不貿易的時候更差：有時候，全部自己生產來供應國內市場，會比花錢進口更好。</span></blockquote>
+      <p><span class="t" lang="en">Ambiguous</span> 的意思是不確定、兩種都有可能。釦子的例子兩國都變好，手錶的例子泰國變差，所以圈題選 <span class="t" lang="en">may or may not improve welfare in both countries</span>。</p>
+    </div>
+
+    <div class="key">
+      <p class="key__label">一句話記住</p>
+      <p>有 <span class="t" lang="en">external economies</span> 時，貿易讓生產集中、價格下降，但誰來生產可能只是誰先開始。對各國福利的影響是 <span class="t" lang="en">ambiguous</span>，答案選 <span class="t" lang="en">may or may not</span>。</p>
+    </div>
+  </section>
+
+  <!-- ═════════ B ═════════ -->
+  <section class="part" id="part-b" data-label="B 周圍的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">B</span>
+      <p class="eyebrow">周圍的相關知識</p>
+      <h2><span class="nb">四個錯的選項，</span><span class="nb">和這個模型特別的地方</span></h2>
+    </header>
+    <p>圈題的四個錯誤選項都有同一個詞：<span class="t" lang="en">unambiguously</span>，意思是「毫無疑問、一定」。說「一定」的句子，只要找得到一個反例就錯了。這一段先替每個選項找反例，再看老師練習題第 8 題問的擴張過程，最後把這個模型和期中前的模型放在一起比。</p>
+
+    <h3 id="b1"><i>B1</i><span><span class="nb">四個 unambiguously，</span><span class="nb">各有一個反例</span></span></h3>
+    <p>反例只需要兩個，就是 A 段的釦子和手錶。</p>
+    <ul class="dots">
+      <li><strong>選項 B</strong> 說兩國一定都變好。反例是手錶：泰國自己做只要 5 千元，貿易後跟瑞士買要 6 千元。</li>
+      <li><strong>選項 C</strong> 說兩國一定都變差。反例是釦子：兩國的價格都下降。</li>
+      <li><strong>選項 D</strong> 說出口國一定變差、進口國一定變好。釦子的出口國是中國，價格從 8 元降到 6 元，沒有變差；手錶的進口國是泰國，也沒有變好。</li>
+      <li><strong>選項 E</strong> 說出口國一定變好、進口國一定變差。釦子的進口國是美國，價格從 10 元降到 6 元，變好了。</li>
+    </ul>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p>這一題不用先算誰賺誰賠。五個選項裡有四個寫 <span class="t" lang="en">will unambiguously</span>，只有一個寫 <span class="t" lang="en">may or may not</span>。課本的結論是 <span class="t" lang="en">ambiguous</span>，所以有 <span class="t" lang="en">unambiguously</span> 的可以全部刪掉。另外，選項 B、C 的 <span class="t" lang="en">improves</span>、<span class="t" lang="en">worsens</span> 多了一個 s，是原卷的寫法，不影響作答。</p>
+    </div>
+
+    <h3 id="b2"><i>B2</i>為什麼一路擴張到 100%</h3>
+    <p>老師練習題第 8 題問的是過程：兩國開始貿易後，<span class="t" lang="en">the country with the higher rate of production</span> 會怎樣。<span class="t" lang="en">Rate of production</span> 就是產量。</p>
+
+    <div class="quick" data-right="b">
+      <p class="quick__label">先猜猜看</p>
+      <p class="quick__q">兩國做同一種有外部規模經濟的產品。其中一國的產量比較大，開放貿易後會怎樣？</p>
+      <div class="quick__opts"><button type="button" data-k="a">兩國慢慢變成各做一半</button><button type="button" data-k="b">產量大的那一國越做越多</button><button type="button" data-k="c">產量小的那一國追上來</button></div>
+      <p class="quick__why" hidden>產量大的那一國成本比較低，訂單流向它，它就更大、更便宜。下面這條鏈子會一直轉下去。</p>
+    </div>
+
+    <ol class="chain wide">
+      <li><b>產量比較大</b><small lang="en">higher rate of production</small></li>
+      <li><b>成本和價格比較低</b></li>
+      <li><b>訂單流向它，產量更大</b><small lang="en">increase production</small></li>
+      <li><b>對手的產量變小，成本上升</b></li>
+      <li class="is-end"><b>拿下整個市場</b><small lang="en">100% of the market</small></li>
+    </ol>
+    <p>中間停不下來，因為每擴張一步，領先的那一國成本又更低，落後的那一國成本又更高。投影片的說法是 <span class="t" lang="en">This process feeds on itself</span>。所以第三格不會是 50%，落後那一國的產量會一路掉到 0。</p>
+
+    <h3 id="b3"><i>B3</i>和期中前的模型差在哪裡</h3>
+    <p>期中前學的模型，例如 H-O 模型和標準貿易模型，都沒有規模經濟。老師在投影片上註記「跟 H-O model 及標準貿易模型不同」，不同的地方可以整理成三點。</p>
+
+    <div class="cmp wide rv">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col"><span class="sr">比較項目</span></th>
+            <th scope="col"><span lang="en">Standard trade model</span>期中前的模型</th>
+            <th scope="col"><span lang="en">External economies</span>外部規模經濟</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">貿易後的價格</th><td>兩國互相靠近：一國上升，一國下降<br><span class="t" lang="en">relative prices converge</span></td><td>兩國都下降<br><span class="t" lang="en">reduce prices everywhere</span></td></tr>
+          <tr><th scope="row">誰來生產</th><td>由比較利益決定<br><span class="t" lang="en">comparative advantage</span></td><td>可能是比較利益，也可能只是誰先開始<br><span class="t" lang="en">historical accidents</span></td></tr>
+          <tr><th scope="row">一國整體的福利</th><td>整體有貿易利得</td><td>不一定，可能比不貿易還差<br><span class="t" lang="en">ambiguous effect</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>表格裡的英文都是投影片的用詞。下面六句話有的是投影片原句，有的是換成中文的說法，分分看各自在講哪一種模型。</p>
+
+    <figure class="fig wide rv" id="fig4">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>4</b></span>
+        <div><h4><span class="nb">這句話在講</span><span class="nb">哪一種模型</span></h4><p>每一句按一個分類，馬上告訴你對不對</p></div>
+      </header>
+      <div id="f4-sort"></div>
+      <figcaption>分辨的方法：價格一升一降、由比較利益決定誰出口，是期中前的模型。價格到處都降、先開始的守得住、有國家可能變差，是外部規模經濟。</figcaption>
+    </figure>
+
+    <h3 id="b4"><i>B4</i><span><span class="nb">對全世界還是好事，</span><span class="nb">所以各國都想搶</span></span></h3>
+    <p>泰國的例子不代表貿易是壞事。把一個有外部規模經濟的產業集中在一個地方做，產業比較大，成本比較低，這個好處還在。問題只在於好處不一定分到每個國家，也不保證由成本潛力最低的國家來做。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">There will be gains to the world economy by concentrating production of industries with external economies.<span lang="zh-Hant">把有外部規模經濟的產業集中生產，世界經濟會有利得。</span></blockquote>
+    </div>
+
+    <p>既然產業落在誰家這麼重要，每個國家都想把這種產業留在自己國內，投影片說這會造成 <span class="t" lang="en">trade conflicts</span>（貿易衝突），老師在 <span class="t" lang="en">housing an industry</span> 旁邊註記「招商」。泰國也有動機先擋住瑞士錶，讓自己的手錶產業長大，投影片的說法是 <span class="t" lang="en">an incentive to protect its potential watch industry from foreign competition</span>。這個想法叫幼稚產業論，第 21 關和第 22 關會專門講。</p>
+    <p>下一關的學習曲線是同一個道理的另一個版本：成本看的不是現在的產量，而是從以前累積到現在的產量。先開始的國家同樣守得住。</p>
+  </section>
+
+  <!-- ═════════ C ═════════ -->
+  <section class="part" id="part-c" data-label="C 題目怎麼變">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">C</span>
+      <p class="eyebrow">題目會怎麼變</p>
+      <h2><span class="nb">老師換個問法，</span><span class="nb">你要知道什麼</span></h2>
+    </header>
+    <p>這一題的句子最容易被換的是兩個地方：說得多肯定，以及講的是誰。先自己換換看，每一種組合，下面都會告訴你這句話對不對、反例是哪一個。</p>
+
+    <figure class="fig wide rv morph" id="fig5">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>5</b></span>
+        <div><h4>題目變形器</h4><p>換掉句子裡藍色的兩個地方</p></div>
+      </header>
+      <p class="morph__sent" lang="en">In the presence of external economies of scale, trade <b data-out="verb">may or may not improve</b> welfare in <b data-out="who">both countries</b>.</p>
+      <div class="morph__rows">
+        <div class="morph__row">
+          <span>說得多肯定</span>
+          <div class="seg" role="group" aria-label="說得多肯定" data-slot="verb">
+            <button type="button" data-v="may or may not improve" aria-pressed="true" lang="en">may or may not improve</button>
+            <button type="button" data-v="will unambiguously improve" aria-pressed="false" lang="en">will unambiguously improve</button>
+            <button type="button" data-v="will unambiguously worsen" aria-pressed="false" lang="en">will unambiguously worsen</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>講的是誰</span>
+          <div class="seg" role="group" aria-label="講的是誰" data-slot="who">
+            <button type="button" data-v="both countries" aria-pressed="true" lang="en">both countries</button>
+            <button type="button" data-v="the importing country" aria-pressed="false" lang="en">the importing country</button>
+          </div>
+        </div>
+      </div>
+      <div class="verdict is-true" aria-live="polite">
+        <span class="verdict__mark" aria-hidden="true">
+          <svg class="i-yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19.5 7"/></svg>
+          <svg class="i-no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6.5 6.5 17.5 17.5M17.5 6.5 6.5 17.5"/></svg>
+        </span>
+        <h5></h5><p></p>
+      </div>
+    </figure>
+
+    <div class="ways wide">
+      <article class="way rv">
+        <p class="way__no">換法 1</p>
+        <h4>換成說「一定」</h4>
+        <p>把 <span class="t" lang="en">may or may not</span> 換成 <span class="t" lang="en">will unambiguously</span>，不管後面接變好還是變差、講的是哪一國，都找得到反例。記住釦子和手錶這兩個例子就夠用。</p>
+        <p class="src">圈題的選項 B、C、D、E</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 2</p>
+        <h4>改問誰會擴張</h4>
+        <p>不問福利，改問過程。產量比較大的國家成本比較低，會一路擴張到拿下整個市場。三格是 <span class="t" lang="en">higher</span>、<span class="t" lang="en">increase</span>、<span class="t" lang="en">100%</span>。</p>
+        <p class="src">老師練習題 Ch7 第 8 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 3</p>
+        <h4>改問價格</h4>
+        <p>貿易後的價格比兩國貿易前的價格都低：<span class="t" lang="en">lower than the prices in either country before trade</span>。不要用期中前的直覺回答「兩國的價格互相靠近」。</p>
+        <p class="src">投影片 7-19、7-20</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 4</p>
+        <h4>改問誰來生產</h4>
+        <p>不一定是成本潛力最低的國家。先開始、已經做大的國家有 <span class="t" lang="en">head start</span>，貿易型態可能只是 <span class="t" lang="en">historical accidents</span>。換成例子，就是瑞士和泰國的手錶。</p>
+        <p class="src">投影片 7-22、7-24、7-27</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ D ═════════ -->
+  <section class="part" id="part-d" data-label="D 一頁整理">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">D</span>
+      <p class="eyebrow">一頁整理</p>
+      <h2>考前只看這一頁</h2>
+    </header>
+
+    <div class="sheet rv">
+      <ol>
+        <li>有 <span class="t" lang="en">external economies</span> 的產業，供給曲線往右下走（<span class="t" lang="en">forward-falling</span>）。貿易之前，各國的價格等於自己的平均成本。</li>
+        <li>開放貿易後，原本比較便宜的國家一路擴張到 100%（<span class="t" lang="en">feeds on itself</span>）。生產集中在一國，價格比兩國貿易前都低。</li>
+        <li>誰來生產不一定是成本潛力最低的國家。先開始的國家有 <span class="t" lang="en">head start</span>，貿易型態可能只是 <span class="t" lang="en">historical accidents</span>。</li>
+        <li>被擋在外面的國家，可能比不貿易（<span class="t" lang="en">autarky</span>）還差：泰國自己做的手錶，可以比瑞士的便宜。</li>
+        <li>所以對各國福利是 <span class="t" lang="en">ambiguous effect</span>，答案選 <span class="t" lang="en">may or may not</span>。看到 <span class="t" lang="en">unambiguously</span>，先找反例。</li>
+      </ol>
+    </div>
+
+    <p class="subhead wide">名詞解釋可以這樣寫</p>
+    <div class="terms wide">
+      <article class="term rv">
+        <h4 lang="en">Historical accidents</h4>
+        <p class="term__zh">歷史的偶然</p>
+        <p>有外部規模經濟時，由哪一國生產某樣產品，可能只是因為它碰巧先開始，不是因為它的成本潛力最低。一開始就是大生產國的國家，往往一直是大生產國。</p>
+        <p class="en" lang="en">With external economies, the pattern of trade may be due to historical accidents: countries that start as large producers tend to remain large producers, even if another country could potentially produce more cheaply.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Head start</h4>
+        <p class="term__zh">起步領先</p>
+        <p>先開始的國家，產業已經做大、成本已經降下來。後來的國家就算成本曲線比較低，起步時的成本還是高過領先者的價格，所以進不來。課本的圖把它叫 <span class="t" lang="en">established advantage</span>。</p>
+        <p class="en" lang="en">A country that starts first already has a large industry and low costs. A later country's initial cost is above the established price, so it cannot enter, even if its cost curve is lower.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Autarky</h4>
+        <p class="term__zh">自給自足</p>
+        <p>完全不和外國貿易，所有東西都由本國生產來供應國內市場。有外部規模經濟時，一個國家在自給自足下的價格，可能比貿易時還低。</p>
+        <p class="en" lang="en">A situation in which a country does not trade and produces everything for its domestic market. With external economies, a country's price under autarky may be lower than its price with trade.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ E ═════════ -->
+  <section class="part" id="part-e" data-label="E 做題">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">E</span>
+      <p class="eyebrow">做題</p>
+      <h2><span class="nb">換你了：</span><span class="nb">1 題圈題，</span><span class="nb">4 題變化題</span></h2>
+    </header>
+
+    <div class="gate" id="gate">
+      <h3>都讀完了嗎</h3>
+      <p><span class="nb">題目是考卷上的英文原文，</span><span class="nb">可以隨時打開中文對照。</span><span class="nb">每答一題，會逐一解釋每個選項。</span></p>
+      <div class="gate__list">
+        <span class="src src--circled">老師圈題 1 題</span>
+        <span class="src">老師練習題 1 題</span>
+        <span class="src">自編變化題 3 題</span>
+      </div>
+      <button class="btn" id="gate-btn" type="button">開始做題<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+
+    <div class="quiz" id="quiz" hidden></div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  內容依據 Krugman, Obstfeld and Melitz《International Economics: Theory and Policy》第 12 版第 7 章，以及老師的上課投影片與練習題。
+</footer>
+
+<script src="js/stops.js"></script>
+<script src="js/site.js"></script>
+<script src="js/figs.js"></script>
+<script src="js/l04.js"></script>
+</body>
+</html>

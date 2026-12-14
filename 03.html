@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-ch="7">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 3 關｜產業聚集的三個來源：聚在一起，好處有三個｜國貿通關</title>
+<meta name="description" content="國貿期末 29 題，一題一關。第 3 關：老師圈題 Ch7 第 14 題，同類廠商為什麼聚在一起：專門供應商、勞動市場共享、知識外溢。">
+<meta name="theme-color" content="#1D4ED8">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('gm29.theme'); } catch (e) {}
+  if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t;
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Big+Shoulders+Stencil+Display:wght@900&family=LXGW+WenKai+TC&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<style>
+/* 第 3 關專用：勞動市場共享的小模擬（圖 2）、知識外溢的網路（圖 3） */
+.l03-segs { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; }
+.l03-segs__row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.l03-segs__row > span { font-size: 14px; font-weight: 700; color: var(--steel); }
+.l03-pool { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 16px; }
+.l03-pool.is-one { grid-template-columns: minmax(0, 1fr); }
+.l03-town { padding: 16px 18px 18px; border-radius: 12px; background: var(--wash); box-shadow: inset 0 0 0 1.5px var(--line); }
+.l03-pool.is-one .l03-town { box-shadow: inset 0 0 0 2px var(--box); background: var(--box-tint); }
+.l03-town__name { font-size: 16px; font-weight: 900; line-height: 1.5; }
+.l03-town__name small { margin-left: 6px; font-size: 13.5px; font-weight: 700; color: var(--steel); }
+.l03-dots { display: grid; grid-template-columns: repeat(10, 16px); gap: 6px; margin-top: 12px; }
+.l03-dots i { width: 16px; height: 16px; border-radius: 50%; background: var(--mist); }
+.l03-dots i.is-a { background: var(--box); }
+.l03-dots i.is-b { background: var(--hull); }
+.l03-dots i.is-idle { background: color-mix(in srgb, var(--stop) 40%, var(--paper)); box-shadow: inset 0 0 0 2px var(--stop); }
+.l03-dots i.is-gap { background: transparent; border: 2px dashed var(--stop); }
+.l03-town__read { margin-top: 12px; font-size: 15px; line-height: 1.8; }
+.l03-town__read b { font-weight: 900; }
+.l03-town__read .is-bad { color: var(--stop); }
+.legend i.l03-sw-a { border-radius: 50%; background: var(--box); }
+.legend i.l03-sw-b { border-radius: 50%; background: var(--hull); }
+.legend i.l03-sw-idle { border-radius: 50%; background: color-mix(in srgb, var(--stop) 40%, var(--paper)); box-shadow: inset 0 0 0 2px var(--stop); }
+.legend i.l03-sw-gap { border-radius: 50%; background: transparent; border: 2px dashed var(--stop); }
+.l03-net { display: block; width: 100%; max-width: 520px; height: auto; margin: 6px auto 0; }
+.l03-net__edge { stroke: var(--mist); stroke-width: 1.4; opacity: .55; }
+.l03-net__edge.is-me { stroke: var(--box); stroke-width: 2.6; opacity: 1; }
+.l03-net__node { fill: var(--paper); stroke: var(--hull); stroke-width: 2.4; }
+.l03-net__node.is-me { fill: var(--box); stroke: var(--box); }
+.l03-net__zone { fill: var(--wash); stroke: var(--line); stroke-width: 1.5; }
+@media (max-width: 640px) {
+  .l03-pool { grid-template-columns: minmax(0, 1fr); }
+  .l03-dots { grid-template-columns: repeat(10, 15px); gap: 5px; }
+  .l03-dots i { width: 15px; height: 15px; }
+}
+</style>
+</head>
+<body data-stop="03">
+
+<div class="bar">
+  <a class="bar__brand" href="index.html"><span class="bar__glyph" aria-hidden="true"></span>國貿通關</a>
+  <div class="bar__where">
+    <span class="bar__stop">03 / 29</span>
+    <span class="bar__part" id="bar-part">產業聚集的三個來源</span>
+  </div>
+  <button class="bar__theme" id="theme-btn" type="button" aria-label="切換深色或淺色">
+    <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>
+    <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg>
+  </button>
+  <span class="bar__read" aria-hidden="true"></span>
+</div>
+
+<div class="hero-wrap">
+  <header class="boxhero">
+    <div class="boxhero__rail" aria-hidden="true"></div>
+    <div class="boxhero__body">
+      <div class="boxhero__code" aria-hidden="true">CH07·Q14<small>03 / 29</small></div>
+      <div>
+        <p class="boxhero__chips"><span class="chip chip--solid">第 3 關</span><span class="chip chip--line">老師圈題 Ch7 第 14 題</span></p>
+        <h1 style="--h1n:5">聚在一起，<br>好處有三個</h1>
+        <p class="boxhero__sub">產業聚集的三個來源<span lang="en">Why similar firms cluster</span></p>
+        <dl class="plate">
+          <div><dt>閱讀</dt><dd>12<small>分鐘</small></dd></div>
+          <div><dt>互動圖</dt><dd>5<small>張</small></dd></div>
+          <div><dt>題目</dt><dd>5<small>題</small></dd></div>
+        </dl>
+      </div>
+      <svg class="boxhero__curve" viewBox="0 0 440 290" role="img" aria-label="同一個地區裡聚著六家同類工廠，聚在一起帶來三個好處：1 專門供應商 specialized suppliers，2 勞動市場共享 labor market pooling，3 知識外溢 knowledge spillovers。">
+        <rect class="hc-dash" x="14" y="40" width="166" height="206" rx="18"/>
+        <g transform="translate(30 112)"><rect class="hc-box" x="27" y="-44" width="6" height="16"/><path class="hc-box" d="M0 0V-22L12-30V-22L24-30V-22L36-30V0Z"/></g>
+        <g transform="translate(78 112)"><rect class="hc-box" x="27" y="-44" width="6" height="16"/><path class="hc-box" d="M0 0V-22L12-30V-22L24-30V-22L36-30V0Z"/></g>
+        <g transform="translate(126 112)"><rect class="hc-box" x="27" y="-44" width="6" height="16"/><path class="hc-box" d="M0 0V-22L12-30V-22L24-30V-22L36-30V0Z"/></g>
+        <g transform="translate(30 190)"><rect class="hc-box" x="27" y="-44" width="6" height="16"/><path class="hc-box" d="M0 0V-22L12-30V-22L24-30V-22L36-30V0Z"/></g>
+        <g transform="translate(78 190)"><rect class="hc-box" x="27" y="-44" width="6" height="16"/><path class="hc-box" d="M0 0V-22L12-30V-22L24-30V-22L36-30V0Z"/></g>
+        <g transform="translate(126 190)"><rect class="hc-box" x="27" y="-44" width="6" height="16"/><path class="hc-box" d="M0 0V-22L12-30V-22L24-30V-22L36-30V0Z"/></g>
+        <text class="hc-cap" x="97" y="230" text-anchor="middle">同一個地區</text>
+        <text class="hc-cap" x="14" y="24">similar firms cluster</text>
+        <path class="hc-arrow" d="M188 143 208 80M188 143H208M188 143 208 206"/>
+        <g class="hc-pt"><text class="hc-num" x="218" y="88">1</text><text class="hc-mid" x="244" y="84">專門供應商</text><text class="hc-cap" x="244" y="106">specialized suppliers</text></g>
+        <g class="hc-pt"><text class="hc-num" x="218" y="154">2</text><text class="hc-mid" x="244" y="150">勞動市場共享</text><text class="hc-cap" x="244" y="172">labor market pooling</text></g>
+        <g class="hc-pt"><text class="hc-num" x="218" y="220">3</text><text class="hc-mid" x="244" y="216">知識外溢</text><text class="hc-cap" x="244" y="238">knowledge spillovers</text></g>
+      </svg>
+    </div>
+    <div class="boxhero__rail" aria-hidden="true"></div>
+  </header>
+</div>
+
+<nav class="route" aria-label="這一關的路線">
+  <ol>
+    <li><a href="#part-a" data-part="a"><b>A</b>需要的知識</a></li>
+    <li><a href="#part-b" data-part="b"><b>B</b>周圍的知識</a></li>
+    <li><a href="#part-c" data-part="c"><b>C</b>題目怎麼變</a></li>
+    <li><a href="#part-d" data-part="d"><b>D</b>一頁整理</a></li>
+    <li><a href="#part-e" data-part="e"><b>E</b>做題</a></li>
+  </ol>
+</nav>
+
+<main class="lesson">
+
+  <section class="intro">
+    <p class="lead">第 1 關學到，<strong>外部規模經濟</strong>（<span class="t" lang="en">external economies of scale</span>）是「整個產業變大，每一家的成本都下降」。第 2 關學到，因為好處來自產業，每一家都可以很小。可是還有一個問題沒回答：<mark>產業變大，成本為什麼會下降</mark>。</p>
+    <p>老師圈的這一題就在問這件事。答案藏在一個日常的現象裡：做同一種東西的廠商，很喜歡擠在同一個地方。這一關要講清楚擠在一起換到了什麼，以及「擠在哪裡」怎麼決定一國之內各地區的分工。</p>
+    <div class="takeaway">
+      <h2>讀完這一關，你會</h2>
+      <ul>
+        <li>說出外部規模經濟的三個來源，每一個都講得出例子</li>
+        <li>看到 <span class="t" lang="en">internal</span>、<span class="t" lang="en">collude</span> 這類選項，知道它們為什麼不對</li>
+        <li>懂一國之內的地區分工，以及它為什麼常是歷史的偶然</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═════════ A ═════════ -->
+  <section class="part" id="part-a" data-label="A 需要的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">A</span>
+      <p class="eyebrow">這題需要的知識</p>
+      <h2><span class="nb">同行為什麼要擠在一起，</span><span class="nb">擠在一起換到什麼</span></h2>
+    </header>
+
+    <h3 id="a1"><i>A1</i>同一種產業，常常擠在同一個地方</h3>
+    <p>課本舉了一串例子。美國的半導體集中在矽谷，投資銀行在紐約，娛樂產業在好萊塢。中國有一個小鎮做了全世界大部分的內衣，另一個做了幾乎所有的打火機。印度的資訊服務公司聚集在班加羅爾，老師註明它是「印度矽谷」。</p>
+    <p>台灣也一樣。老師在投影片上把這種現象叫做<strong>聚集經濟</strong>，舉的例子是竹科、中科、南科。擠在一起有什麼好處，投影片先給了一句總綱：</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">For a variety of reasons, concentrating production of an industry in one or a few locations can reduce the industry's costs, even if the individual firms in the industry remain small.<span lang="zh-Hant">因為種種原因，把一個產業的生產集中在一個或少數幾個地點，可以降低這個產業的成本，就算產業裡的個別廠商仍然很小。</span></blockquote>
+      <p>關鍵字是 <span class="t" lang="en">locations</span>：好處來自地點集中，而且每一家都不用變大。這是外部規模經濟，不是內部。</p>
+    </div>
+
+    <p>接著投影片列出成本下降的三個原因，也就是首圖上的 1、2、3。下面三小節一個一個講。</p>
+
+    <h3 id="a2"><i>A2</i><span><span class="nb">來源一：</span><span class="nb">專門的供應商</span></span></h3>
+    <p>做晶片需要很特別的機器，還要有人會修、會調校，這要有一家公司專門做。開這種公司要先投入一大筆固定成本：工廠、研發、一群懂行的工程師。</p>
+    <p>所以供應商要客戶夠多才活得下去。附近只有兩三家晶片廠，訂單攤不平固定成本，它就不會來，晶片廠只好從遠方買。反過來，<mark>同行越多，供應商的成本攤得越薄，賣給每一家的價格也越低。</mark>這叫<strong>專門供應商</strong>（<span class="t" lang="en">specialized suppliers</span>）。投影片的說法是：</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Specialized equipment or services may be needed for the industry, but are only supplied by other firms if the industry is large and concentrated.<span lang="zh-Hant">這個產業可能需要專門的設備或服務，但只有在產業夠大、夠集中的時候，才會有其他廠商來供應。</span></blockquote>
+      <p>課本的例子是矽谷：晶片公司多，專門做晶片機器的公司也聚過來，機器在那裡比別處便宜、好買。老師在旁邊寫了「竹科的例子」。</p>
+    </div>
+
+    <p>下面這張圖用數字算一遍：改變這個地區有幾家晶片廠，看專用機器的價格怎麼變。</p>
+
+    <figure class="fig wide rv" id="fig1">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>1</b></span>
+        <div><h4><span class="nb">同行越多，</span><span class="nb">專用機器越便宜</span></h4><p>拉滑桿，或直接在圖上左右拖曳</p></div>
+      </header>
+      <div id="f1-chart"></div>
+      <div class="legend"><span><i class="sw-l"></i>本地供應商賣一台的價格</span><span><i class="sw-l sw-l--dash"></i>客戶太少，供應商打不平</span><span><i class="sw-l sw-l--hull" style="border-top-style:dashed"></i>從外地買，一台 100 萬元</span></div>
+      <div class="fig__ctrl">
+        <label for="f1-n">這個地區有幾家晶片廠</label>
+        <input class="rng" id="f1-n" type="range" min="2" max="24" step="1" value="10">
+        <output for="f1-n" id="f1-no">10<small>家</small></output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>本地有沒有供應商</dt><dd id="f1-has">有</dd></div>
+        <div class="stat stat--hot"><dt>每家買一台要付</dt><dd id="f1-p">84<small>萬元</small></dd></div>
+        <div class="stat"><dt>比從外地買省下</dt><dd id="f1-save">16<small>%</small></dd></div>
+      </dl>
+      <p class="fig__note" id="f1-note"></p>
+      <figcaption>為了說明而舉的例子：供應商一年的固定成本 240 萬元，每台另外花 60 萬元，每家晶片廠一年買一台，價格算成打平的 240 ÷ 家數 ＋ 60。要不比外地的 100 萬元貴，至少要 6 家。每一家晶片廠自己都沒變大，是同行的家數讓大家一起變便宜。</figcaption>
+    </figure>
+
+    <aside class="tag">
+      <p class="tag__label">白話說</p>
+      <p>夜市攤販多了，就會有人專門批發竹籤、紙袋和瓦斯。只有一攤的時候，沒有人會為它開一家批發行。</p>
+    </aside>
+
+    <h3 id="a3"><i>A3</i><span><span class="nb">來源二：</span><span class="nb">勞動市場共享</span></span></h3>
+    <p>第二個原因跟「人」有關。晶片廠要的工程師有很專門的技能，這種人才散在全國各地的話，廠商每次找人都很辛苦。</p>
+    <p>產業聚在一起，懂這一行的人也會跟著搬過來，形成一個人才庫（<span lang="en">pool</span>）。廠商要找人，附近就有一大群；勞工要換工作，隔壁就有公司在徵人。這叫<strong>勞動市場共享</strong>（<span class="t" lang="en">labor market pooling</span>），老師在投影片上寫作「勞動聚集」。投影片的寫法是：</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Labor pooling: a large and concentrated industry may attract a pool of workers, reducing employee search and hiring costs for each firm.<span lang="zh-Hant">勞動共享：一個大而集中的產業可以吸引一群勞工聚集，降低每一家廠商找人和雇人的成本。</span></blockquote>
+      <p>投影片寫 <span class="t" lang="en">labor pooling</span>，考卷寫 <span class="t" lang="en">labor market pooling</span>，是同一個觀念。</p>
+    </div>
+
+    <p>課本還用兩家廠商的故事說明人才庫的另一個好處。每家公司的生意有起有落，兩家的好壞時機常常錯開。分開設廠的話，景氣好的那家請不到人，景氣差的那家附近卻有人失業。聚在一起，一家多出來的人剛好可以去另一家上班。</p>
+
+    <div class="quick" data-right="b">
+      <p class="quick__label">先猜猜看</p>
+      <p class="quick__q">A 廠今年訂單大好，B 廠很差。哪一種比較不會「有人失業，同時又有職缺找不到人」？</p>
+      <div class="quick__opts"><button type="button" data-k="a">分開設廠</button><button type="button" data-k="b">聚在同一個地區</button><button type="button" data-k="c">兩種都一樣</button></div>
+      <p class="quick__why" hidden>聚在一起，B 廠用不到的人走幾步路就能去 A 廠上班。下面的圖 2 把人數算給你看。</p>
+    </div>
+
+    <figure class="fig wide rv" id="fig2">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>2</b></span>
+        <div><h4><span class="nb">聚在一起，</span><span class="nb">缺工和失業一起變少</span></h4><p>先選地點，再換換看今年的景氣</p></div>
+      </header>
+      <div class="l03-segs">
+        <div class="l03-segs__row">
+          <span>地點</span>
+          <div class="seg" role="group" aria-label="兩家廠商設在哪裡" id="f2-mode">
+            <button type="button" data-v="apart" aria-pressed="true">分開在兩個城鎮</button>
+            <button type="button" data-v="pool" aria-pressed="false">聚在同一個地區</button>
+          </div>
+        </div>
+        <div class="l03-segs__row">
+          <span>今年景氣</span>
+          <div class="seg" role="group" aria-label="今年兩家廠商的景氣" id="f2-year">
+            <button type="button" data-v="gb" aria-pressed="true">A 好、B 差</button>
+            <button type="button" data-v="bg" aria-pressed="false">A 差、B 好</button>
+            <button type="button" data-v="gg" aria-pressed="false">兩家都好</button>
+            <button type="button" data-v="bb" aria-pressed="false">兩家都差</button>
+          </div>
+        </div>
+      </div>
+      <div class="l03-pool" id="f2-pool"></div>
+      <div class="legend"><span><i class="l03-sw-a"></i>在 A 廠上班</span><span><i class="l03-sw-b"></i>在 B 廠上班</span><span><i class="l03-sw-idle"></i>沒有工作的工程師</span><span><i class="l03-sw-gap"></i>找不到人的職缺</span></div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>找不到人的職缺</dt><dd id="f2-gap">25<small>個</small></dd></div>
+        <div class="stat"><dt>沒有工作的工程師</dt><dd id="f2-idle">25<small>人</small></dd></div>
+        <div class="stat stat--hot"><dt>兩家一共請到</dt><dd id="f2-hired">175<small>人</small></dd></div>
+      </dl>
+      <p class="fig__note" id="f2-note"></p>
+      <figcaption>為了說明而舉的例子：每個圓點代表 5 位工程師，一共 200 位。每家廠商景氣好要 125 人，景氣差要 75 人；分開設廠時兩個城鎮各住 100 人。景氣一好一壞時，聚在一起讓缺工和失業同時歸零；一起好或一起差時，聚不聚都一樣。</figcaption>
+    </figure>
+
+    <p>所以人才庫對兩邊都有好處：<mark>廠商比較不會缺工，勞工比較不會失業</mark>，找人、換工作的成本也比較低。這也不需要任何一家變大，只需要同行聚在一起。</p>
+
+    <h3 id="a4"><i>A4</i><span><span class="nb">來源三：</span><span class="nb">知識外溢</span></span></h3>
+    <p>第三個原因跟「點子」有關。科技產業最值錢的常常是知識：新製程怎麼調、哪種設計比較好。這些知識很多不寫在書上，是人和人之間聊出來的。同行聚在一起，不同公司的工程師可能是同學、下班一起吃飯、今年跳槽到隔壁。知識就這樣從一家「溢」到另一家，叫<strong>知識外溢</strong>（<span class="t" lang="en">knowledge spillovers</span>）。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Knowledge spillovers: workers from different firms may more easily share ideas that benefit each firm when a large and concentrated industry exists.<span lang="zh-Hant">知識外溢：當一個大而集中的產業存在時，不同廠商的勞工比較容易分享點子，對每一家廠商都有好處。</span></blockquote>
+      <p>三個來源的句子都長這樣：產業 <span class="t" lang="en">large and concentrated</span>，好處落在 <span class="t" lang="en">each firm</span> 身上。</p>
+    </div>
+
+    <figure class="fig wide rv" id="fig3">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>3</b></span>
+        <div><h4><span class="nb">同行多一點，</span><span class="nb">交流的管道多很多</span></h4><p>拉滑桿，增加這個地區的同行家數</p></div>
+      </header>
+      <div id="f3-net"></div>
+      <div class="legend"><span><i class="l03-sw-a"></i>你的公司</span><span><i class="sw-l"></i>你可以交流的同行</span><span><i class="sw-l sw-l--dash"></i>其他同行之間的交流</span></div>
+      <div class="fig__ctrl">
+        <label for="f3-n">這個地區有幾家同行</label>
+        <input class="rng" id="f3-n" type="range" min="2" max="12" step="1" value="4">
+        <output for="f3-n" id="f3-no">4<small>家</small></output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>你可以交流的同行</dt><dd id="f3-me">3<small>家</small></dd></div>
+        <div class="stat stat--hot"><dt>全區的交流管道</dt><dd id="f3-all">6<small>條</small></dd></div>
+      </dl>
+      <figcaption>示意圖，不是課本的模型。每兩家之間一條線，代表兩家的人可以交換想法。家數從 3 家變成 12 家是 4 倍，管道從 3 條變成 66 條是 22 倍。每一家自己的規模都沒變，接觸到的點子卻多了很多。</figcaption>
+    </figure>
+
+    <h3 id="a5"><i>A5</i>對回老師圈的題目</h3>
+    <p>回頭看圈題：外部規模經濟常常是因為同類的廠商（<span lang="en">similar firms</span>）怎麼了才出現。</p>
+    <p>三個來源的前提都是 <span class="t" lang="en">large and concentrated</span>，同行要聚在一起。所以答案是 <span class="t" lang="en">locate in the same geographic region</span>。其他四個選項各踩到一個陷阱，B 段一個一個拆。</p>
+
+    <div class="key">
+      <p class="key__label">一句話記住</p>
+      <p>同行聚在同一個地區，就有三個好處：<span class="t" lang="en">specialized suppliers</span>、<span class="t" lang="en">labor market pooling</span>、<span class="t" lang="en">knowledge spillovers</span>。</p>
+    </div>
+  </section>
+
+  <!-- ═════════ B ═════════ -->
+  <section class="part" id="part-b" data-label="B 周圍的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">B</span>
+      <p class="eyebrow">周圍的相關知識</p>
+      <h2><span class="nb">錯的選項在講什麼，</span><span class="nb">聚集又怎麼決定地區分工</span></h2>
+    </header>
+    <p>這一題的錯誤選項不是亂寫的，每一個都對應到一個常見的誤會。把它們弄懂，題目換個方向問就不會被騙。</p>
+
+    <h3 id="b1"><i>B1</i>四個錯誤選項，各錯在哪裡</h3>
+    <div class="cmp wide rv">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col"><span class="sr">選項</span></th>
+                        <th scope="col"><span lang="en">Why it is wrong</span>為什麼不是聚集的好處</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">B<br><span class="t" lang="en">collude to fix prices</span></th><td>這是勾結，提高的是價格，不是降低成本。外部規模經濟的產業是完全競爭（第 2 關）。</td></tr>
+          <tr><th scope="row">C<br><span class="t" lang="en">excellent internal logistics</span></th><td><span class="t" lang="en">internal</span> 是公司自己內部的事，外部規模經濟的好處來自整個產業。</td></tr>
+          <tr><th scope="row">D<br><span class="t" lang="en">agree to cooperate</span></th><td>三個來源都不需要約定，各家各自選了同一個地點，好處就出現。</td></tr>
+          <tr><th scope="row">E<br><span class="t" lang="en">economies of scale in production</span></th><td>一家廠商自己做越多越便宜，是內部規模經濟（第 1 關）。拿規模經濟解釋規模經濟，也等於沒回答。</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p>選項 E 最容易被選，因為裡面就有 <span class="t" lang="en">economies of scale</span>。但題目問的是 <span class="t" lang="en">external</span> 的來源，「廠商自己在生產上有規模經濟」講的是 <span class="t" lang="en">internal</span>。看到只看單一廠商的字，就要警覺。</p>
+    </div>
+
+    <h3 id="b2"><i>B2</i><span><span class="nb">一國之內的貿易：</span><span class="nb">什麼東西能賣到外地</span></span></h3>
+    <p>課本把外部規模經濟延伸到一國之內。洛杉磯的電影公司拍電影給全美國看，紐約的金融公司替全美國的客戶服務，等於把電影和金融服務「出口」到其他州。這種一國之內地區和地區之間的交易，叫<strong>地區間貿易</strong>（<span class="t" lang="en">interregional trade</span>）。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">External economies may also be important for interregional trade within a country.<span lang="zh-Hant">外部規模經濟對一國之內的地區間貿易也可能很重要。</span></blockquote>
+      <blockquote lang="en">Some nontradable goods like veterinary services must usually be supplied locally.<span lang="zh-Hant">有些不可貿易的商品，例如獸醫服務，通常必須在當地提供。</span></blockquote>
+    </div>
+
+    <p>但不是每樣東西都能賣到外地。判斷方法只有一個問題：<mark>這樣東西能不能在甲地做好，拿到乙地賣</mark>。</p>
+    <ul class="dots">
+      <li>能的，叫<strong>可貿易</strong>（<span class="t" lang="en">traded</span>），例如衣服、電影。</li>
+      <li>不能的，叫<strong>不可貿易</strong>（<span class="t" lang="en">nontraded</span>）。狗生病只能帶去附近的獸醫院，餐廳的一餐不能從台北寄到高雄。</li>
+    </ul>
+    <p>課本 Table 7-2 列了六個例子，下面自己分分看，最後兩個是練習題第 11 題的例子。</p>
+
+    <figure class="fig wide rv" id="fig4">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>4</b></span>
+        <div><h4><span class="nb">能做好再運到外地賣的，</span><span class="nb">才是可貿易</span></h4><p>每一項按一個分類，會立刻告訴你對不對</p></div>
+      </header>
+      <div id="f4-sort"></div>
+      <figcaption>前六項是課本 Table 7-2 的例子，最後兩項來自練習題第 11 題。只有可貿易的產業，才能聚集在少數地方再賣到全國。</figcaption>
+    </figure>
+
+    <p>可貿易的產業會落在哪裡？國與國之間，比較利益很重要。可是在一國之內，<mark>勞工和資本可以自由搬家</mark>，生產要素是可以移動的（<span class="t" lang="en">mobile</span>）。哪裡有工作，人就搬過去，各地區先天的資源差異就不太能決定誰做什麼。</p>
+    <p>剩下來決定地區分工的就是外部規模經濟：哪裡已經聚了同行，哪裡就越做越便宜。所以地區間貿易主要由外部規模經濟決定，而不是自然資源，因為生產要素可以移動。</p>
+
+    <h3 id="b3"><i>B3</i><span><span class="nb">為什麼是這裡：</span><span class="nb">常常只是歷史的偶然</span></span></h3>
+    <p>如果資源不是重點，為什麼電影聚在洛杉磯，不是別的城市？課本的答案是：常常只是<strong>歷史的偶然</strong>（<span class="t" lang="en">historical accidents</span>，題目也寫成 <span class="t" lang="en">accidents of history</span>）。某個地方因為偶然先有了幾家廠商，供應商、人才、知識就往那裡聚，成本越來越低，後來的廠商也選那裡。一旦領先，往往就會一直領先，就算別的地方其實能做得更便宜。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">If external economies exist, the pattern of trade may be due to historical accidents:<span lang="zh-Hant">如果有外部規模經濟，貿易的型態可能來自歷史的偶然：</span></blockquote>
+      <blockquote lang="en">Regions that start as large producers in certain industries tend to remain large producers even if another region could potentially produce more cheaply.<span lang="zh-Hant">一開始就是某些產業大生產者的地區，往往會一直是大生產者，即使另一個地區其實有可能生產得更便宜。</span></blockquote>
+    </div>
+
+    <p>課本舉了兩個故事。美國喬治亞州道爾頓一帶的地毯工廠群，起源是 19 世紀一位少女做來當結婚禮物的簇絨毯。矽谷可能要歸功於 Hewlett 和 Packard 兩位史丹佛畢業生的車庫創業。</p>
+    <p>老師在投影片旁邊也寫了台灣的例子：白河的蓮子、官田的菱角、古坑的咖啡、新竹的米粉和貢丸、民雄的鵝肉。講到國與國之間的歷史偶然時，老師舉的是台積電的晶圓代工。</p>
+
+
+    <p>第 4 關會把這一點搬到國與國之間：先起步的國家可以一直領先，成本潛力更低的國家反而進不來。</p>
+  </section>
+
+  <!-- ═════════ C ═════════ -->
+  <section class="part" id="part-c" data-label="C 題目怎麼變">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">C</span>
+      <p class="eyebrow">題目會怎麼變</p>
+      <h2><span class="nb">老師換個問法，</span><span class="nb">你要知道什麼</span></h2>
+    </header>
+    <p>這個主題最常見的變化是倒過來問「哪一個<strong>不是</strong>來源」，2025 期末考第 10 題就是這樣考的。下面的句子有兩個地方可以換，每一種組合都會告訴你這樣作答對不對。</p>
+
+    <figure class="fig wide rv morph" id="fig5">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>5</b></span>
+        <div><h4>題目變形器</h4><p>換掉句子裡藍色的兩個地方</p></div>
+      </header>
+      <p class="morph__sent" lang="en">Which of the following <b data-out="q">are not</b> the main sources of the economic advantages derived from locating in such a district? Answer: <b data-out="a">internal economies of scale</b>.</p>
+      <div class="morph__rows">
+        <div class="morph__row">
+          <span>題目問</span>
+          <div class="seg" role="group" aria-label="題目問是或不是" data-slot="q">
+            <button type="button" data-v="are" aria-pressed="false" lang="en">are</button>
+            <button type="button" data-v="are not" aria-pressed="true" lang="en">are not</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>你選的答案</span>
+          <div class="seg" role="group" aria-label="你選的答案" data-slot="a">
+            <button type="button" data-v="specialized suppliers" aria-pressed="false" lang="en">specialized suppliers</button>
+            <button type="button" data-v="labor market pooling" aria-pressed="false" lang="en">labor market pooling</button>
+            <button type="button" data-v="knowledge spillovers" aria-pressed="false" lang="en">knowledge spillovers</button>
+            <button type="button" data-v="internal economies of scale" aria-pressed="true" lang="en">internal economies of scale</button>
+          </div>
+        </div>
+      </div>
+      <div class="verdict is-true" aria-live="polite">
+        <span class="verdict__mark" aria-hidden="true">
+          <svg class="i-yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19.5 7"/></svg>
+          <svg class="i-no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6.5 6.5 17.5 17.5M17.5 6.5 6.5 17.5"/></svg>
+        </span>
+        <h5></h5><p></p>
+      </div>
+    </figure>
+
+    <p>題目的 <span class="t" lang="en">such a district</span> 指產業聚集的地區，像矽谷、竹科。</p>
+
+    <div class="ways wide">
+      <article class="way rv">
+        <p class="way__no">換法 1</p>
+        <h4>倒過來問</h4>
+        <p>問哪一個「不是」聚集的好處。三個真來源都認得，剩下的就是答案。去年的答案是 <span class="t" lang="en">internal economies of scale</span>。</p>
+        <p class="src">2025 期末考第 10 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 2</p>
+        <h4>換場景</h4>
+        <p>換成一國之內。先分 <span class="t" lang="en">traded</span> 和 <span class="t" lang="en">nontraded</span>，再問地區間貿易由什麼決定：<span class="t" lang="en">external economies</span>，不是 <span class="t" lang="en">natural resources</span>，因為生產要素是 <span class="t" lang="en">mobile</span>。</p>
+        <p class="src">老師練習題 Ch7 第 11、12 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 3</p>
+        <h4>換問題</h4>
+        <p>改問「為什麼聚在這裡」。答案是 <span class="t" lang="en">accidents of history</span>，資源、要素、天氣都是誘答。</p>
+        <p class="src">老師練習題 Ch7 第 13 題</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ D ═════════ -->
+  <section class="part" id="part-d" data-label="D 一頁整理">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">D</span>
+      <p class="eyebrow">一頁整理</p>
+      <h2>考前只看這一頁</h2>
+    </header>
+
+    <div class="sheet rv">
+      <ol>
+        <li>同類廠商 <span class="t" lang="en">locate in the same geographic region</span>，就產生外部規模經濟，每一家仍然可以很小。</li>
+        <li>三個來源：<span class="t" lang="en">specialized suppliers</span>、<span class="t" lang="en">labor market pooling</span>、<span class="t" lang="en">knowledge spillovers</span>。</li>
+        <li>不是來源的：<span class="t" lang="en">internal economies of scale</span>、<span class="t" lang="en">economies of scale in production</span>、<span class="t" lang="en">internal logistics</span>、<span class="t" lang="en">collude</span>。</li>
+        <li>餐廳、獸醫是 <span class="t" lang="en">nontraded</span>，衣服、電影是 <span class="t" lang="en">traded</span>。要素在國內 <span class="t" lang="en">mobile</span>，地區間貿易靠 <span class="t" lang="en">external economies</span>，不是 <span class="t" lang="en">natural resources</span>。</li>
+        <li>聚在哪裡常是 <span class="t" lang="en">historical accidents</span>：先起步的地區一直領先。</li>
+      </ol>
+    </div>
+
+    <p class="subhead wide">名詞解釋可以這樣寫</p>
+    <div class="terms wide">
+      <article class="term rv">
+        <h4 lang="en">External economies of scale</h4>
+        <p class="term__zh">外部規模經濟<em>2025 期末考考過</em></p>
+        <p>每單位成本取決於產業的規模。同類廠商聚在同一地區，靠三個來源降低成本，每一家都可以很小。</p>
+        <p class="en" lang="en">The cost per unit depends on the size of the industry. Similar firms clustered in one region gain from specialized suppliers, labor market pooling and knowledge spillovers.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Specialized suppliers</h4>
+        <p class="term__zh">專門供應商</p>
+        <p>產業夠大、夠集中，專門供應設備和服務的廠商才活得下去，當地買得便宜又方便。</p>
+        <p class="en" lang="en">Specialized equipment or services are supplied only if the industry is large and concentrated.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Labor market pooling</h4>
+        <p class="term__zh">勞動市場共享</p>
+        <p>集中的產業吸引一群專業勞工，降低每家廠商找人、雇人的成本，也少缺工、少失業。</p>
+        <p class="en" lang="en">A large and concentrated industry attracts a pool of skilled workers, reducing search and hiring costs for each firm.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Knowledge spillovers</h4>
+        <p class="term__zh">知識外溢</p>
+        <p>產業又大又集中時，不同廠商的員工容易交流想法，每一家都受益。</p>
+        <p class="en" lang="en">When a large and concentrated industry exists, workers from different firms can more easily share ideas that benefit each firm.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ E ═════════ -->
+  <section class="part" id="part-e" data-label="E 做題">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">E</span>
+      <p class="eyebrow">做題</p>
+      <h2><span class="nb">換你了：</span><span class="nb">1 題圈題，</span><span class="nb">4 題變化題</span></h2>
+    </header>
+
+    <div class="gate" id="gate">
+      <h3>都讀完了嗎</h3>
+      <p><span class="nb">題目是考卷上的英文原文，</span><span class="nb">可以隨時打開中文對照。</span><span class="nb">每答一題，會逐一解釋每個選項。</span></p>
+      <div class="gate__list">
+        <span class="src src--circled">老師圈題 1 題</span>
+        <span class="src">老師練習題 3 題</span>
+        <span class="src src--exam">2025 期末考 1 題</span>
+      </div>
+      <button class="btn" id="gate-btn" type="button">開始做題<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+
+    <div class="quiz" id="quiz" hidden></div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  內容依據 Krugman, Obstfeld and Melitz《International Economics: Theory and Policy》第 12 版第 7 章，以及老師的上課投影片與練習題。
+</footer>
+
+<script src="js/stops.js"></script>
+<script src="js/site.js"></script>
+<script src="js/figs.js"></script>
+<script src="js/l03.js"></script>
+</body>
+</html>

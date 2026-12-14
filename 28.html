@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-ch="12">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 28 關｜全球化與低技術勞工：貿易之後，誰的薪水受傷｜國貿通關</title>
+<meta name="description" content="國貿期末 29 題，一題一關。第 28 關：老師圈題 Ch12 第 8 題，全球化與低技術勞工。">
+<meta name="theme-color" content="#3D4F66">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('gm29.theme'); } catch (e) {}
+  if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t;
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Big+Shoulders+Stencil+Display:wght@900&family=LXGW+WenKai+TC&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<style>
+/* 第 28 關專用 */
+.l28-ink { stroke: var(--hero-deep); }
+.part > .l28-sp { margin-top: 26px; margin-bottom: 26px; }
+.l28-lab { margin: 16px 0 8px; font-size: 14px; font-weight: 700; line-height: 1.6; color: var(--steel); }
+
+/* 圖 2：四群勞工的表 */
+.l28-mx { display: grid; grid-template-columns: 116px minmax(0, 1fr) minmax(0, 1fr); gap: 10px; margin-top: 16px; }
+.l28-mx__col, .l28-mx__rowh { font-size: 16px; font-weight: 900; line-height: 1.4; }
+.l28-mx__col { text-align: center; }
+.l28-mx__rowh { align-self: center; }
+.l28-mx__col span, .l28-mx__rowh span { display: block; font-family: var(--f-en); font-style: italic; font-weight: 600; font-size: 15px; color: var(--steel); letter-spacing: 0; }
+.l28-mx__cell { padding: 14px 16px 16px; border-radius: 10px; background: var(--wash); transition: background .25s, opacity .25s, box-shadow .25s; }
+.l28-mx__tag { font-size: 14px; font-weight: 700; line-height: 1.6; color: var(--steel); }
+.l28-mx__tag b { font-weight: 900; color: var(--hull); }
+.l28-mx__tag span { margin-left: 4px; font-family: var(--f-en); font-style: italic; font-weight: 600; font-size: 15px; letter-spacing: 0; }
+.l28-mx__was { margin-top: 4px; font-size: 14.5px; line-height: 1.7; }
+.l28-mx__res { margin-top: 2px; font-size: 26px; font-weight: 900; line-height: 1.35; }
+.l28-mx__res span { margin-left: 8px; font-family: var(--f-en); font-style: italic; font-weight: 600; font-size: 20px; letter-spacing: 0; }
+.l28-mx__why { margin-top: 2px; font-size: 14px; line-height: 1.7; color: var(--steel); }
+.l28-mx.is-after .l28-mx__was { display: none; }
+.l28-mx:not(.is-after) .l28-mx__res, .l28-mx:not(.is-after) .l28-mx__why { display: none; }
+.l28-mx.is-after .l28-mx__cell[data-r="gain"] { background: var(--go-tint); }
+.l28-mx.is-after .l28-mx__cell[data-r="gain"] .l28-mx__res { color: var(--go); }
+.l28-mx.is-after .l28-mx__cell[data-r="lose"] { background: var(--stop-tint); }
+.l28-mx.is-after .l28-mx__cell[data-r="lose"] .l28-mx__res { color: var(--stop); }
+.l28-mx.has-pick .l28-mx__cell:not(.is-pick) { opacity: .36; }
+.l28-mx__cell.is-pick { box-shadow: 0 0 0 3px var(--buoy); }
+
+/* 圖 3：Table 12-3 */
+.l28-rw thead th, .l28-rw tbody th { white-space: normal; }
+.l28-rw td b { display: block; font-family: var(--f-code); font-weight: 800; font-size: 38px; line-height: 1.1; letter-spacing: 0; }
+.l28-side .l28-lab { margin-top: 0; }
+
+@media (max-width: 640px) {
+  .l28-mx { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; }
+  .l28-mx__corner { display: none; }
+  .l28-mx__rowh { grid-column: 1 / -1; margin-top: 8px; }
+  .l28-mx__rowh span { display: inline; margin-left: 8px; }
+  .l28-mx__cell { padding: 12px 12px 14px; }
+  .l28-mx__res { font-size: 22px; }
+  .l28-mx__res span { display: block; margin-left: 0; font-size: 18px; }
+  .l28-opts button { padding-left: 13px; padding-right: 13px; }
+  .l28-rw td b { font-size: 32px; }
+}
+</style>
+</head>
+<body data-stop="28">
+
+<div class="bar">
+  <a class="bar__brand" href="index.html"><span class="bar__glyph" aria-hidden="true"></span>國貿通關</a>
+  <div class="bar__where">
+    <span class="bar__stop">28 / 29</span>
+    <span class="bar__part" id="bar-part">全球化與低技術勞工</span>
+  </div>
+  <button class="bar__theme" id="theme-btn" type="button" aria-label="切換深色或淺色">
+    <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>
+    <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg>
+  </button>
+  <span class="bar__read" aria-hidden="true"></span>
+</div>
+
+<div class="hero-wrap">
+  <header class="boxhero">
+    <div class="boxhero__rail" aria-hidden="true"></div>
+    <div class="boxhero__body">
+      <div class="boxhero__code" aria-hidden="true">CH12·Q08<small>28 / 29</small></div>
+      <div>
+        <p class="boxhero__chips"><span class="chip chip--solid">第 28 關</span><span class="chip chip--line">老師圈題 Ch12 第 8 題</span></p>
+        <h1 style="--h1n:6">貿易之後，<br>誰的薪水受傷</h1>
+        <p class="boxhero__sub">全球化與低技術勞工<span lang="en">Globalization and low-wage labor</span></p>
+        <dl class="plate">
+          <div><dt>閱讀</dt><dd>14<small>分鐘</small></dd></div>
+          <div><dt>互動圖</dt><dd>5<small>張</small></dd></div>
+          <div><dt>題目</dt><dd>5<small>題</small></dd></div>
+        </dl>
+      </div>
+      <svg class="boxhero__curve" viewBox="0 0 440 290" role="img" aria-label="一張二乘二的表。美國的高技術勞工是豐富要素，貿易後受益；美國的低技術勞工是稀少要素，貿易後受損。墨西哥剛好相反。">
+        <text class="hc-mid" x="192" y="42" text-anchor="middle">U.S.</text>
+        <text class="hc-mid" x="356" y="42" text-anchor="middle">Mexico</text>
+        <text class="hc-cap" x="2" y="106">高技術</text>
+        <text class="hc-cap" x="2" y="126">high-skilled</text>
+        <text class="hc-cap" x="2" y="218">低技術</text>
+        <text class="hc-cap" x="2" y="238">low-skilled</text>
+        <g class="hc-pt">
+          <rect class="hc-box" x="116" y="58" width="152" height="102" rx="8"/>
+          <text class="hc-cap" x="130" y="86">豐富 abundant</text>
+          <text class="hc-num" x="130" y="138">help</text>
+          <path class="hc-arrow" d="M238 142V106M226 118 238 106 250 118"/>
+        </g>
+        <g class="hc-pt">
+          <rect class="hc-box" x="280" y="170" width="152" height="102" rx="8"/>
+          <text class="hc-cap" x="294" y="198">豐富 abundant</text>
+          <text class="hc-num" x="294" y="250">help</text>
+          <path class="hc-arrow" d="M402 254V218M390 230 402 218 414 230"/>
+        </g>
+        <g class="hc-pt">
+          <rect class="hc-box" x="280" y="58" width="152" height="102" rx="8"/>
+          <text class="hc-cap" x="294" y="86">稀少 scarce</text>
+          <text class="hc-num" x="294" y="138">hurt</text>
+          <path class="hc-arrow" d="M402 106V142M390 130 402 142 414 130"/>
+        </g>
+        <g class="hc-pt">
+          <rect class="hc-box--hot" x="116" y="170" width="152" height="102" rx="8"/>
+          <text class="hc-cap hc-ink" x="130" y="198">稀少 scarce</text>
+          <text class="hc-num hc-ink" x="130" y="250">hurt</text>
+          <path class="hc-arrow l28-ink" d="M238 218V254M226 242 238 254 250 242"/>
+        </g>
+      </svg>
+    </div>
+    <div class="boxhero__rail" aria-hidden="true"></div>
+  </header>
+</div>
+
+<nav class="route" aria-label="這一關的路線">
+  <ol>
+    <li><a href="#part-a" data-part="a"><b>A</b>需要的知識</a></li>
+    <li><a href="#part-b" data-part="b"><b>B</b>周圍的知識</a></li>
+    <li><a href="#part-c" data-part="c"><b>C</b>題目怎麼變</a></li>
+    <li><a href="#part-d" data-part="d"><b>D</b>一頁整理</a></li>
+    <li><a href="#part-e" data-part="e"><b>E</b>做題</a></li>
+  </ol>
+</nav>
+
+<main class="lesson">
+
+  <section class="intro">
+    <p class="lead">前兩關問的是政府該不該出手扶植某些產業。Ch12 的後半換了一個主題：貿易和人。最常聽到的批評是，<mark>和低工資國家貿易，會搶走本國勞工的飯碗</mark>。</p>
+    <p>老師圈的這一題，要你用期中考前學過的 Heckscher-Ohlin 模型來回答：美國和墨西哥貿易，受傷的到底是誰。模型的答案很精確，不是「美國勞工」這麼籠統，而是其中的一群人。這一關先把模型裡用得到的部分複習一遍，再看經濟學家怎麼回應「低工資就是剝削」這種說法。</p>
+    <div class="takeaway">
+      <h2>讀完這一關，你會</h2>
+      <ul>
+        <li>用一句話判斷貿易的贏家和輸家：<span class="t" lang="en">abundant</span> 的要素受益，<span class="t" lang="en">scarce</span> 的要素受損</li>
+        <li>把這句話套到美國和墨西哥，分出四群勞工誰受益、誰受損</li>
+        <li>分清楚 Ricardian 和 Heckscher-Ohlin 兩個模型對工資各說了什麼，以及經濟學家怎麼看「低工資」</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═════════ A ═════════ -->
+  <section class="part" id="part-a" data-label="A 需要的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">A</span>
+      <p class="eyebrow">這題需要的知識</p>
+      <h2><span class="nb">先看誰豐富、誰稀少，</span><span class="nb">再看貿易幫了誰</span></h2>
+    </header>
+
+    <h3 id="a1"><i>A1</i>每個國家什麼多、什麼少</h3>
+    <p>題目的第一句很長，先拆開看。<span class="t" lang="en">North South trade</span> 是已開發國家（北方）和開發中國家（南方）之間的貿易，例子是美國和墨西哥。<span class="t" lang="en">trade-related income redistributions</span> 是「貿易造成的所得重分配」：貿易之後，同一個國家裡，誰的收入變多、誰的變少。</p>
+    <p>題目指定用期中考前學過的 <strong>Heckscher-Ohlin 模型</strong>（簡稱 H-O 模型）回答。這個模型的出發點，是各國擁有的<strong>生產要素</strong>（<span class="t" lang="en">factors of production</span>）比例不一樣。在這一題，生產要素是兩種勞工：<strong>高技術勞工</strong>（<span class="t" lang="en">high-skilled workers</span>）和<strong>低技術勞工</strong>（<span class="t" lang="en">low-skilled workers</span>，投影片寫成 <span class="t" lang="en">unskilled workers</span>）。</p>
+    <p>用一組為了說明而舉的數字：每 10 個美國勞工裡，有 6 個高技術、4 個低技術；每 10 個墨西哥勞工裡，有 2 個高技術、8 個低技術。</p>
+
+    <div class="cards wide rv l28-sp">
+      <div class="card card--box">
+        <h5>美國</h5>
+        <p lang="en">United States</p>
+        <p class="card__big">6 : 4<small>高技術 : 低技術</small></p>
+        <ul>
+          <li>高技術勞工相對豐富</li>
+          <li>低技術勞工相對稀少</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h5>墨西哥</h5>
+        <p lang="en">Mexico</p>
+        <p class="card__big">2 : 8<small>高技術 : 低技術</small></p>
+        <ul>
+          <li>低技術勞工相對豐富</li>
+          <li>高技術勞工相對稀少</li>
+        </ul>
+      </div>
+    </div>
+
+    <p>美國的高技術勞工比例比墨西哥高，所以美國的高技術勞工<strong>相對豐富</strong>（<span class="t" lang="en">abundant</span>），低技術勞工<strong>相對稀少</strong>（<span class="t" lang="en">scarce</span>）。墨西哥剛好相反。<mark>豐富或稀少看的是比例，而且是和貿易對手比</mark>，不是看人數。</p>
+    <p>知道誰豐富，就知道各國出口什麼。成衣、鞋子、玩具要用很多低技術勞工；飛機、晶片要用很多高技術勞工。期中前 Ch5 的 Heckscher-Ohlin 定理說：一個國家會出口密集使用它豐富要素的商品，進口密集使用它稀少要素的商品。老師在那一頁投影片旁邊舉的例子是，台灣的熟練勞工對應半導體，中國的非熟練勞工對應成衣。套到這一題：美國出口高技術商品，進口成衣這類低技術商品；墨西哥相反。</p>
+
+    <h3 id="a2"><i>A2</i><span><span class="nb">貿易先改變價格，</span><span class="nb">價格再改變工資</span></span></h3>
+    <p>H-O 模型裡，貿易不會直接碰到工資。<mark>貿易先改變商品的價格，價格再改變工資</mark>。題目的每一個選項，都是沿著這條路推出來的。</p>
+    <p>用美國的成衣來想。沒有貿易的時候，衣服只能自己做，而美國的低技術勞工相對少，所以成衣在美國相對貴。開放貿易之後，墨西哥的成衣進來，價格下跌，美國的成衣廠縮小，需要的低技術勞工變少，他們的工資跟著下降。</p>
+
+    <ol class="chain wide l28-sp">
+      <li><b>開放貿易</b>墨西哥的成衣進來</li>
+      <li><b>成衣變便宜</b>進口品的價格下跌</li>
+      <li><b>美國成衣業縮小</b>需要的低技術勞工變少</li>
+      <li class="is-end"><b>低技術勞工的工資下降</b></li>
+    </ol>
+
+    <p>高技術勞工走同一條路，方向相反：美國的高技術商品多了國外的買主，價格上升，廠商擴大生產，需要更多高技術勞工，他們的工資上升。下面把這兩條路畫成勞工的需求線，自己拉拉看。</p>
+
+    <figure class="fig wide rv" id="fig1">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>1</b></span>
+        <div><h4><span class="nb">開放貿易以後，</span><span class="nb">兩種勞工的工資一降一升</span></h4><p>拉滑桿改變貿易開放的程度，再切換看另一種勞工</p></div>
+      </header>
+      <div class="seg" role="group" aria-label="看哪一種勞工" id="f1-who">
+        <button type="button" data-v="low" aria-pressed="true">美國的低技術勞工</button>
+        <button type="button" data-v="high" aria-pressed="false">美國的高技術勞工</button>
+      </div>
+      <div class="plot-host" id="f1-chart"></div>
+      <div class="legend"><span><i class="sw-l"></i>現在的勞工需求</span><span><i class="sw-l sw-l--dash"></i>貿易之前的需求</span><span><i class="sw-l sw-l--hull"></i>勞工人數（固定）</span></div>
+      <div class="fig__ctrl">
+        <label for="f1-t">貿易開放的程度</label>
+        <input class="rng" id="f1-t" type="range" min="0" max="100" step="10" value="100">
+        <output for="f1-t" id="f1-to">100<small>%</small></output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>低技術勞工的時薪</dt><dd id="f1-wl">16<small>美元</small></dd></div>
+        <div class="stat"><dt>高技術勞工的時薪</dt><dd id="f1-wh">48<small>美元</small></dd></div>
+        <div class="stat stat--hot"><dt>高技術是低技術的</dt><dd id="f1-gap">3<small>倍</small></dd></div>
+      </dl>
+      <p class="fig__note is-stop" id="f1-note">進口的成衣變便宜，美國的成衣廠縮小，需要的低技術勞工變少，需求線往下移。人數沒變，時薪從 20 美元降到 <b>16</b> 美元。</p>
+      <figcaption>勞工的人數短時間內不會變，所以工資由需求決定。做進口品要用的低技術勞工，需求下降；做出口品要用的高技術勞工，需求上升。這是看方向用的示意圖：0% 是完全不貿易，100% 是自由貿易，時薪是為了說明而編的數字。</figcaption>
+    </figure>
+
+    <p>期中前 Ch5 把這個關係叫 <strong>Stolper-Samuelson 定理</strong>：某種商品的相對價格上升，密集用來生產它的要素，<strong>實質工資</strong>（<span class="t" lang="en">real wage</span>）上升，另一種要素的實質工資下降。「實質」是用買得到的東西來算，所以低技術勞工不只是薪水的數字變小，而是買得到的東西真的變少。</p>
+
+    <aside class="tag">
+      <p class="tag__label">白話說</p>
+      <p>美國人買墨西哥做的成衣，等於間接請了墨西哥的低技術勞工來工作。美國自己的低技術勞工，多了一群看不見的競爭對手。</p>
+    </aside>
+
+    <h3 id="a3"><i>A3</i><span><span class="nb">四群勞工：</span><span class="nb">兩群受益，</span><span class="nb">兩群受損</span></span></h3>
+    <p>把 A2 的推理整理成一句話，就是 H-O 模型對所得分配的結論：</p>
+    <div class="formula">
+      <b><em>豐富</em>的要素受益，<em>稀少</em>的要素受損</b>
+      <span lang="en">owners of abundant factors gain from trade; owners of scarce factors lose</span>
+    </div>
+    <p>美國和墨西哥各有兩種勞工，一共四群人。同一條規則，在兩個國家得到的結果剛好相反，因為兩國豐富的要素不一樣。先猜其中一格。</p>
+
+    <div class="quick" data-right="b">
+      <p class="quick__label">先猜猜看</p>
+      <p class="quick__q">和美國貿易之後，墨西哥的低技術勞工會怎樣？</p>
+      <div class="quick__opts"><button type="button" data-k="a">受損</button><button type="button" data-k="b">受益</button><button type="button" data-k="c">不受影響</button></div>
+      <p class="quick__why" hidden>低技術勞工是墨西哥的豐富要素。墨西哥出口成衣這類商品，需要的低技術勞工變多，他們受益。受損的是美國的低技術勞工，不是墨西哥的。</p>
+    </div>
+
+    <figure class="fig wide rv" id="fig2">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>2</b></span>
+        <div><h4><span class="nb">同樣是低技術勞工，</span><span class="nb">在美國受損，</span><span class="nb">在墨西哥受益</span></h4><p>切換貿易之前和之後，再按 A 到 E，看圈題的每個選項在講哪一格</p></div>
+      </header>
+      <div class="seg" role="group" aria-label="貿易之前或之後" id="f2-when">
+        <button type="button" data-v="before" aria-pressed="false">貿易之前</button>
+        <button type="button" data-v="after" aria-pressed="true">貿易之後</button>
+      </div>
+      <div class="l28-mx is-after" id="f2-mx">
+        <div class="l28-mx__corner" aria-hidden="true"></div>
+        <p class="l28-mx__col">美國<span lang="en">U.S.</span></p>
+        <p class="l28-mx__col">墨西哥<span lang="en">Mexico</span></p>
+
+        <p class="l28-mx__rowh">高技術勞工<span lang="en">high-skilled</span></p>
+        <div class="l28-mx__cell" data-c="us-high" data-r="gain">
+          <p class="l28-mx__tag"><b>豐富</b><span lang="en">abundant</span></p>
+          <p class="l28-mx__was">10 人裡有 6 人，比墨西哥的 2 人多</p>
+          <p class="l28-mx__res">受益<span lang="en">help</span></p>
+          <p class="l28-mx__why">出口的高技術商品變貴，需要的人變多</p>
+        </div>
+        <div class="l28-mx__cell" data-c="mx-high" data-r="lose">
+          <p class="l28-mx__tag"><b>稀少</b><span lang="en">scarce</span></p>
+          <p class="l28-mx__was">10 人裡有 2 人，比美國的 6 人少</p>
+          <p class="l28-mx__res">受損<span lang="en">hurt</span></p>
+          <p class="l28-mx__why">進口的高技術商品變便宜，需要的人變少</p>
+        </div>
+
+        <p class="l28-mx__rowh">低技術勞工<span lang="en">low-skilled</span></p>
+        <div class="l28-mx__cell" data-c="us-low" data-r="lose">
+          <p class="l28-mx__tag"><b>稀少</b><span lang="en">scarce</span></p>
+          <p class="l28-mx__was">10 人裡有 4 人，比墨西哥的 8 人少</p>
+          <p class="l28-mx__res">受損<span lang="en">hurt</span></p>
+          <p class="l28-mx__why">進口的成衣變便宜，需要的人變少</p>
+        </div>
+        <div class="l28-mx__cell" data-c="mx-low" data-r="gain">
+          <p class="l28-mx__tag"><b>豐富</b><span lang="en">abundant</span></p>
+          <p class="l28-mx__was">10 人裡有 8 人，比美國的 4 人多</p>
+          <p class="l28-mx__res">受益<span lang="en">help</span></p>
+          <p class="l28-mx__why">出口的成衣變貴，需要的人變多</p>
+        </div>
+      </div>
+      <p class="l28-lab">圈題的選項在講哪一格</p>
+      <div class="seg l28-opts" role="group" aria-label="圈題的選項" id="f2-opt">
+        <button type="button" data-v="" aria-pressed="true">不看選項</button>
+        <button type="button" data-v="A" aria-pressed="false">A</button>
+        <button type="button" data-v="B" aria-pressed="false">B</button>
+        <button type="button" data-v="C" aria-pressed="false">C</button>
+        <button type="button" data-v="D" aria-pressed="false">D</button>
+        <button type="button" data-v="E" aria-pressed="false">E</button>
+      </div>
+      <p class="fig__note" id="f2-note" aria-live="polite">貿易之後，每個國家豐富的那一群受益，稀少的那一群受損。兩個國家的結果剛好相反。</p>
+      <figcaption>綠色是受益，紅色是受損。直的看，每個國家都是一群受益、一群受損；橫的看，同一種勞工在兩國的結果相反。表裡「10 人裡有幾人」沿用 A1 為了說明而舉的數字。</figcaption>
+    </figure>
+
+    <p>讀選項的時候，先找出它在講哪一格，再問那一群勞工在那個國家是豐富還是稀少。選項 A 的 <span class="t" lang="en">low skill workers</span> 就是 <span class="t" lang="en">low-skilled workers</span>，選項 E 的 <span class="t" lang="en">highly skilled</span> 就是 <span class="t" lang="en">high-skilled</span>。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">A Heckscher-Ohlin model does predict that unskilled workers in the U.S. will lose from NAFTA, but it also predicts that unskilled workers in Mexico will gain.<span lang="zh-Hant">Heckscher-Ohlin 模型確實預測美國的非技術勞工會因為 NAFTA 而受損，但它也預測墨西哥的非技術勞工會受益。</span></blockquote>
+      <p>NAFTA 是美國、加拿大和墨西哥的北美自由貿易協定。這一句幾乎就是圈題的答案，只是把 <span class="t" lang="en">low-skilled</span> 寫成 <span class="t" lang="en">unskilled</span>，把 <span class="t" lang="en">hurt</span> 寫成 <span class="t" lang="en">lose</span>。</p>
+    </div>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p>不要把「美國的低技術勞工受損」讀成「美國受損」。H-O 模型裡，整個國家還是從貿易得到好處，受損的只是國內的一群人。也不要以為窮國的勞工一定是受害者：照模型，墨西哥的低技術勞工是受益的那一群，選項 D 剛好說反。</p>
+    </div>
+
+    <div class="key">
+      <p class="key__label">一句話記住</p>
+      <p>H-O 模型：<span class="t" lang="en">abundant</span> 的要素受益，<span class="t" lang="en">scarce</span> 的要素受損。美國稀少的是低技術勞工，所以受損的是 <span class="t" lang="en">low-skilled workers in the U.S.</span></p>
+    </div>
+  </section>
+
+  <!-- ═════════ B ═════════ -->
+  <section class="part" id="part-b" data-label="B 周圍的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">B</span>
+      <p class="eyebrow">周圍的相關知識</p>
+      <h2><span class="nb">選項背後的爭論：</span><span class="nb">低工資是不是剝削</span></h2>
+    </header>
+    <p>這一題的錯誤選項不是亂寫的。「貿易傷害墨西哥的勞工」「貿易對勞工不利」，都是反對自由貿易的人真的在講的話。Ch12 這幾頁投影片整理的，就是這些批評和經濟學家的回應。讀懂它，練習題第 11 題和第 12 題也就會了。</p>
+
+    <h3 id="b1"><i>B1</i>低工資就是被剝削嗎</h3>
+    <p>先看批評的人看到了什麼。中低所得國家出口的製造品越來越多，而生產這些東西的勞工，工資比富國低，工作環境也可能很差。有人因此反對自由貿易，老師在這一頁投影片旁邊寫了兩個字：「剝削」。課本舉的例子是墨西哥的 <strong>maquiladora</strong>：替美國市場生產、專做出口的墨西哥廠商，老師的註記是「邊境加工組裝工廠」。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Opponents of the North American Free Trade Agreement have argued that it is now easier for employers to replace high-wage workers in the U.S. with low-wage workers in Mexico.<span lang="zh-Hant">反對北美自由貿易協定的人主張：雇主現在更容易用墨西哥的低工資勞工，取代美國的高工資勞工。</span></blockquote>
+      <blockquote lang="en">The above claim can be true, but we cannot conclude that trade hurts workers.<span lang="zh-Hant">上面的說法可能是真的，但我們不能因此下結論說貿易傷害勞工。</span></blockquote>
+      <p>注意第二句的態度。經濟學家沒有否認事實，他們否認的是從這些事實直接跳到「貿易傷害勞工」。</p>
+    </div>
+
+    <p>要知道為什麼不能這樣跳，課本用期中前學的 <strong>Ricardian 模型</strong>算了一個例子。這個模型只有勞動一種生產要素，各國的差別在生產力，也就是一小時做得出多少東西。</p>
+    <p>例子裡有高科技商品（<span class="t" lang="en">high-tech goods</span>）和低科技商品（<span class="t" lang="en">low-tech goods</span>）。美國勞工一小時可以做 1 個高科技商品，或 1 個低科技商品；墨西哥勞工一小時只能做 1/8 個高科技商品，或 1/2 個低科技商品。墨西哥兩樣都比較慢，但低科技只慢一半，所以它的比較利益在低科技商品。</p>
+    <p>沒有貿易的時候，一個人只買得到自己國家做的東西，所以一小時工資買得到的數量，就是一小時做得出來的數量。開放貿易之後，美國專做高科技商品，墨西哥專做低科技商品。從課本 Table 12-3 的數字回推，這時美國的工資是墨西哥的 4 倍。</p>
+
+    <figure class="fig wide rv" id="fig3">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>3</b></span>
+        <div><h4><span class="nb">課本 Table 12-3：</span><span class="nb">工資還是比較低，</span><span class="nb">買得到的卻變多</span></h4><p>拉滑桿，改變貿易之後美國工資是墨西哥的幾倍</p></div>
+      </header>
+      <div class="split">
+        <div class="tbl l28-rw">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col"><span class="sr">國家</span></th>
+                <th scope="col">高科技商品<span lang="en">High-Tech Goods/Hour</span></th>
+                <th scope="col">低科技商品<span lang="en">Low-Tech Goods/Hour</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">美國<span lang="en">United States</span></th>
+                <td class="flat"><b>1</b><small>貿易前 1</small></td>
+                <td class="up"><b id="f3-us-l">2</b><small>貿易前 1</small></td>
+              </tr>
+              <tr>
+                <th scope="row">墨西哥<span lang="en">Mexico</span></th>
+                <td class="up"><b id="f3-mx-h">1/4</b><small>貿易前 1/8</small></td>
+                <td class="flat"><b>1/2</b><small>貿易前 1/2</small></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="l28-side">
+          <p class="l28-lab">一小時買得到的數量，是貿易前的幾倍</p>
+          <div id="f3-bars"></div>
+        </div>
+      </div>
+      <div class="fig__ctrl">
+        <label for="f3-w">美國工資是墨西哥的</label>
+        <input class="rng" id="f3-w" type="range" min="3" max="7" step="1" value="4">
+        <output for="f3-w" id="f3-wo">4<small>倍</small></output>
+      </div>
+      <p class="fig__note" id="f3-note" aria-live="polite"><b>4 倍</b>是課本 Table 12-3 的數字。墨西哥的工資只有美國的 1/4，但墨西哥勞工一小時買得到的高科技商品，從 1/8 個變成 1/4 個；美國勞工買得到的低科技商品，從 1 個變成 2 個。</p>
+      <figcaption>大數字是貿易之後一小時工資買得到幾個，小字是貿易之前。4 倍是課本 Table 12-3 的數字，其他倍數是用同一個例子延伸算出來的。倍數只會落在 2 和 8 之間，在這個範圍內，兩國勞工買得到的東西都不會比貿易前少。</figcaption>
+    </figure>
+
+    <details class="more l28-sp">
+      <summary>想多知道一點：表裡的數字怎麼算</summary>
+      <p>貿易後，高科技商品由美國做，1 個要 1 小時；低科技商品由墨西哥做，1 個要 2 小時。把墨西哥的時薪當成 1，美國的時薪就是 4，所以高科技商品的價格是 1 × 4 = 4，低科技商品的價格是 2 × 1 = 2。</p>
+      <p>美國勞工一小時賺 4：買高科技商品 4 ÷ 4 = 1 個，買低科技商品 4 ÷ 2 = 2 個。墨西哥勞工一小時賺 1：買高科技商品 1 ÷ 4 = 1/4 個，買低科技商品 1 ÷ 2 = 1/2 個。和課本的表一樣。</p>
+      <p>倍數為什麼在 2 和 8 之間：超過 8 倍，兩種商品都是墨西哥做比較便宜；不到 2 倍，兩種都是美國做比較便宜。兩種情況都有一國沒有東西可賣，所以倍數會落在中間。</p>
+    </details>
+
+    <p>批評的人看到的兩件事，在這個例子裡都是真的。第一，貿易之後墨西哥的工資只有美國的四分之一。第二，美國原本做低科技商品的工作，全部移到墨西哥去了。但表格同時告訴你，墨西哥勞工買得到的高科技商品變成 2 倍，美國勞工買得到的低科技商品也變成 2 倍。<mark>「工資低」和「工作被移走」，在貿易對兩國勞工都有利的時候也會出現</mark>，所以不能拿這兩件事當作貿易傷害勞工的證據。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">A Ricardian model predicts that while wages in Mexico should remain lower than those in the U.S. due to low productivity in Mexico, they will rise relative to their pretrade level.<span lang="zh-Hant">Ricardian 模型預測：墨西哥的工資因為生產力低，應該還是比美國低，但會比貿易之前高。</span></blockquote>
+      <p>這一句有兩個重點，考題可能只考其中一個。<span class="t" lang="en">remain lower</span>：工資還是比美國低，原因是 <span class="t" lang="en">low productivity</span>，不是貿易。<span class="t" lang="en">rise relative to their pretrade level</span>：比貿易之前高。</p>
+    </div>
+
+    <h3 id="b2"><i>B2</i>兩個模型，兩種答案</h3>
+    <p>同一頁投影片接著放了 H-O 模型的說法，就是 A3 引用過的那一句。兩個模型對「誰受益」的回答不一樣，題目開頭寫哪一個，答案就跟著換。</p>
+
+    <div class="cmp wide rv">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col"><span class="sr">比較項目</span></th>
+            <th scope="col"><span lang="en">Ricardian model</span>李嘉圖模型</th>
+            <th scope="col"><span lang="en">Heckscher-Ohlin model</span>H-O 模型</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">生產要素</th><td>只有勞動一種</td><td>兩種以上，這一題是高技術和低技術勞工</td></tr>
+          <tr><th scope="row">為什麼貿易</th><td>各國的勞動生產力不同</td><td>各國的要素比例不同</td></tr>
+          <tr><th scope="row">一國之內</th><td>勞工都受益，沒有誰受損</td><td>豐富的要素受益，稀少的要素受損</td></tr>
+          <tr><th scope="row">美國的勞工</th><td>受益</td><td>高技術受益，低技術受損</td></tr>
+          <tr><th scope="row">墨西哥的勞工</th><td>受益：工資仍然比美國低，但比貿易前高</td><td>低技術受益，高技術受損</td></tr>
+          <tr><th scope="row">整個國家</th><td>受益</td><td>受益</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p>題目開頭寫 <span class="t" lang="en">Ricardian</span>，就只能用 Ricardian 的結論：貿易對參與的國家都有利（<span class="t" lang="en">mutually beneficial</span>）。只要選項說某一群人的處境變差，講的就不是 Ricardian。練習題第 11 題的四個錯誤選項，全部是 <span class="t" lang="en">trade tends to worsen the conditions of</span> 開頭。</p>
+    </div>
+
+    <figure class="fig wide rv" id="fig4">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>4</b></span>
+        <div><h4>哪一句是哪個模型說的</h4><p>每一句按一個分類，馬上告訴你對不對</p></div>
+      </header>
+      <div id="f4-sort"></div>
+      <figcaption>分錯的句子，回去對照上面的比較表。</figcaption>
+    </figure>
+
+    <h3 id="b3"><i>B3</i>該拿誰來比</h3>
+    <p>回到 maquiladora。批評的人拿那裡的工資和美國比，當然很低。經濟學家認為比錯了對象：要知道貿易有沒有傷害這些勞工，該比的是「有貿易」和「沒有貿易」。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Despite the low wages earned by workers in Mexico, both theories predict that those workers are better off with trade than they would be if trade had not taken place.<span lang="zh-Hant">雖然墨西哥勞工賺的工資很低，兩個理論都預測：有貿易的時候，這些勞工過得比沒有貿易的時候好。</span></blockquote>
+      <p>投影片接著說：如果預測是對的，資料裡應該看得到 maquiladora 的工資相對於墨西哥其他部門上升。工作環境也可以拿來和墨西哥其他部門比，而不是和美國比。</p>
+    </div>
+
+    <p>所以練習題第 12 題問經濟學家怎麼回應 maquiladora 的低工資，答案是：這些工資和工作環境雖然差，對墨西哥勞工來說其實是改善（<span class="t" lang="en">improvements</span>），可以算是<strong>貿易利得</strong>（<span class="t" lang="en">gains from trade</span>）。經濟學家沒有說工資不低，也沒有說這件事不用管，他們說的是比較的對象要選對。</p>
+
+    <details class="more">
+      <summary>想多知道一點：模型這樣預測，資料怎麼說</summary>
+      <p>期中前 Ch5 的投影片提過，H-O 模型「豐富的受益、稀少的受損」這個預測，在資料上找到的證據不多。資料裡看不到高技術商品相對於低技術商品的價格有變化；墨西哥是技術勞工的工資漲得比較快，和模型說的相反；而且貿易只占美國經濟的一小部分，就算模型完全正確，對美國工資的影響也應該不大。</p>
+      <p>投影片的說法是，經濟學家認為美國所得不均擴大的主要原因是技術變動，以及教育帶來的薪資溢酬。政策上的結論是：與其禁止貿易，不如補償受損的人，因為整個經濟確實從貿易得到好處。</p>
+      <p>這些是補充。題目問的如果是「套用 H-O 模型會得到什麼結論」，就照模型回答。圈題的選項 E 說墨西哥的高技術勞工受益，照模型還是錯的。</p>
+    </details>
+  </section>
+
+  <!-- ═════════ C ═════════ -->
+  <section class="part" id="part-c" data-label="C 題目怎麼變">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">C</span>
+      <p class="eyebrow">題目會怎麼變</p>
+      <h2><span class="nb">換國家、換勞工、換模型，</span><span class="nb">答案跟著換</span></h2>
+    </header>
+    <p>老師出題常常只動句子裡的一兩個詞。這一題的句子有三個地方可以換：受損還是受益、哪一種勞工、哪一個國家，一共八種組合。先自己換換看，每一種組合都會告訴你對不對，以及理由。</p>
+
+    <figure class="fig wide rv morph" id="fig5">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>5</b></span>
+        <div><h4>題目變形器</h4><p>換掉句子裡的三個詞，八種組合都試試看</p></div>
+      </header>
+      <p class="morph__sent" lang="en">According to the Heckscher-Ohlin model, U.S.-Mexico trade is likely to <b data-out="dir">hurt</b> <b data-out="skill">low-skilled</b> workers in <b data-out="where">the U.S.</b></p>
+      <div class="morph__rows">
+        <div class="morph__row">
+          <span>受損還是受益</span>
+          <div class="seg" role="group" aria-label="受損還是受益" data-slot="dir">
+            <button type="button" data-v="hurt" aria-pressed="true" lang="en">hurt</button>
+            <button type="button" data-v="help" aria-pressed="false" lang="en">help</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>哪一種勞工</span>
+          <div class="seg" role="group" aria-label="哪一種勞工" data-slot="skill">
+            <button type="button" data-v="low-skilled" aria-pressed="true" lang="en">low-skilled</button>
+            <button type="button" data-v="high-skilled" aria-pressed="false" lang="en">high-skilled</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>哪一個國家</span>
+          <div class="seg" role="group" aria-label="哪一個國家" data-slot="where">
+            <button type="button" data-v="the U.S." aria-pressed="true" lang="en">the U.S.</button>
+            <button type="button" data-v="Mexico" aria-pressed="false" lang="en">Mexico</button>
+          </div>
+        </div>
+      </div>
+      <div class="verdict is-true" aria-live="polite">
+        <span class="verdict__mark" aria-hidden="true">
+          <svg class="i-yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19.5 7"/></svg>
+          <svg class="i-no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6.5 6.5 17.5 17.5M17.5 6.5 6.5 17.5"/></svg>
+        </span>
+        <h5></h5><p></p>
+      </div>
+    </figure>
+
+    <div class="ways wide">
+      <article class="way rv">
+        <p class="way__no">換法 1</p>
+        <h4>換國家</h4>
+        <p>同一種勞工，換一個國家，結果就反過來。低技術勞工在美國是稀少要素，受損；在墨西哥是豐富要素，受益。看到國家換了，先重新問一次：這種勞工在這個國家是豐富還是稀少。</p>
+        <p class="src">圈題的選項 A、D，自編變化題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 2</p>
+        <h4>換勞工</h4>
+        <p>同一個國家，換一種勞工，結果也反過來。美國的 <span class="t" lang="en">high-skilled workers</span> 受益，<span class="t" lang="en">low-skilled workers</span> 受損。墨西哥的高技術勞工是稀少要素，照模型是受損。</p>
+        <p class="src">圈題的選項 B、E</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 3</p>
+        <h4>換模型</h4>
+        <p>題目開頭改成 <span class="t" lang="en">Ricardian model</span>，就沒有誰受損的問題，答案是貿易對兩國都有利。問到工資：墨西哥的工資 <span class="t" lang="en">remain lower</span>，但 <span class="t" lang="en">rise relative to their pretrade level</span>。</p>
+        <p class="src">老師練習題 Ch12 第 11 題，自編變化題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 4</p>
+        <h4>換問題</h4>
+        <p>不問模型，改問經濟學家怎麼回應 maquiladora 的低工資。答案是和沒有貿易的時候比：這些工資是 <span class="t" lang="en">improvements</span>，可以算是 <span class="t" lang="en">gains from trade</span>。</p>
+        <p class="src">老師練習題 Ch12 第 12 題</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ D ═════════ -->
+  <section class="part" id="part-d" data-label="D 一頁整理">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">D</span>
+      <p class="eyebrow">一頁整理</p>
+      <h2>考前只看這一頁</h2>
+    </header>
+
+    <div class="sheet rv">
+      <ol>
+        <li>H-O 模型：<span class="t" lang="en">abundant</span> 的要素從貿易受益，<span class="t" lang="en">scarce</span> 的要素受損。先問這種勞工在那個國家是豐富還是稀少。</li>
+        <li>美國：<span class="t" lang="en">high-skilled</span> 豐富，受益；<span class="t" lang="en">low-skilled</span> 稀少，受損。墨西哥相反：<span class="t" lang="en">low-skilled</span> 受益，<span class="t" lang="en">high-skilled</span> 受損。</li>
+        <li>受損的是國內的一群人，不是整個國家。兩個模型都說整個國家從貿易受益。</li>
+        <li>Ricardian 模型：墨西哥的工資因為 <span class="t" lang="en">low productivity</span>，還是比美國低，但比貿易前高。貿易是 <span class="t" lang="en">mutually beneficial</span>。</li>
+        <li>maquiladora 的低工資：要和沒有貿易的時候比，不是和美國比。對墨西哥勞工是 <span class="t" lang="en">improvements</span>，是 <span class="t" lang="en">gains from trade</span>。</li>
+      </ol>
+    </div>
+
+    <p class="subhead wide">名詞解釋可以這樣寫</p>
+    <div class="terms wide">
+      <article class="term rv">
+        <h4 lang="en">Heckscher-Ohlin model</h4>
+        <p class="term__zh">H-O 模型（要素稟賦模型）</p>
+        <p>各國擁有的生產要素比例不同，所以有貿易。一個國家出口密集使用它豐富要素的商品。貿易之後，豐富要素的擁有者受益，稀少要素的擁有者受損。</p>
+        <p class="en" lang="en">Countries export goods that are intensive in their abundant factors. Owners of abundant factors gain from trade; owners of scarce factors lose.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Ricardian model</h4>
+        <p class="term__zh">李嘉圖模型</p>
+        <p>只有勞動一種生產要素，貿易來自各國勞動生產力的差異。貿易對兩國都有利；生產力低的國家工資仍然比較低，但比貿易前高。</p>
+        <p class="en" lang="en">Labor is the only factor, and trade is driven by differences in labor productivity. Trade is mutually beneficial; wages in the low-productivity country remain lower but rise relative to their pretrade level.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">North-South trade</h4>
+        <p class="term__zh">南北貿易</p>
+        <p>已開發國家（北方）和開發中國家（南方）之間的貿易，例如美國和墨西哥。照 H-O 模型，受損的是已開發國家的低技術勞工。</p>
+        <p class="en" lang="en">Trade between advanced countries and developing countries, such as U.S.-Mexico trade.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Maquiladora</h4>
+        <p class="term__zh">邊境加工組裝工廠</p>
+        <p>替美國市場生產、專做出口的墨西哥廠商。和美國比，工資低、工作環境差；經濟學家的回應是，和沒有貿易的時候比，這對墨西哥勞工是改善。</p>
+        <p class="en" lang="en">Mexican firms that produce for export to the U.S. Wages are low by U.S. standards, but economists argue that the workers are better off with trade than without it.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Real wage</h4>
+        <p class="term__zh">實質工資</p>
+        <p>工資買得到多少商品。課本 Table 12-3 用「一小時的工資買得到幾個商品」來衡量，貿易之後兩國勞工的實質工資都沒有下降。</p>
+        <p class="en" lang="en">The quantity of goods that a worker's wage can buy, such as goods per hour of work.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ E ═════════ -->
+  <section class="part" id="part-e" data-label="E 做題">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">E</span>
+      <p class="eyebrow">做題</p>
+      <h2><span class="nb">換你了：</span><span class="nb">1 題圈題，</span><span class="nb">4 題變化題</span></h2>
+    </header>
+
+    <div class="gate" id="gate">
+      <h3>都讀完了嗎</h3>
+      <p><span class="nb">題目是考卷上的英文原文，</span><span class="nb">可以隨時打開中文對照。</span><span class="nb">每答一題，會逐一解釋每個選項。</span></p>
+      <div class="gate__list">
+        <span class="src src--circled">老師圈題 1 題</span>
+        <span class="src">老師練習題 2 題</span>
+        <span class="src">自編變化題 2 題</span>
+      </div>
+      <button class="btn" id="gate-btn" type="button">開始做題<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+
+    <div class="quiz" id="quiz" hidden></div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  內容依據 Krugman, Obstfeld and Melitz《International Economics: Theory and Policy》第 12 版第 12 章（Heckscher-Ohlin 模型的複習來自第 5 章），以及老師的上課投影片與練習題。
+</footer>
+
+<script src="js/stops.js"></script>
+<script src="js/site.js"></script>
+<script src="js/figs.js"></script>
+<script src="js/l28.js"></script>
+</body>
+</html>

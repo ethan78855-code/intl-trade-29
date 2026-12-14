@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-ch="9">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 11 關｜小國的關稅：小國課關稅，自己全吞｜國貿通關</title>
+<meta name="description" content="國貿期末 29 題，一題一關。第 11 關：老師圈題 Ch9 第 7 題（2025 期末考原題），小國課關稅時兩國的價格怎麼變。">
+<meta name="theme-color" content="#6D28D9">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('gm29.theme'); } catch (e) {}
+  if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t;
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Big+Shoulders+Stencil+Display:wght@900&family=LXGW+WenKai+TC&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<style>
+/* 第 11 關專用：圖 1 的兩國價格柱 */
+.l11-lad {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .8fr) minmax(0, 1fr);
+  gap: 0 12px;
+  margin-top: 16px;
+  padding: 50px 18px 14px;
+  background: var(--wash);
+  border-radius: 10px;
+}
+.l11-lad__track { position: relative; height: 190px; border-bottom: 2px solid var(--hull); }
+.l11-lad__bar {
+  position: absolute; left: 14%; right: 14%; bottom: 0;
+  height: calc(var(--v) / 6 * 100%);
+  border-radius: 4px 4px 0 0;
+  background: var(--mist);
+  transition: height .55s cubic-bezier(.3, 1.1, .4, 1);
+}
+.l11-lad__bar--h { background: var(--box); }
+.l11-lad__gap {
+  position: absolute; left: 14%; right: 14%;
+  bottom: calc(var(--lo) / 6 * 100%);
+  height: calc((var(--v) - var(--lo)) / 6 * 100%);
+  border-radius: 4px 4px 0 0;
+  background: var(--buoy);
+  transition: height .55s cubic-bezier(.3, 1.1, .4, 1), bottom .55s cubic-bezier(.3, 1.1, .4, 1);
+}
+.l11-lad__num {
+  position: absolute; left: 0; right: 0;
+  bottom: calc(var(--v) / 6 * 100% + 8px);
+  text-align: center;
+  font-family: var(--f-code); font-weight: 800; font-size: 32px; line-height: 1;
+  transition: bottom .55s cubic-bezier(.3, 1.1, .4, 1);
+}
+.l11-lad__num small { margin-left: 3px; font-family: var(--f-body); font-size: 13px; font-weight: 700; }
+.l11-lad__name { margin-top: 8px; text-align: center; font-size: 16.5px; font-weight: 900; line-height: 1.4; }
+.l11-lad__name span { display: block; font-family: var(--f-en); font-style: italic; font-weight: 400; font-size: 14.5px; color: var(--steel); }
+.l11-lad__mid { height: 190px; display: grid; align-content: center; justify-items: center; gap: 8px; text-align: center; }
+.l11-lad__mid svg { width: 100%; max-width: 104px; height: auto; color: var(--hull); transition: opacity .3s; }
+.l11-lad[data-state="aut"] .l11-lad__mid svg { opacity: .16; }
+.l11-lad__mid p { font-size: 13.5px; font-weight: 700; line-height: 1.5; color: var(--steel); }
+.l11-lad__mid b { display: block; font-family: var(--f-code); font-weight: 800; font-size: 26px; line-height: 1.1; color: var(--hull); white-space: nowrap; }
+.l11-lad__mid b small { margin-left: 3px; font-family: var(--f-body); font-size: 12.5px; font-weight: 700; }
+.l11-lad__mid .l11-lad__diff b { color: var(--box-ink); }
+#f2-bars { margin-top: 16px; padding: 18px 18px; background: var(--wash); border-radius: 10px; }
+#f2-bars .bars__track { background: var(--paper); }
+@media (max-width: 640px) {
+  .l11-lad { padding: 46px 10px 12px; gap: 0 6px; }
+  .l11-lad__num { font-size: 28px; }
+  .l11-lad__mid b { font-size: 22px; }
+}
+</style>
+</head>
+<body data-stop="11">
+
+<div class="bar">
+  <a class="bar__brand" href="index.html"><span class="bar__glyph" aria-hidden="true"></span>國貿通關</a>
+  <div class="bar__where">
+    <span class="bar__stop">11 / 29</span>
+    <span class="bar__part" id="bar-part">小國的關稅</span>
+  </div>
+  <button class="bar__theme" id="theme-btn" type="button" aria-label="切換深色或淺色">
+    <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>
+    <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg>
+  </button>
+  <span class="bar__read" aria-hidden="true"></span>
+</div>
+
+<div class="hero-wrap">
+  <header class="boxhero">
+    <div class="boxhero__rail" aria-hidden="true"></div>
+    <div class="boxhero__body">
+      <div class="boxhero__code" aria-hidden="true">CH09·Q07<small>11 / 29</small></div>
+      <div>
+        <p class="boxhero__chips"><span class="chip chip--solid">第 11 關</span><span class="chip chip--line">老師圈題 Ch9 第 7 題</span><span class="chip chip--line">2025 期末考原題</span></p>
+        <h1 style="--h1n:6">小國課關稅，<br>自己全吞</h1>
+        <p class="boxhero__sub">小國的關稅<span lang="en">A tariff in a small country</span></p>
+        <dl class="plate">
+          <div><dt>閱讀</dt><dd>14<small>分鐘</small></dd></div>
+          <div><dt>互動圖</dt><dd>6<small>張</small></dd></div>
+          <div><dt>題目</dt><dd>6<small>題</small></dd></div>
+        </dl>
+      </div>
+      <svg class="boxhero__curve" viewBox="0 0 440 290" role="img" aria-label="兩國小麥價格的階梯：小國 H 課 1 元關稅之後，自己的價格從 3 元漲到 4 元，F 國的價格停在 3 元不變。">
+        <path class="hc-axis" d="M40 14V250H430"/>
+        <text class="hc-cap" x="50" y="24">價格</text>
+        <rect class="hc-area--hot" x="40" y="92" width="194" height="60"/>
+        <path class="hc-dash" d="M40 152H234"/>
+        <path class="hc-line" d="M40 92H234V152H426"/>
+        <text class="hc-mid hc-ink" x="137" y="130" text-anchor="middle">關稅 t = 1 元</text>
+        <g class="hc-pt"><circle class="hc-dot" cx="137" cy="92" r="8"/><text x="137" y="74" text-anchor="middle"><tspan class="hc-num">4</tspan><tspan class="hc-unit" dx="4">元</tspan></text></g>
+        <g class="hc-pt"><circle class="hc-dot" cx="330" cy="152" r="8"/><text x="330" y="134" text-anchor="middle"><tspan class="hc-num">3</tspan><tspan class="hc-unit" dx="4">元</tspan></text></g>
+        <text class="hc-cap" x="137" y="178" text-anchor="middle">原本 3 元</text>
+        <text class="hc-cap" x="330" y="178" text-anchor="middle">價格不變</text>
+        <text class="hc-cap" x="137" y="272" text-anchor="middle">H 國 small country</text>
+        <text class="hc-cap" x="330" y="272" text-anchor="middle">F 國</text>
+      </svg>
+    </div>
+    <div class="boxhero__rail" aria-hidden="true"></div>
+  </header>
+</div>
+
+<nav class="route" aria-label="這一關的路線">
+  <ol>
+    <li><a href="#part-a" data-part="a"><b>A</b>需要的知識</a></li>
+    <li><a href="#part-b" data-part="b"><b>B</b>周圍的知識</a></li>
+    <li><a href="#part-c" data-part="c"><b>C</b>題目怎麼變</a></li>
+    <li><a href="#part-d" data-part="d"><b>D</b>一頁整理</a></li>
+    <li><a href="#part-e" data-part="e"><b>E</b>做題</a></li>
+  </ol>
+</nav>
+
+<main class="lesson">
+
+  <section class="intro">
+    <p class="lead">前十關（Ch7、Ch8）看的是廠商和市場自己怎麼運作。從 Ch9 開始，政府伸手進來管貿易。第一個、也是最基本的工具是<mark>關稅</mark>。</p>
+    <p>老師圈的這一題問的是關稅最基本的效果：一個國家對進口品課稅之後，它自己的價格和對方國家的價格，各往哪邊動。題目在括號裡放了一個字 <span class="t" lang="en">small</span>，答案就由這個字決定。2025 期末考第 9 題考的就是這一題。</p>
+    <div class="takeaway">
+      <h2>讀完這一關，你會</h2>
+      <ul>
+        <li>看懂關稅怎麼在兩國的價格之間撐開一段差距 <span class="t" lang="en">t</span></li>
+        <li>分得出 <span class="t" lang="en">small country</span> 和 <span class="t" lang="en">large country</span>：差別只在外國的價格會不會被壓低</li>
+        <li>知道課稅之後，國內的生產、消費、進口和政府收入各怎麼變</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═════════ A ═════════ -->
+  <section class="part" id="part-a" data-label="A 需要的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">A</span>
+      <p class="eyebrow">這題需要的知識</p>
+      <h2><span class="nb">先看價差從哪裡來，</span><span class="nb">再問是誰吞下去</span></h2>
+    </header>
+
+    <h3 id="a1"><i>A1</i>關稅是什麼</h3>
+    <p><strong>關稅</strong>（<span class="t" lang="en">tariff</span>）是貨物進口的時候，政府收的一筆稅。只有從國外買進來的貨要繳，國內自己生產的不用。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">A tariff is a tax levied when a good is imported.<span lang="zh-Hant">關稅是商品進口時課徵的稅。</span></blockquote>
+    </div>
+
+    <p>這一關用小麥當例子，課本投影片用的也是小麥。題目裡有兩個國家。<span class="t" lang="en">Country H</span> 是進口小麥、也是課關稅的那一國，課本叫它 <span class="t" lang="en">Home</span>（本國）。<span class="t" lang="en">Country F</span> 是把小麥賣給它的那一國，課本叫它 <span class="t" lang="en">Foreign</span>（外國）。</p>
+    <p>假設 H 國規定：每進口一袋小麥，要繳 1 元給 H 國政府。這 1 元就是關稅，下面都記成 <i>t</i>。關稅還有另一種算法，是照貨價收一個百分比，兩種算法的名稱和差別放在 B3。要看懂這一題，先用「每袋 <i>t</i> 元」就夠了。</p>
+
+    <h3 id="a2"><i>A2</i><span><span class="nb">沒有關稅的時候，</span><span class="nb">兩國的價格會被搬成一樣</span></span></h3>
+    <p>先看還沒課稅的世界。假設兩國完全不貿易的時候，小麥在 H 國一袋賣 5 元，在 F 國一袋只要 1 元。</p>
+    <p>一旦可以貿易，就會有商人去 F 國用 1 元買小麥，運到 H 國賣 5 元（先不管運費）。大家都這樣做，F 國的小麥被搬走，變少了，價格上漲；H 國的小麥變多，價格下跌。只要兩邊還有價差，就還有人要搬，<mark>一直搬到兩邊的價格一樣為止</mark>。</p>
+
+    <figure class="fig wide rv" id="fig1">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>1</b></span>
+        <div><h4><span class="nb">沒有關稅，價差會被搬平；</span><span class="nb">課了關稅，價差停在 t</span></h4><p>由左到右按三個按鈕，看兩國的小麥價格怎麼動</p></div>
+      </header>
+      <div class="seg" role="group" aria-label="貿易的情況" id="f1-seg">
+        <button type="button" data-v="aut" aria-pressed="true">不貿易</button>
+        <button type="button" data-v="free" aria-pressed="false">自由貿易</button>
+        <button type="button" data-v="tar" aria-pressed="false">H 國課 1 元關稅</button>
+      </div>
+      <div class="l11-lad" id="f1-lad" data-state="aut">
+        <div>
+          <div class="l11-lad__track" id="f1-th" style="--v:5;--lo:1">
+            <div class="l11-lad__bar l11-lad__bar--h"></div>
+            <div class="l11-lad__gap"></div>
+            <b class="l11-lad__num" id="f1-ph">5<small>元</small></b>
+          </div>
+          <p class="l11-lad__name">H 國<span lang="en">Home</span></p>
+        </div>
+        <div class="l11-lad__mid" aria-live="polite">
+          <svg viewBox="0 0 96 28" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M90 14H8M22 4 6 14l16 10"/></svg>
+          <p>運進 H 國<b id="f1-m">0<small>萬袋</small></b></p>
+          <p class="l11-lad__diff">兩國價差<b id="f1-gap">4<small>元</small></b></p>
+        </div>
+        <div>
+          <div class="l11-lad__track" id="f1-tf" style="--v:1">
+            <div class="l11-lad__bar"></div>
+            <b class="l11-lad__num" id="f1-pf">1<small>元</small></b>
+          </div>
+          <p class="l11-lad__name">F 國<span lang="en">Foreign</span></p>
+        </div>
+      </div>
+      <p class="fig__note" id="f1-note">兩國不貿易。H 國一袋 <b>5 元</b>，F 國一袋 <b>1 元</b>。在 F 國買、到 H 國賣，每袋可以賺 4 元，這筆錢還沒有人去賺。</p>
+      <figcaption>柱子的高度是一袋小麥的價格。黃色那一段是 H 國比 F 國貴的部分，也就是價差。自由貿易時價差是 0；課了關稅，價差剛好等於關稅。這個例子裡兩國差不多大，數字是為了說明而舉的。</figcaption>
+    </figure>
+
+    <p>例子裡，兩邊最後都停在 3 元。這個兩國共同的價格叫<strong>世界價格</strong>（<span class="t" lang="en">world price</span>），課本記成 <i>P<sub>W</sub></i>。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">With trade, wheat will be shipped from Foreign to Home until the price difference is eliminated.<span lang="zh-Hant">開放貿易之後，小麥會從外國運往本國，直到價差消失。</span></blockquote>
+    </div>
+
+    <p>同一樣東西，只要搬運沒有任何阻礙，在兩個地方就會賣同一個價格。圈題選項 A 寫的 <span class="t" lang="en">Law of One Price</span>（單一價格法則）說的就是這件事。它的前提是「沒有阻礙」，而關稅正好是一種阻礙。</p>
+
+    <h3 id="a3"><i>A3</i><span><span class="nb">課了關稅，</span><span class="nb">兩國的價格被撐開一個 t</span></span></h3>
+    <p>現在 H 國開始課關稅，每袋 1 元。站在商人的角度算一次：在 F 國用 3 元買進，繳 1 元關稅，運到 H 國也只能賣 3 元，每袋賠 1 元。沒有人要做賠錢的生意，運進 H 國的小麥就變少了。</p>
+    <p>接下來兩邊同時起變化。H 國的小麥變少，價格上漲；F 國有小麥賣不出去，價格下跌。價差要拉開到剛好 1 元，商人把小麥運過去才不會賠，貿易才會繼續。回到圖 1 按第三個按鈕，就是這個結果：H 國 3.5 元，F 國 2.5 元。</p>
+
+    <div class="formula">
+      <b><em>國內價格</em> − <em>外國價格</em> ＝ 關稅</b>
+      <span lang="en">P<sub>T</sub> − P<sub>T</sub>* = t</span>
+    </div>
+
+    <p><i>P<sub>T</sub></i> 是課稅之後 H 國的價格，<i>P<sub>T</sub>*</i> 是課稅之後 F 國的價格（課本裡帶星號的符號都是外國的）。課本說關稅的作用就像一筆運費：H 國的價格要比 F 國高出一個 <i>t</i>，賣的人才願意把貨運過來。<mark>這條式子不管國家大小都成立</mark>。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">A tariff makes the price rise in the Home market and fall in the Foreign market.<span lang="zh-Hant">關稅讓本國市場的價格上升，讓外國市場的價格下降。</span></blockquote>
+      <p>這句講的是一般的情況。但式子只規定價差是 <i>t</i>，沒有規定兩邊各動多少。H 國漲多少、F 國跌多少，要看 H 國在世界市場上的份量。</p>
+    </div>
+
+    <div class="quick" data-right="b">
+      <p class="quick__label">先猜猜看</p>
+      <p class="quick__q">如果 H 國小到在世界市場上幾乎沒有份量，這 1 元的價差會怎麼湊出來？</p>
+      <div class="quick__opts"><button type="button" data-k="a">兩邊各動 0.5 元</button><button type="button" data-k="b">幾乎都是 H 國漲</button><button type="button" data-k="c">幾乎都是 F 國跌</button></div>
+      <p class="quick__why" hidden>F 國的價格會跌，是因為 H 國少買了。如果 H 國本來就只買一點點，它少買，F 國幾乎沒有感覺，價格就不會動。價差只好全部由 H 國自己的價格漲出來。</p>
+    </div>
+
+    <h3 id="a4"><i>A4</i><span><span class="nb">小國：外國的價格不動，</span><span class="nb">國內漲足一個 t</span></span></h3>
+    <p>回頭想 F 國的價格為什麼會跌：因為 H 國少買了，F 國有貨賣不掉。如果全世界出口的小麥都是 H 國在買，它少買一些，F 國當然很有感覺。但如果 H 國買的只佔全世界的百分之一，它少買的那一點，在世界市場上幾乎看不出來，F 國的價格也就幾乎不動。</p>
+
+    <figure class="fig wide rv" id="fig2">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>2</b></span>
+        <div><h4>H 國越小，1 元的關稅自己吞得越多</h4><p>把滑桿往右拉，讓 H 國在世界市場的比重越來越小</p></div>
+      </header>
+      <div id="f2-bars"></div>
+      <div class="fig__ctrl">
+        <label for="f2-n">H 國的進口佔全世界</label>
+        <input class="rng" id="f2-n" type="range" min="0" max="5" step="1" value="0">
+        <output for="f2-n" id="f2-no">100%</output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat stat--hot"><dt>課稅後 H 國的價格</dt><dd id="f2-ph">3.5<small>元</small></dd></div>
+        <div class="stat"><dt>課稅後 F 國的價格</dt><dd id="f2-pf">2.5<small>元</small></dd></div>
+        <div class="stat"><dt>兩國價差（關稅）</dt><dd>1<small>元</small></dd></div>
+      </dl>
+      <p class="fig__note" id="f2-note" aria-live="polite"></p>
+      <figcaption>課稅前兩國的價格都是 3 元。上面那一條是 H 國漲上去的部分，下面那一條是 F 國跌下去的部分，兩條加起來永遠是關稅 1 元。這是為了說明而編的例子：假設世界上有好幾個和 H 國一樣的進口國，出口國也等比例變多，只有 H 國課 1 元關稅。H 國佔的比重越小，F 國的價格跌得越少。</figcaption>
+    </figure>
+
+    <p>課本把這個情況的極限叫做<strong>小國</strong>（<span class="t" lang="en">small country</span>）：小到完全影響不了世界價格。這裡的「小」看的不是面積或人口，而是它在這項商品的世界市場上買得夠不夠多。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">When a country is "small," it has no effect on the foreign (world) price because its demand is an insignificant part of world demand for the good.<span lang="zh-Hant">一個國家如果是「小國」，它對外國（世界）的價格沒有影響，因為它的需求只佔這項商品世界需求裡微不足道的一部分。</span></blockquote>
+      <p>投影片接著寫了兩個結果：外國的價格不會下跌，停在 <i>P<sub>W</sub></i>；國內的價格漲足整個關稅（<span class="t" lang="en">rises by the full amount of the tariff</span>）。</p>
+    </div>
+
+    <div class="formula">
+      <b>小國：<em>國內價格</em> ＝ 世界價格 ＋ 關稅</b>
+      <span lang="en">P<sub>T</sub> = P<sub>W</sub> + t</span>
+    </div>
+
+    <p>課本用 H 國自己的供給和需求來畫這件事。下面這張圖裡，H 國的需求是 <i>P</i> = 10 − <i>Q</i>，供給是 <i>P</i> = <i>Q</i>，世界價格是 3 元。拉動關稅，注意哪一條價格線在動，哪一條沒有動。</p>
+
+    <figure class="fig wide rv" id="fig3">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>3</b></span>
+        <div><h4><span class="nb">小國課關稅：</span><span class="nb">世界價格不動，</span><span class="nb">國內價格往上墊一個 t</span></h4><p>拉動關稅，看兩條價格線</p></div>
+      </header>
+      <div id="f3-chart"></div>
+      <div class="fig__ctrl">
+        <label for="f3-t">每袋課多少關稅</label>
+        <input class="rng" id="f3-t" type="range" min="0" max="1.5" step="0.25" value="1">
+        <output for="f3-t" id="f3-to">1<small>元</small></output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>世界價格（F 國的價格）</dt><dd id="f3-pw">3<small>元</small></dd></div>
+        <div class="stat stat--hot"><dt>H 國的國內價格</dt><dd id="f3-pt">4<small>元</small></dd></div>
+        <div class="stat"><dt>H 國的進口</dt><dd id="f3-m">2<small>萬袋</small></dd></div>
+      </dl>
+      <p class="fig__note" id="f3-note" aria-live="polite"></p>
+      <figcaption>這是課本 Figure 9-5 的畫法，數字是為了說明而舉的例子。灰色的世界價格線從頭到尾停在 3 元；紫色的國內價格線永遠比它高出一個 t。價格變高之後，國內的生產和消費也跟著變，這部分在 B1 一步一步看。</figcaption>
+    </figure>
+
+    <aside class="tag">
+      <p class="tag__label">白話說</p>
+      <p>小國在世界市場上像一個散客。它買多買少，賣的人都不會為它改價錢。所以關稅收多少，它自己國內的價格就漲多少，一毛也推不到外國人身上。</p>
+    </aside>
+
+    <p>對回圈題。括號裡寫的是 <span class="t" lang="en">small</span>，所以 H 國的價格上漲（<span class="t" lang="en">raises the price in country H</span>），F 國的價格不受影響（<span class="t" lang="en">does not affect its price in country F</span>）。選項 A 說兩國的價格一起漲，還掛上 <span class="t" lang="en">Law of One Price</span> 的名字，但關稅正是讓兩國價格不一樣的東西，而且 H 國少買，F 國的價格沒有理由上漲。</p>
+
+    <div class="key">
+      <p class="key__label">一句話記住</p>
+      <p><span class="t" lang="en">Small country</span> 課關稅：F 國的價格不動，H 國的價格漲足一個 <span class="t" lang="en">t</span>。</p>
+    </div>
+  </section>
+
+  <!-- ═════════ B ═════════ -->
+  <section class="part" id="part-b" data-label="B 周圍的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">B</span>
+      <p class="eyebrow">周圍的相關知識</p>
+      <h2><span class="nb">價格漲了以後的事，</span><span class="nb">和另外兩種問法</span></h2>
+    </header>
+    <p>這一題的錯誤選項不是亂寫的。「H 漲、F 跌」是大國的答案，「兩國一起漲」則是把關稅和自由貿易的道理混在一起。把這些弄懂，再加上課稅以後國內發生的事、關稅的兩種算法，題目換個方向問也不會被騙。</p>
+
+    <h3 id="b1"><i>B1</i><span><span class="nb">價格上漲以後，</span><span class="nb">國內接著發生四件事</span></span></h3>
+    <p>不管是小國還是大國，課稅國自己的價格都會上漲。價格一漲，國內就跟著發生四件事。下面用課本 Figure 9-5 的符號，一步一步看。</p>
+
+    <figure class="fig wide rv steps" id="fig4">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>4</b></span>
+        <div><h4>價格上漲，生產變多、消費變少，進口從兩頭縮小</h4><p>按「下一步」，一次只看一個變化</p></div>
+      </header>
+      <div id="f4-chart"></div>
+      <ol class="steps__list">
+        <li><b>自由貿易</b>價格是世界價格 <i>P<sub>W</sub></i>。H 國自己生產 <i>S</i><sup>1</sup>，消費 <i>D</i><sup>1</sup>，不夠的部分 <i>D</i><sup>1</sup> − <i>S</i><sup>1</sup> 靠進口。</li>
+        <li><b>課關稅，國內價格上升</b>H 國是小國，世界價格不動，國內價格從 <i>P<sub>W</sub></i> 升到 <i>P<sub>W</sub></i> + <i>t</i>。</li>
+        <li><b>國內生產增加</b>價格變高，本國的農夫願意多種，生產從 <i>S</i><sup>1</sup> 增加到 <i>S</i><sup>2</sup>。</li>
+        <li><b>國內消費減少</b>價格變高，買的人少買一些，消費從 <i>D</i><sup>1</sup> 減少到 <i>D</i><sup>2</sup>。</li>
+        <li><b>進口減少，政府收到關稅</b>進口縮小成 <i>D</i><sup>2</sup> − <i>S</i><sup>2</sup>。每一袋進口都繳 <i>t</i>，所以政府的收入是 <i>t</i> ×（<i>D</i><sup>2</sup> − <i>S</i><sup>2</sup>），就是黃色那一塊。</li>
+      </ol>
+      <div class="steps__nav"><button type="button" data-dir="-1">上一步</button><span class="steps__count">1 / 5</span><button type="button" data-dir="1">下一步</button></div>
+    </figure>
+
+    <ol class="chain wide">
+      <li><b>課關稅</b><small lang="en">tariff</small></li>
+      <li><b>國內價格上升</b><small lang="en">price rises at Home</small></li>
+      <li><b>生產增加、消費減少</b><small lang="en">supply more, demand less</small></li>
+      <li><b>進口減少</b><small lang="en">imports fall</small></li>
+      <li class="is-end"><b>政府有關稅收入</b><small lang="en">tariff revenue</small></li>
+    </ol>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">A tariff raises the price of a good in the importing country, so it hurts consumers and benefits producers there.<span lang="zh-Hant">關稅提高進口國的商品價格，所以傷害那裡的消費者，讓那裡的生產者受益。</span></blockquote>
+      <blockquote lang="en">In addition, the government gains tariff revenue.<span lang="zh-Hant">另外，政府得到關稅收入。</span></blockquote>
+      <p>消費者虧多少、生產者賺多少、整個國家是賺是賠，要用圖上的面積來算，那是下一關的內容。</p>
+    </div>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p>老師練習題第 4 題把這幾件事混在選項裡，有兩個說法特別容易選錯。第一，價格上漲之後，國內的需求量是減少，看到 <span class="t" lang="en">higher domestic demand</span> 要刪掉。第二，外國「可能」報復，不是「一定」。投影片的用字是 <span class="t" lang="en">apt to retaliate</span>（很可能報復），選項卻寫 <span class="t" lang="en">always</span>。</p>
+    </div>
+
+    <h3 id="b2"><i>B2</i><span><span class="nb">大國的版本：</span><span class="nb">外國的價格被壓低</span></span></h3>
+    <p>把括號裡的 <span class="t" lang="en">small</span> 換成 <span class="t" lang="en">large</span>，就是老師練習題的第 6 題。<strong>大國</strong>（<span class="t" lang="en">large country</span>）買的量佔世界很大一部分，它一少買，F 國的小麥就賣不掉，價格被壓低。答案變成 <span class="t" lang="en">raises the price of the good in H and lowers it in F</span>。</p>
+    <p>價差還是 <i>t</i>，但現在是兩邊一起湊出來的。F 國跌了一些，H 國漲的就不到 <i>t</i>。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">The increase in the price in Home can be less than the amount of the tariff.<span lang="zh-Hant">本國價格上漲的幅度，可以小於關稅的金額。</span></blockquote>
+    </div>
+
+    <p>課本把兩國畫進同一張圖來說明這件事（Figure 9-4 中間那一格），用的是兩條線：</p>
+    <ul class="dots">
+      <li><strong>進口需求曲線</strong>（<span class="t" lang="en">import demand curve</span>，圖上寫 MD）：在每一個價格下，H 國想買的量減掉自己生產的量，也就是它想進口多少。價格越高，想進口的越少，所以這條線往右下走。</li>
+      <li><strong>出口供給曲線</strong>（<span class="t" lang="en">export supply curve</span>，圖上寫 XS）：在每一個價格下，F 國生產的量減掉自己要用的量，也就是它願意出口多少。價格越高，願意出口的越多，所以這條線往右上走。</li>
+    </ul>
+    <p>兩條線的交點是自由貿易的世界價格 <i>P<sub>W</sub></i>。課了關稅以後，H 國付的價格要比 F 國收到的價格高出 <i>t</i>，所以要在兩條線之間，找到上下距離剛好是 <i>t</i> 的那個位置。</p>
+
+    <figure class="fig wide rv" id="fig5">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>5</b></span>
+        <div><h4><span class="nb">大國：兩邊一起讓；</span><span class="nb">小國：出口供給線是平的，</span><span class="nb">只有自己漲</span></h4><p>切換大國和小國，再拉動關稅</p></div>
+      </header>
+      <div class="seg" role="group" aria-label="H 國的大小" id="f5-seg">
+        <button type="button" data-v="large" aria-pressed="true">H 是大國</button>
+        <button type="button" data-v="small" aria-pressed="false">H 是小國</button>
+      </div>
+      <div class="plot-host" id="f5-chart"></div>
+      <div class="legend"><span><i class="sw-l"></i>MD：H 國想進口多少</span><span><i class="sw-l sw-l--hull"></i>XS：外國願意出口多少</span><span><i class="sw-buoy"></i>黃色的直線是關稅 t</span></div>
+      <div class="fig__ctrl">
+        <label for="f5-t">每袋課多少關稅</label>
+        <input class="rng" id="f5-t" type="range" min="0" max="1.5" step="0.5" value="1">
+        <output for="f5-t" id="f5-to">1<small>元</small></output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat stat--hot"><dt>H 國的價格（點 2）</dt><dd id="f5-pt">3.5<small>元</small></dd></div>
+        <div class="stat"><dt>F 國的價格（點 3）</dt><dd id="f5-pf">2.5<small>元</small></dd></div>
+        <div class="stat"><dt>H 國的進口</dt><dd id="f5-q">3<small>萬袋</small></dd></div>
+      </dl>
+      <p class="fig__note" id="f5-note" aria-live="polite"></p>
+      <figcaption>點 1 是自由貿易，點 2 是課稅後 H 國的價格，點 3 是課稅後 F 國的價格，和課本 Figure 9-4 的編號一樣。大國面對的 XS 是斜的，所以點 3 會往下掉。從小國的角度看，不管它買多少，價格都是 <i>P<sub>W</sub></i>，XS 等於一條水平線，點 3 掉不下去，價差只能全部由點 2 往上漲出來。數字沿用圖 1 和圖 3 的例子。</figcaption>
+    </figure>
+
+    <div class="cmp wide rv">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col"><span class="sr">比較項目</span></th>
+            <th scope="col"><span lang="en">Small country</span>小國課關稅</th>
+            <th scope="col"><span lang="en">Large country</span>大國課關稅</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">外國的價格</th><td>不變，停在 <i>P<sub>W</sub></i><br><span class="t" lang="en">does not affect</span></td><td>下跌<br><span class="t" lang="en">lowers it in F</span></td></tr>
+          <tr><th scope="row">國內的價格</th><td>上漲，漲足整個 <i>t</i></td><td>上漲，但漲不到 <i>t</i></td></tr>
+          <tr><th scope="row">兩國的價差</th><td><i>t</i></td><td><i>t</i></td></tr>
+          <tr><th scope="row">關稅誰吞</th><td>全部自己吞</td><td>外國吞一部分</td></tr>
+          <tr><th scope="row">課本的圖</th><td>Figure 9-5</td><td>Figure 9-4</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>大國能把外國的價格壓低，等於讓外國人替它付了一部分的關稅。這件事讓整個國家是賺還是賠，就是下一關的主題。</p>
+
+    <h3 id="b3"><i>B3</i>關稅的兩種算法</h3>
+    <p>A1 提過，關稅有兩種算法。考卷會直接問它們的名稱，2025 期末考就考了一題。</p>
+    <ul class="dots">
+      <li><strong>從量關稅</strong>（<span class="t" lang="en">specific tariff</span>）：每一單位收固定的金額。投影片的例子是每桶石油收 3 美元。</li>
+      <li><strong>從價關稅</strong>（<span class="t" lang="en">ad valorem tariff</span>）：照貨物的價值收一個比例。投影片的例子是進口卡車收價值的 25%。</li>
+    </ul>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">A specific tariff is levied as a fixed charge for each unit of imported goods.<span lang="zh-Hant">從量關稅是對每一單位的進口品收一筆固定的金額。</span></blockquote>
+      <blockquote lang="en">An ad valorem tariff is levied as a fraction of the value of imported goods.<span lang="zh-Hant">從價關稅是照進口品價值的一個比例來收。</span></blockquote>
+      <p>老師在投影片上寫的中文是「從量關稅（定額關稅）」和「從價關稅」。分辨的方法：題目給的是每單位多少錢（<span class="t" lang="en">per unit</span>、<span class="t" lang="en">per barrel</span>），就是 <span class="t" lang="en">specific</span>；給的是百分比或價值的幾分之幾（<span class="t" lang="en">fraction of the value</span>），就是 <span class="t" lang="en">ad valorem</span>。</p>
+    </div>
+
+    <p>2025 期末考第 4 題問：每進口一支手機課 15 美分，是哪一種關稅。「每一支」加上固定的金額，所以是 <span class="t" lang="en">specific tariff</span>。</p>
+    <p>兩種算法在商品價格不一樣的時候，輕重會差很多。假設同一樣進口品有兩種課法：每個收 3 元，或是收價格的 25%。下面的表是為了說明而舉的例子，看這筆稅佔價格的幾成。佔的比例越高，進口品被墊高得越多，對國內生產者的保護就越重。</p>
+
+    <div class="tbl wide rv">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">進口品的價格</th>
+            <th scope="col"><span lang="en">Specific tariff</span>每個收 3 元</th>
+            <th scope="col"><span lang="en">Ad valorem tariff</span>收價格的 25%</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="is-hot"><th scope="row">6 元的便宜貨</th><td>收 3 元<small>佔價格的 50%</small></td><td>收 1.5 元<small>佔價格的 25%</small></td></tr>
+          <tr><th scope="row">12 元</th><td>收 3 元<small>佔價格的 25%</small></td><td>收 3 元<small>佔價格的 25%</small></td></tr>
+          <tr><th scope="row">48 元的高價貨</th><td>收 3 元<small>佔價格的 6.25%</small></td><td>收 12 元<small>佔價格的 25%</small></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>從價關稅不管東西多貴，都是價格的 25%。從量關稅收的錢不變，所以東西越便宜，它佔價格的比例越高：6 元的便宜貨被課到 50%，48 元的高價貨只有 6.25%。</p>
+    <p>老師練習題第 3 題問的就是這件事：<span class="t" lang="en">specific tariff</span> 在什麼時候給國內生產者比較多的保護。答案是國內買的是便宜貨的時候（<span class="t" lang="en">the home market buys cheaper products rather than expensive products</span>）。</p>
+  </section>
+
+  <!-- ═════════ C ═════════ -->
+  <section class="part" id="part-c" data-label="C 題目怎麼變">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">C</span>
+      <p class="eyebrow">題目會怎麼變</p>
+      <h2><span class="nb">老師換個問法，</span><span class="nb">你要知道什麼</span></h2>
+    </header>
+    <p>圈題的句子有三個地方可以換：括號裡的大小、H 國的價格往哪邊、F 國的價格怎麼樣。老師練習題的第 6 題和第 7 題，就是只差括號裡的一個字。先自己換換看，每一種組合下面都會告訴你這句話對不對，錯的話錯在哪裡。</p>
+
+    <figure class="fig wide rv morph" id="fig6">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>6</b></span>
+        <div><h4>題目變形器</h4><p>換掉句子裡紫色的三個詞</p></div>
+      </header>
+      <p class="morph__sent" lang="en">If a good is imported into (<b data-out="size">small</b>) country H from country F, then the imposition of a tariff in country H <b data-out="h">raises</b> the price in country H and <b data-out="f">does not affect</b> its price in country F.</p>
+      <div class="morph__rows">
+        <div class="morph__row">
+          <span>H 國的大小</span>
+          <div class="seg" role="group" aria-label="H 國的大小" data-slot="size">
+            <button type="button" data-v="small" aria-pressed="true" lang="en">small</button>
+            <button type="button" data-v="large" aria-pressed="false" lang="en">large</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>H 國的價格</span>
+          <div class="seg" role="group" aria-label="H 國的價格" data-slot="h">
+            <button type="button" data-v="raises" aria-pressed="true" lang="en">raises</button>
+            <button type="button" data-v="lowers" aria-pressed="false" lang="en">lowers</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>F 國的價格</span>
+          <div class="seg" role="group" aria-label="F 國的價格" data-slot="f">
+            <button type="button" data-v="does not affect" aria-pressed="true" lang="en">does not affect</button>
+            <button type="button" data-v="lowers" aria-pressed="false" lang="en">lowers</button>
+            <button type="button" data-v="raises" aria-pressed="false" lang="en">raises</button>
+          </div>
+        </div>
+      </div>
+      <div class="verdict is-true" aria-live="polite">
+        <span class="verdict__mark" aria-hidden="true">
+          <svg class="i-yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19.5 7"/></svg>
+          <svg class="i-no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6.5 6.5 17.5 17.5M17.5 6.5 6.5 17.5"/></svg>
+        </span>
+        <h5></h5><p></p>
+      </div>
+    </figure>
+
+    <div class="ways wide">
+      <article class="way rv">
+        <p class="way__no">換法 1</p>
+        <h4>換主角</h4>
+        <p>括號裡的 <span class="t" lang="en">small</span> 換成 <span class="t" lang="en">large</span>。H 國的價格一樣上漲，但 F 國的價格從「不受影響」變成「下跌」。作答前先圈出括號裡的那個字。</p>
+        <p class="src">老師練習題 Ch9 第 6 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 2</p>
+        <h4>換順序</h4>
+        <p>題目一字不改，只把選項的順序換掉。2025 期末考的正解排在 B，練習題排在 E。認的是句子 <span class="t" lang="en">does not affect its price in country F</span>，不是字母。</p>
+        <p class="src">2025 期末考第 9 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 3</p>
+        <h4>換問題：問國內的後果</h4>
+        <p>不問兩國的價格，改問課稅國自己發生什麼事。對的只有這幾件：國內價格上升、生產增加、消費減少、進口減少、政府有關稅收入。方向相反的和說得太滿的都刪掉。</p>
+        <p class="src">老師練習題 Ch9 第 4 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 4</p>
+        <h4>換問題：問關稅的種類</h4>
+        <p>給一個例子問是哪一種，或給名稱問定義。每單位固定金額是 <span class="t" lang="en">specific</span>，價值的一個比例是 <span class="t" lang="en">ad valorem</span>。再進一步會問：<span class="t" lang="en">specific tariff</span> 對便宜的商品保護比較重。</p>
+        <p class="src">老師練習題 Ch9 第 1、2、3 題、2025 期末考第 4 題</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ D ═════════ -->
+  <section class="part" id="part-d" data-label="D 一頁整理">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">D</span>
+      <p class="eyebrow">一頁整理</p>
+      <h2>考前只看這一頁</h2>
+    </header>
+
+    <div class="sheet rv">
+      <ol>
+        <li><span class="t" lang="en">Tariff</span> 是進口時課的稅。課稅後兩國的價格相差一個 <span class="t" lang="en">t</span>：<i>P<sub>T</sub></i> − <i>P<sub>T</sub>*</i> = <i>t</i>，不管大國小國都成立。</li>
+        <li><span class="t" lang="en">Small country</span> 動不了世界價格。F 國的價格不變（<span class="t" lang="en">does not affect</span>），H 國的價格漲足整個關稅：<i>P<sub>T</sub></i> = <i>P<sub>W</sub></i> + <i>t</i>。</li>
+        <li><span class="t" lang="en">Large country</span> 會把外國的價格壓低。H 國上漲、F 國下跌，H 國漲的幅度小於 <i>t</i>。</li>
+        <li>課稅國不論大小：國內價格上升，生產增加，消費減少，進口減少，政府有關稅收入。</li>
+        <li>每單位固定金額是 <span class="t" lang="en">specific tariff</span>，價值的一個比例是 <span class="t" lang="en">ad valorem tariff</span>。<span class="t" lang="en">Specific tariff</span> 對便宜的商品保護比較重。</li>
+      </ol>
+    </div>
+
+    <p class="subhead wide">名詞解釋可以這樣寫</p>
+    <div class="terms wide">
+      <article class="term rv">
+        <h4 lang="en">Tariff</h4>
+        <p class="term__zh">關稅</p>
+        <p>商品進口時政府課的稅。它讓進口國的國內價格上升，國內生產增加、消費減少、進口減少，政府有關稅收入。</p>
+        <p class="en" lang="en">A tariff is a tax levied when a good is imported. It raises the price of the good in the importing country and gives the government tariff revenue.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Specific tariff</h4>
+        <p class="term__zh">從量關稅</p>
+        <p>對每一單位進口品收固定金額的關稅，例如每桶石油 3 美元。商品越便宜，同一筆稅相對越重。</p>
+        <p class="en" lang="en">A tariff levied as a fixed charge for each unit of imported goods, for example $3 per barrel of oil.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Ad valorem tariff</h4>
+        <p class="term__zh">從價關稅</p>
+        <p>照進口品價值的一個比例來收的關稅，例如進口卡車價值的 25%。商品越貴，繳的稅越多，但比例不變。</p>
+        <p class="en" lang="en">A tariff levied as a fraction of the value of imported goods, for example a 25% tariff on the value of imported trucks.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Small country</h4>
+        <p class="term__zh">小國</p>
+        <p>在某項商品的世界市場上，需求只佔很小一部分、影響不了世界價格的國家。它課關稅時，外國價格不變，國內價格漲足整個關稅。相對的是 large country，進口量大到會把外國價格壓低。</p>
+        <p class="en" lang="en">A country whose demand is an insignificant part of world demand, so it has no effect on the world price. Its tariff raises the home price by the full amount of the tariff.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Import demand curve</h4>
+        <p class="term__zh">進口需求曲線</p>
+        <p>在每一個價格下，本國消費者的需求量減去本國生產者的供給量，也就是本國想進口多少（MD = D − S）。價格越高，想進口的越少，所以向右下傾斜。</p>
+        <p class="en" lang="en">The difference between the quantity that Home consumers demand and the quantity that Home producers supply, at each price. It is downward sloping.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Export supply curve</h4>
+        <p class="term__zh">出口供給曲線</p>
+        <p>在每一個價格下，外國生產者的供給量減去外國消費者的需求量，也就是外國願意出口多少（XS = S* − D*）。價格越高，願意出口的越多，所以向右上傾斜。</p>
+        <p class="en" lang="en">The difference between the quantity that Foreign producers supply and the quantity that Foreign consumers demand, at each price. It is upward sloping.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ E ═════════ -->
+  <section class="part" id="part-e" data-label="E 做題">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">E</span>
+      <p class="eyebrow">做題</p>
+      <h2><span class="nb">換你了：</span><span class="nb">1 題圈題，</span><span class="nb">5 題變化題</span></h2>
+    </header>
+
+    <div class="gate" id="gate">
+      <h3>都讀完了嗎</h3>
+      <p><span class="nb">題目是考卷上的英文原文，</span><span class="nb">可以隨時打開中文對照。</span><span class="nb">每答一題，會逐一解釋每個選項。</span></p>
+      <div class="gate__list">
+        <span class="src src--circled">老師圈題 1 題</span>
+        <span class="src">老師練習題 4 題</span>
+        <span class="src src--exam">2025 期末考 1 題</span>
+      </div>
+      <button class="btn" id="gate-btn" type="button">開始做題<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+
+    <div class="quiz" id="quiz" hidden></div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  內容依據 Krugman, Obstfeld and Melitz《International Economics: Theory and Policy》第 12 版第 9 章，以及老師的上課投影片與練習題。
+</footer>
+
+<script src="js/stops.js"></script>
+<script src="js/site.js"></script>
+<script src="js/figs.js"></script>
+<script src="js/l11.js"></script>
+</body>
+</html>

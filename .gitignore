@@ -1,0 +1,4 @@
+qa/
+.claude/
+*.pyc
+__pycache__/

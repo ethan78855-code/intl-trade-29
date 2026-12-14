@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-ch="10">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 17 關｜最適關稅：關稅不高不低，福利最大｜國貿通關</title>
+<meta name="description" content="國貿期末 29 題，一題一關。第 17 關：老師圈題 Ch10 第 6 題，大國的最適關稅與禁止性關稅。">
+<meta name="theme-color" content="#BE185D">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('gm29.theme'); } catch (e) {}
+  if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t;
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Big+Shoulders+Stencil+Display:wght@900&family=LXGW+WenKai+TC&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<style>
+/* 第 17 關專用：名詞解釋的英文示範 */
+.l17-ans { margin: 26px 0; padding: 20px 22px 22px; border-radius: 12px; border: 2px solid var(--box); background: var(--paper); }
+.l17-ans__label { margin: 0; font-size: 14px; font-weight: 900; letter-spacing: .08em; color: var(--box-ink); }
+.l17-ans__term { margin: 6px 0 0; font-family: var(--f-en); font-size: 24px; font-weight: 600; line-height: 1.3; }
+.l17-ans__term span { margin-left: 10px; font-family: var(--f-body); font-size: 18px; font-weight: 700; color: var(--steel); }
+.l17-ans ol { margin: 14px 0 0; padding: 0; list-style: none; counter-reset: l17; }
+.l17-ans li { counter-increment: l17; position: relative; padding: 12px 0 12px 40px; border-top: 1px solid var(--line); }
+.l17-ans li::before { content: counter(l17); position: absolute; left: 0; top: 13px; width: 26px; height: 26px; border-radius: 50%; background: var(--box); color: var(--paper); font-family: var(--f-code); font-weight: 800; font-size: 16px; line-height: 26px; text-align: center; }
+.l17-ans li p { margin: 0; }
+.l17-ans li p[lang="en"] { font-family: var(--f-en); font-size: 17.5px; line-height: 1.6; }
+.l17-ans li p + p { margin-top: 4px; font-size: 15px; line-height: 1.7; color: var(--steel); }
+</style>
+</head>
+<body data-stop="17">
+
+<div class="bar">
+  <a class="bar__brand" href="index.html"><span class="bar__glyph" aria-hidden="true"></span>國貿通關</a>
+  <div class="bar__where">
+    <span class="bar__stop">17 / 29</span>
+    <span class="bar__part" id="bar-part">最適關稅</span>
+  </div>
+  <button class="bar__theme" id="theme-btn" type="button" aria-label="切換深色或淺色">
+    <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>
+    <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg>
+  </button>
+  <span class="bar__read" aria-hidden="true"></span>
+</div>
+
+<div class="hero-wrap">
+  <header class="boxhero">
+    <div class="boxhero__rail" aria-hidden="true"></div>
+    <div class="boxhero__body">
+      <div class="boxhero__code" aria-hidden="true">CH10·Q06<small>17 / 29</small></div>
+      <div>
+        <p class="boxhero__chips"><span class="chip chip--solid">第 17 關</span><span class="chip chip--line">老師圈題 Ch10 第 6 題</span></p>
+        <h1 style="--h1n:7">關稅不高不低，<br>福利最大</h1>
+        <p class="boxhero__sub">最適關稅<span lang="en">Optimum tariff</span></p>
+        <dl class="plate">
+          <div><dt>閱讀</dt><dd>14<small>分鐘</small></dd></div>
+          <div><dt>互動圖</dt><dd>5<small>張</small></dd></div>
+          <div><dt>題目</dt><dd>5<small>題</small></dd></div>
+        </dl>
+      </div>
+      <svg class="boxhero__curve" viewBox="0 0 440 290" role="img" aria-label="福利對關稅率的曲線：從自由貿易開始，關稅提高時福利先上升，在最適關稅 t_o 到達山頂，之後下降，到禁止性關稅 t_p 掉到不貿易的水準，再高也一樣。">
+        <path class="hc-axis" d="M40 14V250H436"/>
+        <text class="hc-cap" x="50" y="20">National welfare</text>
+        <path class="hc-dash" d="M40 97.5H416"/>
+        <path class="hc-line" d="M40 97.5 63.5 81.1 87 69.4 110.5 62.3 134 60 157.5 62.3 181 69.4 204.5 81.1 228 97.5 251.5 118.6 275 144.4 298.5 174.8 322 210H416"/>
+        <path class="hc-dash" d="M134 68V250M322 218V250"/>
+        <text class="hc-cap" x="134" y="88" text-anchor="middle">e &gt; b + d</text>
+        <g class="hc-pt"><circle class="hc-dot" cx="40" cy="97.5" r="8"/><text class="hc-cap" x="52" y="124">Free trade</text></g>
+        <g class="hc-pt"><circle class="hc-dot" cx="134" cy="60" r="8"/><text class="hc-cap" x="154" y="44">Optimum tariff</text><text class="hc-mid" x="134" y="276" text-anchor="middle">t<tspan class="hc-cap" dy="5">o</tspan></text></g>
+        <g class="hc-pt"><circle class="hc-dot" cx="322" cy="210" r="8"/><text class="hc-cap" x="416" y="198" text-anchor="end">No trade</text><text class="hc-mid" x="322" y="276" text-anchor="middle">t<tspan class="hc-cap" dy="5">p</tspan></text></g>
+        <text class="hc-cap" x="430" y="240" text-anchor="end">Tariff rate</text>
+      </svg>
+    </div>
+    <div class="boxhero__rail" aria-hidden="true"></div>
+  </header>
+</div>
+
+<nav class="route" aria-label="這一關的路線">
+  <ol>
+    <li><a href="#part-a" data-part="a"><b>A</b>需要的知識</a></li>
+    <li><a href="#part-b" data-part="b"><b>B</b>周圍的知識</a></li>
+    <li><a href="#part-c" data-part="c"><b>C</b>題目怎麼變</a></li>
+    <li><a href="#part-d" data-part="d"><b>D</b>一頁整理</a></li>
+    <li><a href="#part-e" data-part="e"><b>E</b>做題</a></li>
+  </ol>
+</nav>
+
+<main class="lesson">
+
+  <section class="intro">
+    <p class="lead">上一關的結論是：小國拿掉關稅，兩個三角形的損失就消失，所以自由貿易最好。Ch10 接著問反方向的問題：有沒有哪一種國家，課一點關稅<mark>反而比自由貿易更好</mark>？</p>
+    <p>答案是大國，而且只在關稅「不高不低」的時候。讓全國福利最大的那個稅率，叫<strong>最適關稅</strong>（<span class="t" lang="en">optimum tariff</span>）。老師圈的這一題只有一行，四個選項是「小關稅、大關稅」配上「小國、大國」的四種組合。這個名詞在 2025 期末考也出現在名詞解釋，所以這一關除了選擇題，也會教你怎麼用英文寫出它的意思。</p>
+    <div class="takeaway">
+      <h2>讀完這一關，你會</h2>
+      <ul>
+        <li>看懂大國課關稅的帳 e − (b + d)，以及為什麼小關稅時 e 比較大</li>
+        <li>畫得出福利對關稅率的曲線，分得出 <span class="t" lang="en">optimum tariff</span> 和 <span class="t" lang="en">prohibitive tariff</span></li>
+        <li>用英文寫出 Optimum Tariff 的名詞解釋，並知道小國為什麼用不上它</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═════════ A ═════════ -->
+  <section class="part" id="part-a" data-label="A 需要的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">A</span>
+      <p class="eyebrow">這題需要的知識</p>
+      <h2><span class="nb">一塊賺、兩塊賠，</span><span class="nb">看它們怎麼長大</span></h2>
+    </header>
+
+    <h3 id="a1"><i>A1</i><span><span class="nb">複習：</span><span class="nb">大國課關稅的帳</span></span></h3>
+    <p>第 12 關算過大國課關稅的帳，這裡用一個為了說明而舉的例子快速複習。某個大國的進口品，國內需求是 <i>P</i> = 12 − <i>Q</i>，國內供給是 <i>P</i> = 2 + <i>Q</i>，自由貿易時世界價格是 4。這時國內想買 8 個、自己生產 2 個，所以進口 6 個。</p>
+    <p>現在每單位課 2 元關稅。小國的話，國內價格會漲足 2 元。但這是<strong>大國</strong>（<span class="t" lang="en">large country</span>），它一少買，外國賣家就得降價求售。在這個例子裡，關稅由兩邊各吸收一半：國內價格從 4 漲到 5，外國賣家實際拿到的價格從 4 降到 3。</p>
+    <p>這樣一來，全國的帳分成四個人：</p>
+    <ul class="dots">
+      <li><strong>消費者</strong>：價格變貴，損失 a + b + c + d。</li>
+      <li><strong>生產者</strong>：可以賣比較貴，得到 a。</li>
+      <li><strong>政府</strong>：收到關稅收入 c + e。其中 e 是外國賣家降價吞下去的部分，等於從外國賺來的。</li>
+      <li><strong>全國加總</strong>：a 和 c 只是從消費者轉到別人手上，互相抵掉。剩下的就是 <mark>e − (b + d)</mark>。</li>
+    </ul>
+    <p>b 叫<strong>生產扭曲</strong>（<span class="t" lang="en">production distortion</span>），國內多生產了一些成本比世界價格高的東西；d 叫<strong>消費扭曲</strong>（<span class="t" lang="en">consumption distortion</span>），消費者少買了一些本來值得買的東西。兩塊合起來叫<strong>效率損失</strong>（<span class="t" lang="en">efficiency loss</span>）。e 叫<strong>貿易條件利得</strong>（<span class="t" lang="en">terms of trade gain</span>）：進口品在世界市場上變便宜了，同樣的東西用比較少的錢就買得到。</p>
+
+    <figure class="fig wide rv" id="fig1">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>1</b></span>
+        <div><h4><span class="nb">大國課關稅，</span><span class="nb">綠色的 e 是賺，</span><span class="nb">紅色的 b、d 是賠</span></h4><p>拉滑桿改變每單位關稅，看右邊三條的長短</p></div>
+      </header>
+      <div class="split">
+        <div class="plot-host" id="f1-chart"></div>
+        <div id="f1-bars"></div>
+      </div>
+      <div class="legend"><span><i class="sw-box"></i>a 轉給生產者</span><span><i class="sw-stop"></i>b、d 效率損失</span><span><i class="sw-buoy"></i>c 關稅收入（國內付的）</span><span><i class="sw-go"></i>e 貿易條件利得</span></div>
+      <div class="fig__ctrl">
+        <label for="f1-t">每單位關稅</label>
+        <input class="rng" id="f1-t" type="range" min="0" max="6" step="0.5" value="2">
+        <output for="f1-t" id="f1-to">2</output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>國內價格 P<sub>T</sub></dt><dd id="f1-p1">5</dd></div>
+        <div class="stat"><dt>外國價格 P<sub>T</sub>*</dt><dd id="f1-pf">3</dd></div>
+        <div class="stat"><dt>進口量</dt><dd id="f1-m">4<small>個</small></dd></div>
+        <div class="stat stat--hot"><dt>全國福利變化</dt><dd id="f1-w">+3</dd></div>
+      </dl>
+      <p class="fig__note" id="f1-note" aria-live="polite"></p>
+      <figcaption>一開始的關稅是 2 元：e 是 4，b + d 只有 1，全國賺 3。拉回 1 元，e 是 2.5，b + d 只剩 0.25。再把關稅慢慢拉高，綠色的 e 先變長、後來又變短，紅色的 b + d 卻一路越長越快。拉到 6 元時進口完全消失，e 歸零，只剩紅色。</figcaption>
+    </figure>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">For a "large" country, a tariff lowers the price of imports in world markets and generates a terms of trade gain.<span lang="zh-Hant">對「大國」來說，關稅會壓低進口品在世界市場的價格，產生貿易條件利得。</span></blockquote>
+      <blockquote lang="en">This benefit may exceed the losses caused by distortions in production and consumption.<span lang="zh-Hant">這個好處可能超過生產和消費扭曲造成的損失。</span></blockquote>
+      <p>老師在這張投影片旁邊寫的就是「大國課關稅 e − (b + d)」。注意是 <span class="t" lang="en">may exceed</span>，可能超過，不是一定超過。什麼時候超過，就是下一小節要講的。</p>
+    </div>
+
+    <h3 id="a2"><i>A2</i><span><span class="nb">為什麼關稅小的時候，</span><span class="nb">e 比較大</span></span></h3>
+    <p>圖 1 裡最關鍵的現象是：關稅很小的時候，綠色的 e 遠比紅色的 b + d 大。原因在形狀。</p>
+
+    <div class="quick" data-right="c">
+      <p class="quick__label">先猜猜看</p>
+      <p class="quick__q">關稅從 1 元加倍成 2 元，b + d 這兩個三角形的面積會變成幾倍？</p>
+      <div class="quick__opts"><button type="button" data-k="a">一樣</button><button type="button" data-k="b">2 倍</button><button type="button" data-k="c">4 倍</button></div>
+      <p class="quick__why" hidden>三角形的底和高都跟著關稅變成 2 倍，面積是 2 × 2 = 4 倍：從 0.25 變成 1。</p>
+    </div>
+
+    <ul class="dots">
+      <li><strong>e 是長方形</strong>：高是外國價格被壓低多少，寬是進口量。關稅小的時候，進口量幾乎沒減少，所以 e 大約跟著關稅<strong>等比例</strong>變大。</li>
+      <li><strong>b、d 是三角形</strong>：底是多生產或少消費的量，高是國內價格漲了多少，兩個都跟著關稅變大。所以面積是關稅的<strong>平方</strong>：關稅變 2 倍，三角形變 4 倍。</li>
+    </ul>
+    <p>一個跟著 <i>t</i> 長，一個跟著 <i>t</i><sup>2</sup> 長。<i>t</i> 很小的時候，<i>t</i><sup>2</sup> 小得多（0.1 的平方只有 0.01），所以<mark>第一小段關稅一定是賺的</mark>。但 <i>t</i><sup>2</sup> 遲早追上來，而且 e 還有另一個問題：關稅越高，進口越少，長方形越來越扁，到進口歸零時 e 也跟著歸零。</p>
+
+    <figure class="fig wide rv" id="fig2">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>2</b></span>
+        <div><h4><span class="nb">e 先長後縮，</span><span class="nb">b + d 越長越快</span></h4><p>拉滑桿或直接在圖上左右拖曳，看兩條線之間的距離</p></div>
+      </header>
+      <div id="f2-chart"></div>
+      <div class="legend"><span><i class="sw-l sw-l--go"></i>e 貿易條件利得</span><span><i class="sw-l sw-l--hull"></i>b + d 效率損失</span></div>
+      <div class="fig__ctrl">
+        <label for="f2-t">每單位關稅</label>
+        <input class="rng" id="f2-t" type="range" min="0" max="6" step="0.5" value="1">
+        <output for="f2-t" id="f2-to">1</output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>e</dt><dd id="f2-e">2.5</dd></div>
+        <div class="stat"><dt>b + d</dt><dd id="f2-bd">0.25</dd></div>
+        <div class="stat stat--hot"><dt>e − (b + d)</dt><dd id="f2-w">+2.25</dd></div>
+      </dl>
+      <figcaption>兩條線的垂直距離就是全國福利的變化。綠線在上面（關稅 0 到 4）全國賺，黑線在上面（4 以上）全國賠。距離最大的地方在關稅 2：e = 4、b + d = 1，賺 3。數字和圖 1 是同一個例子。</figcaption>
+    </figure>
+
+    <div class="tbl wide rv"><table>
+      <thead><tr><th scope="col">每單位關稅</th><th scope="col">國內價格<span lang="en">P<sub>T</sub></span></th><th scope="col">外國價格<span lang="en">P<sub>T</sub>*</span></th><th scope="col">進口量</th><th scope="col">e</th><th scope="col">b + d</th><th scope="col">全國福利<span lang="en">e − (b + d)</span></th></tr></thead>
+      <tbody>
+        <tr><th scope="row">0（自由貿易）</th><td>4</td><td>4</td><td>6</td><td>0</td><td>0</td><td class="flat">0</td></tr>
+        <tr><th scope="row">1</th><td>4.5</td><td>3.5</td><td>5</td><td>2.5</td><td>0.25</td><td class="up">+2.25</td></tr>
+        <tr class="is-hot"><th scope="row">2（最適）</th><td>5</td><td>3</td><td>4</td><td>4</td><td>1</td><td class="up">+3</td></tr>
+        <tr><th scope="row">3</th><td>5.5</td><td>2.5</td><td>3</td><td>4.5</td><td>2.25</td><td class="up">+2.25</td></tr>
+        <tr><th scope="row">4</th><td>6</td><td>2</td><td>2</td><td>4</td><td>4</td><td class="flat">0</td></tr>
+        <tr><th scope="row">5</th><td>6.5</td><td>1.5</td><td>1</td><td>2.5</td><td>6.25</td><td class="down">−3.75</td></tr>
+        <tr><th scope="row">6（禁止性）</th><td>7</td><td>1</td><td>0</td><td>0</td><td>9</td><td class="down">−9</td></tr>
+      </tbody>
+    </table></div>
+    <p>表裡每一列都可以自己驗算。例如關稅 2：e = (4 − 3) × 4 = 4；b 和 d 各是 ½ × 1 × 1 = 0.5，合起來 1；福利 4 − 1 = 3。</p>
+
+    <aside class="tag">
+      <p class="tag__label">白話說</p>
+      <p>關稅像是跟外國殺價。殺一點點，對方還願意賣，你省下的錢很實在；殺太兇，對方乾脆不賣了，你什麼都省不到，還得自己用高成本去做。</p>
+    </aside>
+
+    <h3 id="a3"><i>A3</i><span><span class="nb">福利對關稅率的曲線：</span><span class="nb">課本 Figure 10-2</span></span></h3>
+    <p>把每一個關稅對應的全國福利畫成一條線，橫軸是關稅率，縱軸是全國福利，就是課本 Figure 10-2 的最適關稅圖。這條線有三個要記的點：</p>
+    <ul class="dots">
+      <li><strong>起點：自由貿易</strong>（<span class="t" lang="en">free trade</span>），關稅是 0。</li>
+      <li><strong>山頂：最適關稅</strong> <i>t</i><sub>o</sub>（<span class="t" lang="en">optimum tariff</span>），全國福利最大的稅率。老師在圖上寫「福利最大」。</li>
+      <li><strong>掉到底：禁止性關稅</strong> <i>t</i><sub>p</sub>（<span class="t" lang="en">prohibitive tariff rate</span>），高到完全沒有進口。之後再提高關稅也沒差，因為已經沒東西可以課稅，福利停在<strong>自給自足</strong>（<span class="t" lang="en">no trade, autarky</span>）的水準，比自由貿易還低。</li>
+    </ul>
+
+    <figure class="fig wide rv" id="fig3">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>3</b></span>
+        <div><h4><span class="nb">大國的福利先升後降，</span><span class="nb">小國一路往下</span></h4><p>拉滑桿或在圖上拖曳；切換大國和小國，比較兩條線</p></div>
+      </header>
+      <div class="seg" role="group" aria-label="國家大小" id="f3-size">
+        <button type="button" data-v="large" aria-pressed="true">大國</button>
+        <button type="button" data-v="small" aria-pressed="false">小國</button>
+      </div>
+      <div id="f3-chart"></div>
+      <div class="legend"><span><i class="sw-l"></i>現在選的國家</span><span><i class="sw-l sw-l--dash"></i>另一種國家</span></div>
+      <div class="fig__ctrl">
+        <label for="f3-t">每單位關稅</label>
+        <input class="rng" id="f3-t" type="range" min="0" max="8" step="0.5" value="2">
+        <output for="f3-t" id="f3-to">2</output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>進口量</dt><dd id="f3-m">4<small>個</small></dd></div>
+        <div class="stat"><dt>最適關稅</dt><dd id="f3-o">2</dd></div>
+        <div class="stat"><dt>禁止性關稅</dt><dd id="f3-p">6</dd></div>
+        <div class="stat stat--hot"><dt>全國福利變化</dt><dd id="f3-w">+3</dd></div>
+      </dl>
+      <p class="fig__note" id="f3-note" aria-live="polite"></p>
+      <figcaption>縱軸是和自由貿易相比，全國福利多了或少了多少。大國的線先往上爬，在關稅 2 到達山頂，關稅 4 回到和自由貿易一樣，6 掉到自給自足的 −9，之後是平的。小國沒有 e，一課關稅就往下掉，最適關稅是 0；它的禁止性關稅是 3，因為國內價格會漲足整個關稅，從 4 漲到 7 就沒有進口了。</figcaption>
+    </figure>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">But at some tariff rate, the national welfare will begin to decrease as the economic efficiency loss exceeds the terms of trade gain.<span lang="zh-Hant">但到了某個稅率，效率損失超過貿易條件利得，全國福利就開始下降。</span></blockquote>
+      <blockquote lang="en">A tariff rate that completely prohibits imports leaves a country worse off, but tariff rate tO may exist that maximizes national welfare: an optimum tariff.<span lang="zh-Hant">完全禁止進口的關稅率會讓國家變差，但可能存在一個讓全國福利最大的關稅率 t<sub>o</sub>：最適關稅。</span></blockquote>
+      <p>第一句的前面，投影片先說了小關稅會讓大國的全國福利增加（<span class="t" lang="en">increase in national welfare for a large country</span>）。兩句合起來，就是圖 3 那條先升後降的線。</p>
+    </div>
+
+    <h3 id="a4"><i>A4</i>對回老師圈的這一題</h3>
+    <p>題目問：<span class="t" lang="en">The optimum tariff is most likely to apply to</span>，最適關稅最可能適用在哪一種情況。選項是兩個問題的組合：誰來課（<span class="t" lang="en">small country</span> 或 <span class="t" lang="en">large country</span>）、課多少（<span class="t" lang="en">small tariff</span> 或 <span class="t" lang="en">large tariff</span>）。兩個問題分開答：</p>
+    <div class="cards wide rv">
+      <div class="card card--box">
+        <h5>誰來課：大國</h5>
+        <p lang="en">a large country</p>
+        <p class="card__big">e &gt; 0<small>才有得賺</small></p>
+        <p>只有大國壓得動世界價格，才有 e。小國的 e 永遠是 0，課任何關稅都只剩 b + d，最好的稅率就是 0。</p>
+      </div>
+      <div class="card card--box">
+        <h5>課多少：小關稅</h5>
+        <p lang="en">a small tariff</p>
+        <p class="card__big">t<sub>o</sub><small>在山頂</small></p>
+        <p>e 跟著 <i>t</i> 長，b + d 跟著 <i>t</i><sup>2</sup> 長。稅率小的時候賺，太大就賠，高到禁止進口時退回自給自足。</p>
+      </div>
+    </div>
+    <p>兩個合起來，答案是 <span class="t" lang="en">a small tariff imposed by a large country</span>。這裡的 small 是相對的：最適關稅是正的，但比禁止性關稅低得多。在我們的例子裡，最適關稅 2 只有禁止性關稅 6 的三分之一。</p>
+
+    <div class="key">
+      <p class="key__label">一句話記住</p>
+      <p>最適關稅只屬於 <span class="t" lang="en">large country</span>，而且是 <span class="t" lang="en">small tariff</span>：第一小段關稅的 <span class="t" lang="en">terms of trade gain</span> 大於 <span class="t" lang="en">efficiency loss</span>，太高就反過來。</p>
+    </div>
+  </section>
+
+  <!-- ═════════ B ═════════ -->
+  <section class="part" id="part-b" data-label="B 周圍的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">B</span>
+      <p class="eyebrow">周圍的相關知識</p>
+      <h2><span class="nb">曲線的另一端，</span><span class="nb">和它的限制</span></h2>
+    </header>
+    <p>這一題的錯誤選項不是亂寫的，每一個都對應到一個真的觀念。把它們也弄懂，題目換個方向問就不會被騙。</p>
+
+    <h3 id="b1"><i>B1</i><span><span class="nb">禁止性關稅：</span><span class="nb">高到沒有進口</span></span></h3>
+    <p>圈題的選項 D 是「大國課大關稅」。關稅大到一個程度，國內價格漲到和不貿易時一樣，就再也沒有人進口。這個稅率叫<strong>禁止性關稅</strong>（<span class="t" lang="en">prohibitive tariff</span>）。<span class="t" lang="en">Prohibitive</span> 的意思是「把進口擋掉」，<mark>是關稅禁止了進口，不是政府禁止了這個關稅</mark>。</p>
+    <p>在我們的例子裡，不貿易時國內價格是 7（12 − <i>Q</i> = 2 + <i>Q</i>，<i>Q</i> = 5，<i>P</i> = 7）。大國的國內價格只吸收一半的關稅，要從 4 漲到 7 得課 6 元，所以禁止性關稅是 6。這時：</p>
+    <ul class="dots">
+      <li>進口是 0，所以關稅收入 c + e 都是 0，e 這塊賺頭也沒了。</li>
+      <li>b + d 長成整個貿易利得的三角形：½ × (7 − 4) × (8 − 2) = 9。</li>
+      <li>全國福利等於自給自足，比自由貿易少 9。投影片說的 <span class="t" lang="en">leaves a country worse off</span> 就是這個意思。</li>
+    </ul>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p>錯誤選項會玩 <span class="t" lang="en">prohibit</span> 這個字，例如「低到政府禁止使用」。記住它只有一個意思：<span class="t" lang="en">so high that it eliminates imports</span>。</p>
+    </div>
+
+    <h3 id="b2"><i>B2</i><span><span class="nb">最適關稅的兩個限制：</span><span class="nb">小國用不上，大國怕報復</span></span></h3>
+    <p><strong>小國用不上。</strong>小國的進口量只是世界的一小部分，少買一點外國賣家根本不在乎，世界價格不動，所以沒有 e。這就是上一關的結論：</p>
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">National welfare of a small country is highest with free trade.<span lang="zh-Hant">小國的全國福利在自由貿易時最高。</span></blockquote>
+    </div>
+    <p>換成這一關的話說：小國的最適關稅是 0。圖 3 切到小國就看得到，線從起點就往下走。</p>
+    <p><strong>大國怕報復。</strong>大國的 e 是從外國賣家身上拿來的，所以它賺的是<strong>別國的損失</strong>（<span class="t" lang="en">at the expense of other countries</span>）。被壓價的國家不會乖乖接受，它可以對大國的出口也課關稅。老師在這張投影片的 <span class="t" lang="en">retaliate</span> 旁邊寫了「報復」。</p>
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">For some countries like the U.S. (large country), an import tariff and/or export tax could improve national welfare at the expense of other countries.<span lang="zh-Hant">對美國這種大國來說，進口關稅或出口稅可能讓全國福利上升，代價由其他國家承擔。</span></blockquote>
+      <blockquote lang="en">But this argument ignores the likelihood that other countries may retaliate against large countries by enacting their own trade restrictions.<span lang="zh-Hant">但這個論點忽略了其他國家很可能會報復，對大國實施它們自己的貿易限制。</span></blockquote>
+    </div>
+    <p>同樣的道理也可以用在出口：大國課<strong>出口稅</strong>（<span class="t" lang="en">export tax</span>，投影片說它是 <span class="t" lang="en">a negative export subsidy</span>），少賣一點，可以把出口品的世界價格抬高，改善貿易條件。和進口關稅一樣，存在一個讓福利最大的出口稅率；高到完全沒有出口，國家就變差。</p>
+
+    <h3 id="b3"><i>B3</i><span><span class="nb">反過來：</span><span class="nb">外國補貼出口，進口國賺</span></span></h3>
+    <p>大國課關稅賺錢，是因為進口品變便宜了。照這個邏輯，如果外國自己出錢把東西變便宜，進口國也會受益。練習題第 4 題考的就是這個：美國補貼自己的穀物農民，日本會不會賺？</p>
+    <p>第 14 關學過，出口補貼會壓低出口品的世界價格。小麥變便宜，對日本來說：</p>
+    <ul class="dots">
+      <li>日本的消費者多得到消費者剩餘。</li>
+      <li>日本的麥農要跟著降價，損失生產者剩餘。</li>
+      <li>誰比較大，看日本是買得多還是種得多。<mark>只要日本是小麥的淨進口國</mark>（<span class="t" lang="en">net importer of wheat</span>），消費者的利得就大於麥農的損失。</li>
+    </ul>
+
+    <figure class="fig wide rv" id="fig4">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>4</b></span>
+        <div><h4><span class="nb">世界價格下跌，</span><span class="nb">淨進口國賺、</span><span class="nb">淨出口國賠</span></h4><p>先選日本是哪一種國家，再拉滑桿讓小麥的世界價格下跌</p></div>
+      </header>
+      <div class="seg" role="group" aria-label="日本的小麥" id="f4-who">
+        <button type="button" data-v="imp" aria-pressed="true">日本是淨進口國</button>
+        <button type="button" data-v="exp" aria-pressed="false">假設日本是淨出口國</button>
+      </div>
+      <div id="f4-chart"></div>
+      <div class="legend"><span><i class="sw-box"></i>麥農少賺、消費者多得（互相抵掉）</span><span><i class="sw-go"></i>日本淨賺</span><span><i class="sw-stop"></i>日本淨賠</span></div>
+      <div class="fig__ctrl">
+        <label for="f4-s">世界價格下跌</label>
+        <input class="rng" id="f4-s" type="range" min="0" max="1.5" step="0.25" value="1">
+        <output for="f4-s" id="f4-so">1</output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>消費者多得</dt><dd id="f4-cs">+6.5</dd></div>
+        <div class="stat"><dt>麥農少賺</dt><dd id="f4-ps">−3.5</dd></div>
+        <div class="stat stat--hot"><dt>日本整體</dt><dd id="f4-w">+3</dd></div>
+      </dl>
+      <figcaption>為了說明而舉的例子：日本的小麥需求 <i>P</i> = 10 − <i>Q</i>、供給 <i>P</i> = <i>Q</i>，不貿易時價格是 5。淨進口國的世界價格在 5 以下（這裡從 4 開始），淨出口國在 5 以上（這裡從 7 開始）。粉紅色那一塊是麥農少賺、轉到消費者手上的錢；多出來的那一塊，淨進口國是綠的，淨出口國是紅的。</figcaption>
+    </figure>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">We learned in Chapter 9 that subsidies lower the world price of products.<span lang="zh-Hant">我們在第 9 章學過，補貼會壓低產品的世界價格。</span></blockquote>
+      <blockquote lang="en">Subsidies harm farmers in poor countries who compete with farmers in rich countries.<span lang="zh-Hant">補貼會傷害窮國裡和富國農民競爭的農民。</span></blockquote>
+      <p>這兩句出自 Ch10 最後的「富國的農業補貼會傷害窮國嗎」：進口國的消費者受益，和補貼農產品競爭的農民受害。整個國家賺不賺，看圖 4。</p>
+    </div>
+  </section>
+
+  <!-- ═════════ C ═════════ -->
+  <section class="part" id="part-c" data-label="C 題目怎麼變">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">C</span>
+      <p class="eyebrow">題目會怎麼變</p>
+      <h2><span class="nb">老師換個問法，</span><span class="nb">你要知道什麼</span></h2>
+    </header>
+    <p>這一題的句子本身就是兩個可以換的詞拼起來的。先自己把四種組合都試一次，每一種下面都會告訴你這句話對不對、錯在哪一個詞。</p>
+
+    <figure class="fig wide rv morph" id="fig5">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>5</b></span>
+        <div><h4>題目變形器</h4><p>換掉句子裡的兩個詞</p></div>
+      </header>
+      <p class="morph__sent" lang="en">The optimum tariff is most likely to apply to a <b data-out="size">small</b> tariff imposed by a <b data-out="who">large</b> country.</p>
+      <div class="morph__rows">
+        <div class="morph__row">
+          <span>課多少</span>
+          <div class="seg" role="group" aria-label="關稅大小" data-slot="size">
+            <button type="button" data-v="small" aria-pressed="true" lang="en">small</button>
+            <button type="button" data-v="large" aria-pressed="false" lang="en">large</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>誰來課</span>
+          <div class="seg" role="group" aria-label="國家大小" data-slot="who">
+            <button type="button" data-v="large" aria-pressed="true" lang="en">large</button>
+            <button type="button" data-v="small" aria-pressed="false" lang="en">small</button>
+          </div>
+        </div>
+      </div>
+      <div class="verdict is-true" aria-live="polite">
+        <span class="verdict__mark" aria-hidden="true">
+          <svg class="i-yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19.5 7"/></svg>
+          <svg class="i-no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6.5 6.5 17.5 17.5M17.5 6.5 6.5 17.5"/></svg>
+        </span>
+        <h5></h5><p></p>
+      </div>
+    </figure>
+
+    <div class="ways wide">
+      <article class="way rv">
+        <p class="way__no">換法 1</p>
+        <h4>換主角</h4>
+        <p>主角換成 <span class="t" lang="en">small country</span>，答案就變成「最適關稅是 0」，也就是自由貿易。理由是小國沒有 <span class="t" lang="en">terms of trade gain</span>。</p>
+        <p class="src">圈題的選項 A、C、E</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 2</p>
+        <h4>換名詞</h4>
+        <p>不問山頂，改問曲線掉到底的那一點：<span class="t" lang="en">prohibitive tariff</span> 是 <span class="t" lang="en">so high that it eliminates imports</span>。這題原封不動考過一次。</p>
+        <p class="src">老師練習題 Ch10 第 7 題、2025 期末考第 5 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 3</p>
+        <h4>換方向</h4>
+        <p>不是自己課關稅，而是外國補貼出口，世界價格一樣下跌。進口國受益的條件是 <span class="t" lang="en">net importer</span>，而且看的是那一項商品，不是兩國之間的總貿易。</p>
+        <p class="src">老師練習題 Ch10 第 4 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 4</p>
+        <h4>換題型</h4>
+        <p>不給選項，直接要你翻譯成中文、用自己的話解釋。要寫出三件事：福利最大的稅率、只有大國有、為什麼不高不低。寫法在下面。</p>
+        <p class="src">2025 期末考名詞解釋第 2 題</p>
+      </article>
+    </div>
+
+    <h3 id="c1"><i>C1</i><span><span class="nb">名詞解釋：</span><span class="nb">Optimum Tariff 怎麼寫</span></span></h3>
+    <p>2025 期末考的名詞解釋要「翻成中文，再用自己的話解釋意思」。考卷是英文，解釋用英文寫最穩。分三句寫，每一句只講一件事，照順序寫就不會漏：</p>
+
+    <div class="l17-ans rv">
+      <p class="l17-ans__label">名詞解釋示範</p>
+      <p class="l17-ans__term" lang="en">Optimum Tariff<span lang="zh-Hant">最適關稅</span></p>
+      <ol>
+        <li><p lang="en">The optimum tariff is the tariff rate that maximizes the national welfare of a large country.</p><p>是什麼：讓大國全國福利最大的關稅率。</p></li>
+        <li><p lang="en">A tariff lowers the world price of imports and creates a terms of trade gain, but it also causes production and consumption distortions. A small tariff raises welfare because the terms of trade gain exceeds the efficiency loss; a tariff that is too high lowers welfare, and a prohibitive tariff leaves the country with no trade.</p><p>為什麼存在：e 對上 b + d，小關稅時 e 大，太高就反過來，高到禁止進口時退回不貿易。</p></li>
+        <li><p lang="en">A small country cannot affect the world price, so its optimum tariff is zero (free trade). Other countries may also retaliate.</p><p>限制：小國的最適關稅是 0；大國要擔心報復。</p></li>
+      </ol>
+    </div>
+
+    <p>時間不夠的話，至少寫第 1 句加上「<span class="t" lang="en">terms of trade gain exceeds the efficiency loss</span>」。能畫圖更好：橫軸 <span class="t" lang="en">tariff rate</span>、縱軸 <span class="t" lang="en">national welfare</span>，從 <span class="t" lang="en">free trade</span> 往上爬到 <i>t</i><sub>o</sub>，再掉到 <i>t</i><sub>p</sub>，之後是平的。</p>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p>不要寫成「讓政府關稅收入最大的稅率」或「保護國內產業最多的稅率」。最適關稅看的是<strong>全國福利</strong>（<span class="t" lang="en">national welfare</span>），消費者、生產者、政府加起來，不是只看其中一個人。</p>
+    </div>
+  </section>
+
+  <!-- ═════════ D ═════════ -->
+  <section class="part" id="part-d" data-label="D 一頁整理">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">D</span>
+      <p class="eyebrow">一頁整理</p>
+      <h2>考前只看這一頁</h2>
+    </header>
+
+    <div class="sheet rv">
+      <ol>
+        <li>大國課關稅，全國福利的變化是 e − (b + d)：e 是 <span class="t" lang="en">terms of trade gain</span>，b + d 是 <span class="t" lang="en">efficiency loss</span>（生產扭曲加消費扭曲）。</li>
+        <li>e 大約跟著關稅等比例長，b + d 跟著關稅的平方長。所以 <span class="t" lang="en">a small tariff</span> 讓大國福利上升，關稅太高福利下降。</li>
+        <li>福利最大的稅率是 <span class="t" lang="en">optimum tariff</span> <i>t</i><sub>o</sub>；高到沒有進口的是 <span class="t" lang="en">prohibitive tariff</span> <i>t</i><sub>p</sub>，福利退回 <span class="t" lang="en">no trade</span>，比自由貿易差。</li>
+        <li>小國沒有 e，最適關稅是 0。大國用最適關稅賺的是外國的錢，要擔心 <span class="t" lang="en">retaliate</span>。</li>
+        <li>外國補貼出口讓世界價格下跌：進口國只要是那項商品的 <span class="t" lang="en">net importer</span>，消費者的利得大於生產者的損失，整體受益。</li>
+      </ol>
+    </div>
+
+    <p class="subhead wide">名詞解釋可以這樣寫</p>
+    <div class="terms wide">
+      <article class="term rv">
+        <h4 lang="en">Optimum tariff</h4>
+        <p class="term__zh">最適關稅<em>2025 期末考考過</em></p>
+        <p>讓大國全國福利最大的關稅率。小關稅時貿易條件利得大於效率損失，福利上升；太高就反過來。小國的最適關稅是 0。</p>
+        <p class="en" lang="en">The tariff rate that maximizes the national welfare of a large country, where the terms of trade gain exceeds the efficiency loss by the most. For a small country it is zero.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Prohibitive tariff</h4>
+        <p class="term__zh">禁止性關稅</p>
+        <p>高到讓進口完全消失的關稅。進口歸零，關稅收入和貿易條件利得都沒了，全國福利退回自給自足，比自由貿易低。</p>
+        <p class="en" lang="en">A tariff so high that it eliminates imports. The country is left at the no-trade level of welfare, which is worse than free trade.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Terms of trade gain</h4>
+        <p class="term__zh">貿易條件利得</p>
+        <p>大國課關稅壓低了進口品的世界價格，等於用比較少的錢買到同樣的進口品。在圖上是長方形 e，由外國負擔。</p>
+        <p class="en" lang="en">The gain a large country gets when its tariff lowers the world price of its imports, so it can buy its imports more cheaply.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Efficiency loss</h4>
+        <p class="term__zh">效率損失</p>
+        <p>關稅扭曲了生產和消費：生產者生產太多（生產扭曲 b），消費者消費太少（消費扭曲 d）。兩個三角形合起來就是效率損失。</p>
+        <p class="en" lang="en">The loss from production and consumption distortions caused by a tariff: producers produce too much and consumers consume too little.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Export tax</h4>
+        <p class="term__zh">出口稅</p>
+        <p>對出口課稅，投影片說它是負的出口補貼。大國課出口稅可以抬高出口品的世界價格、改善貿易條件，也存在一個讓福利最大的稅率。</p>
+        <p class="en" lang="en">A negative export subsidy. For a large country it may raise the world price of its exports and improve its terms of trade.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ E ═════════ -->
+  <section class="part" id="part-e" data-label="E 做題">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">E</span>
+      <p class="eyebrow">做題</p>
+      <h2><span class="nb">換你了：</span><span class="nb">1 題圈題，</span><span class="nb">4 題變化題</span></h2>
+    </header>
+
+    <div class="gate" id="gate">
+      <h3>都讀完了嗎</h3>
+      <p><span class="nb">題目是考卷上的英文原文，</span><span class="nb">可以隨時打開中文對照。</span><span class="nb">每答一題，會逐一解釋每個選項。</span></p>
+      <div class="gate__list">
+        <span class="src src--circled">老師圈題 1 題</span>
+        <span class="src">老師練習題 2 題</span>
+        <span class="src">自編變化題 2 題</span>
+      </div>
+      <button class="btn" id="gate-btn" type="button">開始做題<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+
+    <div class="quiz" id="quiz" hidden></div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  內容依據 Krugman, Obstfeld and Melitz《International Economics: Theory and Policy》第 12 版第 10 章（大國關稅的面積沿用第 9 章），以及老師的上課投影片與練習題。
+</footer>
+
+<script src="js/stops.js"></script>
+<script src="js/site.js"></script>
+<script src="js/figs.js"></script>
+<script src="js/l17.js"></script>
+</body>
+</html>

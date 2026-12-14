@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-ch="7">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 5 關｜學習曲線：越做越熟，越熟越便宜｜國貿通關</title>
+<meta name="description" content="國貿期末 29 題，一題一關。第 5 關：老師圈題 Ch7 第 10 題（2025 期末考原題），學習曲線與動態規模報酬遞增。">
+<meta name="theme-color" content="#1D4ED8">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('gm29.theme'); } catch (e) {}
+  if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t;
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Big+Shoulders+Stencil+Display:wght@900&family=LXGW+WenKai+TC&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<style>
+.l05-card .bars { margin-top: 12px; }
+.l05-card .card__big { margin-top: 10px; }
+.l05-card .l05-sub { margin-top: 2px; font-size: 14px; font-weight: 700; color: var(--steel); }
+</style>
+</head>
+<body data-stop="05">
+
+<div class="bar">
+  <a class="bar__brand" href="index.html"><span class="bar__glyph" aria-hidden="true"></span>國貿通關</a>
+  <div class="bar__where">
+    <span class="bar__stop">05 / 29</span>
+    <span class="bar__part" id="bar-part">學習曲線</span>
+  </div>
+  <button class="bar__theme" id="theme-btn" type="button" aria-label="切換深色或淺色">
+    <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>
+    <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg>
+  </button>
+  <span class="bar__read" aria-hidden="true"></span>
+</div>
+
+<div class="hero-wrap">
+  <header class="boxhero">
+    <div class="boxhero__rail" aria-hidden="true"></div>
+    <div class="boxhero__body">
+      <div class="boxhero__code" aria-hidden="true">CH07·Q10<small>05 / 29</small></div>
+      <div>
+        <p class="boxhero__chips"><span class="chip chip--solid">第 5 關</span><span class="chip chip--line">老師圈題 Ch7 第 10 題</span><span class="chip chip--line">2025 期末考原題</span></p>
+        <h1 style="--h1n:5">越做越熟，<br>越熟越便宜</h1>
+        <p class="boxhero__sub">學習曲線<span lang="en">Learning curve and dynamic increasing returns</span></p>
+        <dl class="plate">
+          <div><dt>閱讀</dt><dd>12<small>分鐘</small></dd></div>
+          <div><dt>互動圖</dt><dd>5<small>張</small></dd></div>
+          <div><dt>題目</dt><dd>5<small>題</small></dd></div>
+        </dl>
+      </div>
+      <svg class="boxhero__curve" viewBox="0 0 440 290" role="img" aria-label="學習曲線：橫軸是累積產量，縱軸是每台成本。累積 1 萬台時每台 10,000 元，累積 8 萬台時 5,120 元，累積 32 萬台時 3,277 元。">
+        <path class="hc-axis" d="M40 14V250H436"/>
+        <text class="hc-cap" x="50" y="20">每台成本</text>
+        <path class="hc-line" d="M60 50 62.9 63.9 65.8 74.5 68.7 83 71.6 90 77.4 101.1 83.2 109.6 89 116.4 94.8 122 106.5 130.9 118.1 137.7 129.7 143.1 141.3 147.6 164.5 154.7 187.7 160.1 211 164.5 234.2 168.1 269 172.5 303.9 176.1 338.7 179 373.5 181.6 420 184.5"/>
+        <text class="hc-cap" x="300" y="214">learning curve</text>
+        <text class="hc-cap" x="268" y="272" text-anchor="middle">累積產量 →</text>
+        <g class="hc-pt"><circle class="hc-dot" cx="60" cy="50" r="8"/><text x="78" y="60"><tspan class="hc-num">10,000</tspan><tspan class="hc-unit" dx="4">元</tspan></text><text class="hc-cap" x="60" y="272" text-anchor="middle">1 萬台</text></g>
+        <g class="hc-pt"><circle class="hc-dot" cx="141.3" cy="147.6" r="8"/><text x="156" y="134"><tspan class="hc-num">5,120</tspan><tspan class="hc-unit" dx="4">元</tspan></text><text class="hc-cap" x="141.3" y="272" text-anchor="middle">8 萬台</text></g>
+        <g class="hc-pt"><circle class="hc-dot" cx="420" cy="184.5" r="8"/><text x="414" y="166" text-anchor="end"><tspan class="hc-num">3,277</tspan><tspan class="hc-unit" dx="4">元</tspan></text><text class="hc-cap" x="428" y="272" text-anchor="end">32 萬台</text></g>
+      </svg>
+    </div>
+    <div class="boxhero__rail" aria-hidden="true"></div>
+  </header>
+</div>
+
+<nav class="route" aria-label="這一關的路線">
+  <ol>
+    <li><a href="#part-a" data-part="a"><b>A</b>需要的知識</a></li>
+    <li><a href="#part-b" data-part="b"><b>B</b>周圍的知識</a></li>
+    <li><a href="#part-c" data-part="c"><b>C</b>題目怎麼變</a></li>
+    <li><a href="#part-d" data-part="d"><b>D</b>一頁整理</a></li>
+    <li><a href="#part-e" data-part="e"><b>E</b>做題</a></li>
+  </ol>
+</nav>
+
+<main class="lesson">
+
+  <section class="intro">
+    <p class="lead">前四關的規模經濟，看的都是「現在做多少」：今天產量大，今天就便宜。這一關換一個角度：成本也可能看「<mark>到目前為止，總共做過多少</mark>」。做得越久，經驗越多，每一個就越便宜。</p>
+    <p>把這件事畫成圖，就是<strong>學習曲線</strong>。老師圈的這一題是三格填空，問學習曲線的兩個軸是什麼、屬於哪一種報酬。2025 期末考第 8 題原封不動考過，只是選項換了順序。題目很短，但三格各有干擾選項，每一個都要知道錯在哪。</p>
+    <div class="takeaway">
+      <h2>讀完這一關，你會</h2>
+      <ul>
+        <li>看懂學習曲線：縱軸是 <span class="t" lang="en">unit cost</span>，橫軸是 <span class="t" lang="en">cumulative output</span>，兩者反向</li>
+        <li>分得出「當期產量」和「累積產量」，也就知道為什麼叫 <span class="t" lang="en">dynamic increasing returns</span></li>
+        <li>看懂課本 Figure 7-6：成本潛力比較低的國家，為什麼可能因為起步晚而進不了市場</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═════════ A ═════════ -->
+  <section class="part" id="part-a" data-label="A 需要的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">A</span>
+      <p class="eyebrow">這題需要的知識</p>
+      <h2><span class="nb">兩個軸、</span><span class="nb">一個方向、</span><span class="nb">一個名字</span></h2>
+    </header>
+
+    <h3 id="a1"><i>A1</i>越做越熟：學習曲線</h3>
+    <p>想像一個國家剛開始做電動自行車。第一批工人沒做過，組裝一台要很久，常常裝錯重來，零件也浪費得多。做了幾萬台以後，大家知道哪個步驟最容易出錯，流程排得更順，良率也上來了。同樣的工人、同樣的機器，每台的成本卻一路往下掉。</p>
+    <p>這裡變多的不是工廠的規模，而是<strong>經驗</strong>。經驗從哪裡來？從一台一台做出來。所以要看的不是「今年做幾台」，而是「從第一台到現在，總共做過幾台」，這叫<strong>累積產量</strong>（<span class="t" lang="en">cumulative output</span>，也寫成 <span class="t" lang="en">cumulative production</span>）。</p>
+    <p>為了說明，我們假設一個簡單的規律（這是舉例用的數字，不是課本的）：累積產量每加倍，每台成本就變成原來的 80%。</p>
+    <ul class="dots">
+      <li>累積做了 1 萬台時，每台 10,000 元。</li>
+      <li>累積到 2 萬台，每台 10,000 × 0.8 = 8,000 元。</li>
+      <li>累積到 4 萬台，每台 8,000 × 0.8 = 6,400 元。</li>
+    </ul>
+
+    <div class="quick" data-right="b">
+      <p class="quick__label">先猜猜看</p>
+      <p class="quick__q">照同樣的規律，累積到 8 萬台時，每台大約多少錢？</p>
+      <div class="quick__opts"><button type="button" data-k="a">4,800 元</button><button type="button" data-k="b">5,120 元</button><button type="button" data-k="c">6,400 元</button></div>
+      <p class="quick__why" hidden>從 4 萬到 8 萬又加倍了一次，所以是 6,400 × 0.8 = 5,120 元。注意每次省下的錢越來越少：第一次省 2,000 元，這一次只省 1,280 元。</p>
+    </div>
+
+    <p>把「累積產量」放在橫軸、「每單位成本」放在縱軸，畫出來的線就叫<strong>學習曲線</strong>（<span class="t" lang="en">learning curve</span>）。</p>
+
+    <figure class="fig wide rv" id="fig1">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>1</b></span>
+        <div><h4>累積做得越多，每台越便宜</h4><p>拉滑桿，或直接在圖上左右拖曳</p></div>
+      </header>
+      <div id="f1-chart"></div>
+      <div class="fig__ctrl">
+        <label for="f1-q">累積產量</label>
+        <input class="rng" id="f1-q" type="range" min="1" max="32" step="1" value="4">
+        <output for="f1-q" id="f1-qo">4<small>萬台</small></output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>到目前總共做過</dt><dd id="f1-cum">4<small>萬台</small></dd></div>
+        <div class="stat"><dt>比最早那 1 萬台便宜</dt><dd id="f1-cut">36<small>%</small></dd></div>
+        <div class="stat stat--hot"><dt>每台成本</dt><dd id="f1-cost">6,400<small>元</small></dd></div>
+      </dl>
+      <figcaption>曲線一路往右下走：累積產量越多，每台成本越低。前面掉得快，後面越來越平，因為每多省一次都要再「加倍」累積產量。數字是為了說明而舉的例子（累積產量每加倍，成本變成 80%）。</figcaption>
+    </figure>
+
+    <p>兩個變數一個往上、一個往下，這種關係叫<strong>反向關係</strong>（<span class="t" lang="en">inverse relationship</span>）。如果兩個一起往上，才叫正向關係（<span class="t" lang="en">direct relationship</span>）。學習曲線往右下斜，所以是 <span class="t" lang="en">inverse</span>。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Dynamic increasing returns to scale could arise if the cost of production depends on the accumulation of knowledge and experience, which depend on the production process over time.<span lang="zh-Hant">如果生產成本取決於知識和經驗的累積，而知識和經驗又來自長時間的生產過程，就會出現動態規模報酬遞增。</span></blockquote>
+      <blockquote lang="en">A graphical representation of dynamic increasing returns to scale is called a learning curve.<span lang="zh-Hant">把動態規模報酬遞增畫成圖，就叫學習曲線。</span></blockquote>
+      <p>老師在投影片上把 <span class="t" lang="en">accumulation of knowledge and experience</span> 和 <span class="t" lang="en">learning curve</span> 標成紅色，旁邊寫了「學習曲線」。</p>
+    </div>
+
+    <aside class="tag">
+      <p class="tag__label">白話說</p>
+      <p>第一次煎蛋常常破，煎過一百顆以後就很少失手。你的鍋沒有變大，是手變熟了。</p>
+    </aside>
+
+    <h3 id="a2"><i>A2</i><span><span class="nb">累積產量</span><span class="nb">不是每期產量</span></span></h3>
+    <p>這一題的干擾選項最愛拿來騙人的，就是把「累積產量」換成<strong>每期產量</strong>（<span class="t" lang="en">output per time period</span>）。兩個差在哪裡，用兩個國家比一下就清楚。</p>
+    <p>甲國從第 1 年就開始做電動自行車，乙國晚了 4 年，第 5 年才開始。兩國每年都做 2 萬台。所以<mark>每一年的產量一模一樣，累積產量卻差了 8 萬台</mark>。</p>
+
+    <figure class="fig wide rv" id="fig2">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>2</b></span>
+        <div><h4><span class="nb">今年做得一樣多，</span><span class="nb">成本還是不一樣</span></h4><p>拉滑桿，讓時間往前走</p></div>
+      </header>
+      <div class="cards wide">
+        <div class="card card--box l05-card">
+          <h5>甲國</h5>
+          <p class="l05-sub">第 1 年開始，每年 2 萬台</p>
+          <div id="f2-a"></div>
+          <p class="card__big" id="f2-a-cost">4,493<small>元／台</small></p>
+        </div>
+        <div class="card l05-card">
+          <h5>乙國</h5>
+          <p class="l05-sub">第 5 年才開始，每年 2 萬台</p>
+          <div id="f2-b"></div>
+          <p class="card__big" id="f2-b-cost">6,400<small>元／台</small></p>
+        </div>
+      </div>
+      <div class="fig__ctrl">
+        <label for="f2-y">現在是第幾年</label>
+        <input class="rng" id="f2-y" type="range" min="5" max="12" step="1" value="6">
+        <output for="f2-y" id="f2-yo">第 6 年</output>
+      </div>
+      <p class="fig__note" id="f2-note"></p>
+      <figcaption>兩國的學習曲線一模一樣（和圖 1 同一條），每年的產量也一樣。差別只在甲國先做了 4 年，累積的經驗比較多，所以每一年都比乙國便宜。時間往前走，差距會縮小，但只要兩國每年做得一樣多，乙國就追不上。</figcaption>
+    </figure>
+
+    <p>如果成本只看「今年做多少」，兩國今年都是 2 萬台，成本應該一樣。實際上甲國比較便宜，原因只有一個：它累積做過的比較多。所以學習曲線的橫軸一定是 <span class="t" lang="en">cumulative output</span>，不是 <span class="t" lang="en">output per time period</span>。</p>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p>錯誤選項 <span class="t" lang="en">output per time period; long-run marginal cost</span> 兩格都錯：第一格應該是每單位成本，卻換成每期產量；第二格應該是累積產量，卻換成長期邊際成本。學習曲線的縱軸是 <span class="t" lang="en">unit cost</span>（每單位成本，也就是平均成本），題目裡的 <span class="t" lang="en">relates A to B</span>，A 是 <span class="t" lang="en">unit cost</span>，B 是 <span class="t" lang="en">cumulative production</span>。</p>
+    </div>
+
+    <h3 id="a3"><i>A3</i><span><span class="nb">為什麼叫</span><span class="nb">「動態規模報酬遞增」</span></span></h3>
+    <p>第 1 關學過，產量變大、每單位成本下降，叫<strong>規模報酬遞增</strong>（<span class="t" lang="en">increasing returns to scale</span>）。第 1 到第 4 關的規模經濟，看的都是某一個時間點的產量，也就是今年、這一期做多少。</p>
+    <p>學習曲線一樣是「做越多、越便宜」，所以還是 <span class="t" lang="en">increasing returns</span>。不同的是，它看的是隨著時間累積起來的產量，所以前面加上<strong>動態</strong>（<span class="t" lang="en">dynamic</span>），全名是<strong>動態規模報酬遞增</strong>（<span class="t" lang="en">dynamic increasing returns to scale</span>）。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">So far, we have considered cases where external economies depend on the amount of current output at a point in time.<span lang="zh-Hant">到目前為止，我們看的外部規模經濟，都取決於某一個時間點的當期產量。</span></blockquote>
+      <blockquote lang="en">But external economies may also depend on the amount of cumulative output over time.<span lang="zh-Hant">但外部規模經濟也可能取決於一段時間下來的累積產量。</span></blockquote>
+      <blockquote lang="en">Dynamic increasing returns to scale exist if average costs fall as cumulative output over time rises.<span lang="zh-Hant">如果平均成本隨著累積產量增加而下降，就存在動態規模報酬遞增。</span></blockquote>
+      <p>老師在這一頁註記了三個詞：<span class="t" lang="en">cumulative output</span> 是「累積產量」，<span class="t" lang="en">dynamic increasing returns to scale</span> 是「動態規模報酬遞增」，它代表的 <span class="t" lang="en">dynamic external economies of scale</span> 是「動態外部規模經濟」。</p>
+    </div>
+
+    <p>課本這一章談的是外部規模經濟，所以學習曲線在這裡指的是一整個國家、一整個產業累積的經驗：做過的人越多，知識傳得越開，整個產業都變便宜。這也是為什麼課本的 Figure 7-6 是拿兩個「國家」的學習曲線來比（B1 會看到）。</p>
+    <p>下表把兩種放在一起比。課本沒有用 <span class="t" lang="en">static</span> 這個字，考卷上認得 <span class="t" lang="en">current output at a point in time</span> 就好。</p>
+
+    <div class="cmp wide rv">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col"><span class="sr">比較項目</span></th>
+            <th scope="col"><span lang="en">At a point in time</span>前四關的規模經濟</th>
+            <th scope="col"><span lang="en">Dynamic</span>學習曲線</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">成本看什麼</th><td>某一個時間點的產量<br><span class="t" lang="en">current output</span></td><td>到現在為止的累積產量<br><span class="t" lang="en">cumulative output over time</span></td></tr>
+          <tr><th scope="row">成本為什麼降</th><td>固定成本攤薄，或同業聚在一起</td><td>知識和經驗累積起來</td></tr>
+          <tr><th scope="row">名稱</th><td><span class="t" lang="en">increasing returns to scale</span></td><td><span class="t" lang="en">dynamic increasing returns to scale</span></td></tr>
+          <tr><th scope="row">畫成圖</th><td>平均成本對產量（第 1、4 關）</td><td>學習曲線：<span class="t" lang="en">unit cost</span> 對 <span class="t" lang="en">cumulative output</span></td></tr>
+          <tr><th scope="row">圖 2 的兩國</th><td>今年都做 2 萬台，成本應該一樣</td><td>累積產量不同，成本不同</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>對回題目的第三格：成本隨經驗<strong>下降</strong>，是報酬<strong>遞增</strong>（<span class="t" lang="en">increasing</span>），不是遞減（<span class="t" lang="en">decreasing</span>）。這個方向和第 1 關一樣：成本下降對應的是 <span class="t" lang="en">increasing returns</span>。</p>
+
+    <div class="key">
+      <p class="key__label">一句話記住</p>
+      <p>學習曲線把 <span class="t" lang="en">unit cost</span> 對上 <span class="t" lang="en">cumulative output</span>，兩者是 <span class="t" lang="en">inverse</span>，屬於 <span class="t" lang="en">dynamic increasing returns</span>。</p>
+    </div>
+  </section>
+
+  <!-- ═════════ B ═════════ -->
+  <section class="part" id="part-b" data-label="B 周圍的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">B</span>
+      <p class="eyebrow">周圍的相關知識</p>
+      <h2><span class="nb">學習曲線會造成什麼，</span><span class="nb">干擾項在講什麼</span></h2>
+    </header>
+    <p>這一題的錯誤選項不是亂寫的，每一個都對應一個真的觀念，B3 會一起整理。先看學習曲線最重要的後果。</p>
+
+    <h3 id="b1"><i>B1</i><span><span class="nb">起步早的國家，</span><span class="nb">可能一直領先</span></span></h3>
+    <p>圖 2 裡，兩國的學習曲線一樣，晚起步的乙國追不上。如果乙國的條件其實比較好呢？例如工資比較低，同樣的經驗下，每台都比甲國便宜。課本的 Figure 7-6 就在畫這種情況：</p>
+    <ul class="dots">
+      <li><i>L</i> 是先開始做的國家的學習曲線。它已經累積做了 <i>Q</i><sub>L</sub>，每單位成本降到 <i>C</i><sub>1</sub>。</li>
+      <li><i>L</i>* 是另一個國家的學習曲線，整條都比 <i>L</i> 低，代表它在任何同樣的累積產量下都比較便宜。</li>
+      <li>可是這個國家還沒做過，要從累積產量 0 開始，起步的成本是 <i>C</i><sub>0</sub>*。</li>
+    </ul>
+
+    <figure class="fig wide rv" id="fig3">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>3</b></span>
+        <div><h4><span class="nb">課本 Figure 7-6：</span><span class="nb">成本潛力比較低，</span><span class="nb">也可能進不來</span></h4><p>拉第一個滑桿改變先行國累積了多少，或直接在圖上左右拖曳；第二個滑桿改變後進國的成本條件</p></div>
+      </header>
+      <div id="f3-chart"></div>
+      <div class="legend"><span><i class="sw-l sw-l--hull"></i>L：先開始的國家</span><span><i class="sw-l"></i>L*：成本潛力比較低、還沒開始的國家</span></div>
+      <div class="fig__ctrl">
+        <label for="f3-q">先行國的累積產量</label>
+        <input class="rng" id="f3-q" type="range" min="0" max="20" step="1" value="8">
+        <output for="f3-q" id="f3-qo">8<small>萬台</small></output>
+      </div>
+      <div class="fig__ctrl">
+        <label for="f3-r">後進國的成本是先行國的</label>
+        <input class="rng" id="f3-r" type="range" min="50" max="90" step="5" value="70">
+        <output for="f3-r" id="f3-ro">70<small>%</small></output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>先行國現在的成本 C<sub>1</sub></dt><dd id="f3-c1">4,929<small>元</small></dd></div>
+        <div class="stat"><dt>後進國起步的成本 C<sub>0</sub>*</dt><dd id="f3-c0">7,000<small>元</small></dd></div>
+        <div class="stat stat--hot"><dt>如果後進國也累積到 Q<sub>L</sub></dt><dd id="f3-cs">3,451<small>元</small></dd></div>
+      </dl>
+      <p class="fig__note" id="f3-note"></p>
+      <figcaption>兩條線的形狀照課本 Figure 7-6，數字是為了說明而舉的例子：這張圖的曲線從累積產量 0、每台 10,000 元開始畫，和圖 1（累積 1 萬台時 10,000 元）不是同一條，所以同樣累積 8 萬台，成本不一樣。只要先行國已經累積夠多，<i>C</i><sub>1</sub> 就會低於 <i>C</i><sub>0</sub>*。後進國一開始的價格比市場上的價格高，賣不出去，也就累積不到經驗。</figcaption>
+    </figure>
+
+    <p>這就是學習曲線造成的<strong>先行者優勢</strong>。先開始的國家拿到的是<strong>起步領先</strong>（<span class="t" lang="en">head start</span>），而且它會被<strong>鎖住</strong>（<span class="t" lang="en">lock in</span>）：後來的國家就算長期來看比較便宜，也可能永遠進不來。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Like external economies of scale at a point in time, dynamic increasing returns to scale can lock in an initial advantage or a head start in an industry.<span lang="zh-Hant">和某一個時間點的外部規模經濟一樣，動態規模報酬遞增也會把一個產業的初始優勢或起步領先鎖住。</span></blockquote>
+      <p>老師把 <span class="t" lang="en">initial advantage</span> 標成紅色。第 4 關的瑞士和泰國手錶，是同一個道理的靜態版本：泰國的成本潛力比較低，但瑞士先開始，泰國進不來。</p>
+    </div>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p><span class="t" lang="en">L</span>* 整條比較低，不代表那個國家一定會生產。誰生產取決於誰先開始、累積了多少。選項如果說「成本最低的國家一定會供應世界市場」，就是錯的。</p>
+    </div>
+
+    <h3 id="b2"><i>B2</i><span><span class="nb">拿學習曲線主張保護：</span><span class="nb">幼稚產業論</span></span></h3>
+    <p>如果後進國是因為「還沒累積經驗」才進不來，一個很自然的想法是：先用關稅之類的政策暫時擋住外國貨，讓本國產業有時間累積經驗，等成本降下來了再開放。這就是<strong>幼稚產業論</strong>（<span class="t" lang="en">infant industry argument</span>）。</p>
+    <ol class="chain wide">
+      <li><b>暫時保護</b><small lang="en">temporary protection</small></li>
+      <li><b>本國先生產、累積經驗</b><small lang="en">gain experience</small></li>
+      <li><b>沿著學習曲線往下走</b></li>
+      <li class="is-end"><b>成本夠低，撤掉保護</b></li>
+    </ol>
+    <p>投影片同時提醒兩個問題：說好的「暫時」常常拖很久；而且很難事先判斷，這個產業是不是真的有外部規模經濟。老師在這一頁寫的例子是「裕隆 飛羚101」，台灣自己的汽車廠和車款。幼稚產業論在第 21、22 關會完整地講，這裡先知道它和學習曲線的關係就好。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Temporary protection of industries enables them to gain experience: infant industry argument.<span lang="zh-Hant">暫時保護一個產業，讓它能累積經驗，這就是幼稚產業論。</span></blockquote>
+      <blockquote lang="en">But temporary is often for a long time, and it is hard to identify when external economies of scale really exist.<span lang="zh-Hant">但「暫時」往往很久，而且很難判斷外部規模經濟什麼時候真的存在。</span></blockquote>
+    </div>
+
+    <h3 id="b3"><i>B3</i><span><span class="nb">分清楚：</span><span class="nb">當期、累積，</span><span class="nb">還是都不是</span></span></h3>
+    <p>這一題的干擾項有三類：講當期產量的（<span class="t" lang="en">output per time period</span>）、方向相反的（<span class="t" lang="en">decreasing</span>）、和規模經濟完全無關的（<span class="t" lang="en">education</span>、<span class="t" lang="en">annual income</span>、<span class="t" lang="en">labor productivity</span>）。學習曲線的「學習」是生產過程裡累積的經驗，不是去學校上課。教育程度和收入、生產力的關係是另一個主題，和這一章無關。</p>
+
+    <figure class="fig wide rv" id="fig4">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>4</b></span>
+        <div><h4><span class="nb">成本下降的原因，</span><span class="nb">看的是哪一種產量</span></h4><p>每一句選一個分類，選完馬上告訴你對不對</p></div>
+      </header>
+      <div id="f4"></div>
+      <figcaption>「累積產量」那一類就是動態規模報酬遞增，畫出來就是學習曲線。「都不是」的那幾句，正是圈題和練習題第 15 題的干擾項。</figcaption>
+    </figure>
+  </section>
+
+  <!-- ═════════ C ═════════ -->
+  <section class="part" id="part-c" data-label="C 題目怎麼變">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">C</span>
+      <p class="eyebrow">題目會怎麼變</p>
+      <h2><span class="nb">三個空格，</span><span class="nb">每一格都會被換</span></h2>
+    </header>
+    <p>這一題在練習題、2025 期末考各出現一次，題幹和選項內容都一樣，只是選項順序不同。選項把三個空格的內容混著搭，讓你只看對一兩格就選錯。下面把三格拆開，自己換換看。</p>
+
+    <figure class="fig wide rv morph" id="fig5">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>5</b></span>
+        <div><h4>題目變形器</h4><p>換掉句子裡藍色的三個空格</p></div>
+      </header>
+      <p class="morph__sent" lang="en">A learning curve relates <b data-out="y">unit cost</b> to <b data-out="x">cumulative production</b> and is a case of <b data-out="r">dynamic increasing</b> returns.</p>
+      <div class="morph__rows">
+        <div class="morph__row">
+          <span>第一格</span>
+          <div class="seg" role="group" aria-label="第一格" data-slot="y">
+            <button type="button" data-v="unit cost" aria-pressed="true" lang="en">unit cost</button>
+            <button type="button" data-v="output per time period" aria-pressed="false" lang="en">output per time period</button>
+            <button type="button" data-v="labor productivity" aria-pressed="false" lang="en">labor productivity</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>第二格</span>
+          <div class="seg" role="group" aria-label="第二格" data-slot="x">
+            <button type="button" data-v="cumulative production" aria-pressed="true" lang="en">cumulative production</button>
+            <button type="button" data-v="long-run marginal cost" aria-pressed="false" lang="en">long-run marginal cost</button>
+            <button type="button" data-v="education" aria-pressed="false" lang="en">education</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>第三格</span>
+          <div class="seg" role="group" aria-label="第三格" data-slot="r">
+            <button type="button" data-v="dynamic increasing" aria-pressed="true" lang="en">dynamic increasing</button>
+            <button type="button" data-v="dynamic decreasing" aria-pressed="false" lang="en">dynamic decreasing</button>
+            <button type="button" data-v="increasing marginal" aria-pressed="false" lang="en">increasing marginal</button>
+          </div>
+        </div>
+      </div>
+      <div class="verdict is-true" aria-live="polite">
+        <span class="verdict__mark" aria-hidden="true">
+          <svg class="i-yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19.5 7"/></svg>
+          <svg class="i-no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6.5 6.5 17.5 17.5M17.5 6.5 6.5 17.5"/></svg>
+        </span>
+        <h5></h5><p></p>
+      </div>
+    </figure>
+
+    <p>作答的順序建議：先看第三格，把 <span class="t" lang="en">decreasing</span> 和 <span class="t" lang="en">marginal</span> 刪掉；再看前兩格是不是 <span class="t" lang="en">unit cost</span> 和 <span class="t" lang="en">cumulative</span>。三格必須全對，只對兩格的選項一定是陷阱。</p>
+
+    <div class="ways wide">
+      <article class="way rv">
+        <p class="way__no">換法 1</p>
+        <h4>換選項的搭配</h4>
+        <p>題幹不變，三格混搭。兩個版本的選項內容一樣，只是順序不同。最危險的是只對一部分的：第三格對的 <span class="t" lang="en">dynamic increasing</span>、前兩格卻是 <span class="t" lang="en">output per time period; long-run marginal cost</span>；或前兩格對、第三格是 <span class="t" lang="en">decreasing</span>。</p>
+        <p class="src">老師圈題 Ch7 第 10 題、2025 期末考第 8 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 2</p>
+        <h4>改問方向</h4>
+        <p>不問名稱，問兩個變數的關係是 <span class="t" lang="en">inverse</span> 還是 <span class="t" lang="en">direct</span>。曲線往右下斜，累積產量越多、單位成本越低，所以是 <span class="t" lang="en">inverse</span>。</p>
+        <p class="src">老師練習題 Ch7 第 15 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 3</p>
+        <h4>倒過來問定義</h4>
+        <p>給名字問內容：<span class="t" lang="en">Dynamic increasing returns to scale</span> 是什麼時候存在？答案是平均成本隨累積產量上升而 <span class="t" lang="en">fall</span>。要小心把 <span class="t" lang="en">cumulative output over time</span> 換成 <span class="t" lang="en">current output at a point in time</span> 的版本。</p>
+        <p class="src">投影片 7-30 的句子</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 4</p>
+        <h4>改問後果</h4>
+        <p>問學習曲線會造成什麼：它會 <span class="t" lang="en">lock in an initial advantage or a head start</span>，也可以拿來替暫時保護辯護，也就是 <span class="t" lang="en">infant industry argument</span>。成本潛力最低的國家「不一定」會生產。</p>
+        <p class="src">投影片 7-33 的句子、課本 Figure 7-6</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ D ═════════ -->
+  <section class="part" id="part-d" data-label="D 一頁整理">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">D</span>
+      <p class="eyebrow">一頁整理</p>
+      <h2>考前只看這一頁</h2>
+    </header>
+
+    <div class="sheet rv">
+      <ol>
+        <li><span class="t" lang="en">Learning curve</span>：縱軸 <span class="t" lang="en">unit cost</span>，橫軸 <span class="t" lang="en">cumulative output</span>（<span class="t" lang="en">cumulative production</span>），往右下斜，兩者是 <span class="t" lang="en">inverse relationship</span>。</li>
+        <li>它是 <span class="t" lang="en">dynamic increasing returns to scale</span> 的圖：平均成本隨「累積產量」上升而下降，原因是知識和經驗的累積。</li>
+        <li>前四關的規模經濟看 <span class="t" lang="en">current output at a point in time</span>；學習曲線看 <span class="t" lang="en">cumulative output over time</span>，所以叫 <span class="t" lang="en">dynamic</span>。</li>
+        <li>干擾項：<span class="t" lang="en">output per time period</span>、<span class="t" lang="en">long-run marginal cost</span>、<span class="t" lang="en">decreasing</span>、<span class="t" lang="en">education</span>、<span class="t" lang="en">labor productivity</span>、<span class="t" lang="en">direct</span>，全部不是。</li>
+        <li>後果：先開始的國家被 <span class="t" lang="en">lock in</span>，成本潛力比較低的國家可能進不來（Figure 7-6，<i>C</i><sub>0</sub>* 高於 <i>C</i><sub>1</sub>）；這也被拿來支持 <span class="t" lang="en">infant industry argument</span>。</li>
+      </ol>
+    </div>
+
+    <p class="subhead wide">名詞解釋可以這樣寫</p>
+    <div class="terms wide">
+      <article class="term rv">
+        <h4 lang="en">Learning curve</h4>
+        <p class="term__zh">學習曲線</p>
+        <p>描繪每單位成本和累積產量之間反向關係的曲線。累積產量越多，經驗越多，每單位成本越低。它是動態規模報酬遞增的圖形。</p>
+        <p class="en" lang="en">A curve showing the inverse relationship between unit cost and cumulative output. It is a graphical representation of dynamic increasing returns to scale.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Dynamic increasing returns to scale</h4>
+        <p class="term__zh">動態規模報酬遞增</p>
+        <p>平均成本隨著一段時間下來的累積產量增加而下降。成本降低來自知識和經驗的累積，也就是動態的外部規模經濟。</p>
+        <p class="en" lang="en">Average costs fall as cumulative output over time rises, because the cost of production depends on the accumulation of knowledge and experience.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Cumulative output</h4>
+        <p class="term__zh">累積產量</p>
+        <p>從開始生產到現在，總共生產過的數量。和「某一期的產量」不同：每期產量一樣的兩個國家，累積產量可以差很多。</p>
+        <p class="en" lang="en">The total amount produced over time, from the start of production up to now, as opposed to current output at a point in time.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Infant industry argument</h4>
+        <p class="term__zh">幼稚產業論</p>
+        <p>主張暫時保護新產業，讓它累積經驗、沿著學習曲線降低成本，之後再面對外國競爭。問題是「暫時」常常很久，也很難判斷外部規模經濟是否真的存在。</p>
+        <p class="en" lang="en">Temporary protection of an industry enables it to gain experience and lower its costs, so that it can later compete with foreign producers.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ E ═════════ -->
+  <section class="part" id="part-e" data-label="E 做題">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">E</span>
+      <p class="eyebrow">做題</p>
+      <h2><span class="nb">換你了：</span><span class="nb">1 題圈題，</span><span class="nb">4 題變化題</span></h2>
+    </header>
+
+    <div class="gate" id="gate">
+      <h3>都讀完了嗎</h3>
+      <p><span class="nb">題目是考卷上的英文原文，</span><span class="nb">可以隨時打開中文對照。</span><span class="nb">每答一題，會逐一解釋每個選項。</span></p>
+      <div class="gate__list">
+        <span class="src src--circled">老師圈題 1 題</span>
+        <span class="src">老師練習題 1 題</span>
+        <span class="src">自編變化題 3 題</span>
+      </div>
+      <button class="btn" id="gate-btn" type="button">開始做題<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+
+    <div class="quiz" id="quiz" hidden></div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  內容依據 Krugman, Obstfeld and Melitz《International Economics: Theory and Policy》第 12 版第 7 章（Dynamic Increasing Returns、Figure 7-6），以及老師的上課投影片與練習題。
+</footer>
+
+<script src="js/stops.js"></script>
+<script src="js/site.js"></script>
+<script src="js/figs.js"></script>
+<script src="js/l05.js"></script>
+</body>
+</html>

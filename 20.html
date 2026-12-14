@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-ch="10">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 20 關｜囚犯困境與貿易談判：都知道該開放，卻都保護｜國貿通關</title>
+<meta name="description" content="國貿期末 29 題，一題一關。第 20 關：老師圈題 Ch10 第 15 題，囚犯困境、GATT 與 WTO、貿易創造與貿易轉向。">
+<meta name="theme-color" content="#BE185D">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('gm29.theme'); } catch (e) {}
+  if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t;
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Big+Shoulders+Stencil+Display:wght@900&family=LXGW+WenKai+TC&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<style>
+/* 圖 6：句子裡的長片語要能換行 */
+#fig6 .morph__sent b { white-space: normal; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+#fig6 .seg { flex-wrap: wrap; }
+#fig6 .seg button { white-space: normal; text-align: left; }
+/* 圖 1：只看美國報酬的小表 */
+.l20-mini { width: 100%; border-collapse: separate; border-spacing: 6px; table-layout: fixed; }
+.l20-mini th { padding: 6px 4px; font-size: 14.5px; font-weight: 900; line-height: 1.4; text-align: center; }
+.l20-mini th small { display: block; font-size: 12px; font-weight: 700; color: var(--steel); }
+.l20-mini tbody th { width: 30%; }
+.l20-mini td { padding: 12px 6px; border-radius: 10px; background: var(--wash); box-shadow: inset 0 0 0 1px var(--line); text-align: center; font-size: 14px; color: var(--mist); transition: background .2s, box-shadow .2s, color .2s; }
+.l20-mini td b { display: block; font-family: var(--f-code); font-size: 26px; font-weight: 800; line-height: 1.2; }
+.l20-mini thead td { background: none; box-shadow: none; }
+.l20-mini td.is-on { color: var(--hull); background: var(--paper); box-shadow: inset 0 0 0 2px var(--box); }
+.l20-mini td.is-best { background: var(--buoy-tint); box-shadow: inset 0 0 0 2.5px var(--buoy); }
+.l20-side { display: flex; flex-direction: column; gap: 12px; justify-content: center; }
+/* 圖 3：時間軸 */
+.l20-tl svg { display: block; width: 100%; height: auto; }
+.l20-tl .tl-base { stroke: var(--line); stroke-width: 4; stroke-linecap: round; }
+.l20-tl .tl-done { stroke: var(--box); stroke-width: 4; stroke-linecap: round; }
+.l20-tl .tl-dot { fill: var(--paper); stroke: var(--mist); stroke-width: 3; }
+.l20-tl .tl-dot.is-past { fill: var(--box); stroke: var(--box); }
+.l20-tl .tl-dot.is-on { fill: var(--buoy); stroke: var(--hull); stroke-width: 3; }
+.l20-tl .tl-year { fill: var(--steel); font-family: var(--f-code); font-weight: 800; font-size: 17px; }
+.l20-tl .tl-year.is-on { fill: var(--hull); }
+.l20-tl .tl-name { fill: var(--hull); font-weight: 900; font-size: 15px; }
+/* 圖 4：誰來供貨 */
+.l20-pta th, .l20-pta td { padding: 10px 8px; }
+.l20-pta td.l20-pick { background: var(--buoy-tint); font-weight: 900; box-shadow: inset 0 0 0 2px var(--buoy); }
+.l20-pta td small { display: block; font-size: 12.5px; color: var(--steel); font-weight: 500; }
+</style>
+</head>
+<body data-stop="20">
+
+<div class="bar">
+  <a class="bar__brand" href="index.html"><span class="bar__glyph" aria-hidden="true"></span>國貿通關</a>
+  <div class="bar__where">
+    <span class="bar__stop">20 / 29</span>
+    <span class="bar__part" id="bar-part">囚犯困境與貿易談判</span>
+  </div>
+  <button class="bar__theme" id="theme-btn" type="button" aria-label="切換深色或淺色">
+    <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>
+    <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg>
+  </button>
+  <span class="bar__read" aria-hidden="true"></span>
+</div>
+
+<div class="hero-wrap">
+  <header class="boxhero">
+    <div class="boxhero__rail" aria-hidden="true"></div>
+    <div class="boxhero__body">
+      <div class="boxhero__code" aria-hidden="true">CH10·Q15<small>20 / 29</small></div>
+      <div>
+        <p class="boxhero__chips"><span class="chip chip--solid">第 20 關</span><span class="chip chip--line">老師圈題 Ch10 第 15 題</span></p>
+        <h1 style="--h1n:7">都知道該開放，<br>卻都保護</h1>
+        <p class="boxhero__sub">囚犯困境與貿易談判<span lang="en">Prisoner's dilemma and trade negotiations</span></p>
+        <dl class="plate">
+          <div><dt>閱讀</dt><dd>14<small>分鐘</small></dd></div>
+          <div><dt>互動圖</dt><dd>6<small>張</small></dd></div>
+          <div><dt>題目</dt><dd>6<small>題</small></dd></div>
+        </dl>
+      </div>
+      <svg class="boxhero__curve" viewBox="0 0 440 290" role="img" aria-label="課本 Table 10-3 的報酬表：兩國都自由貿易各得 10，一國保護一國開放是 20 和負 10，兩國都保護各得負 5，而兩國都保護正是均衡。">
+        <text class="hc-cap" x="270" y="22" text-anchor="middle">日本 Japan</text>
+        <text class="hc-cap" x="195" y="48" text-anchor="middle">Free trade</text>
+        <text class="hc-cap" x="345" y="48" text-anchor="middle">Protection</text>
+        <text class="hc-cap" x="60" y="40" text-anchor="middle">美國 U.S.</text>
+        <text class="hc-cap" x="60" y="108" text-anchor="middle">Free trade</text>
+        <text class="hc-cap" x="60" y="202" text-anchor="middle">Protection</text>
+        <g class="hc-pt"><rect class="hc-box" x="124" y="58" width="142" height="88" rx="8"/><text class="hc-mid" x="195" y="106" text-anchor="middle">10, 10</text><text class="hc-cap" x="195" y="132" text-anchor="middle">最佳</text></g>
+        <g class="hc-pt"><rect class="hc-box" x="272" y="58" width="142" height="88" rx="8"/><text class="hc-mid" x="343" y="112" text-anchor="middle">−10, 20</text></g>
+        <g class="hc-pt"><rect class="hc-box" x="124" y="152" width="142" height="88" rx="8"/><text class="hc-mid" x="195" y="206" text-anchor="middle">20, −10</text></g>
+        <g class="hc-pt"><rect class="hc-box hc-box--hot" x="272" y="152" width="142" height="88" rx="8"/><text class="hc-mid hc-ink" x="343" y="200" text-anchor="middle">−5, −5</text><text class="hc-cap hc-ink" x="343" y="226" text-anchor="middle">均衡：都保護</text></g>
+        <text class="hc-cap" x="270" y="272" text-anchor="middle">每格前面是美國，後面是日本</text>
+      </svg>
+    </div>
+    <div class="boxhero__rail" aria-hidden="true"></div>
+  </header>
+</div>
+
+<nav class="route" aria-label="這一關的路線">
+  <ol>
+    <li><a href="#part-a" data-part="a"><b>A</b>需要的知識</a></li>
+    <li><a href="#part-b" data-part="b"><b>B</b>周圍的知識</a></li>
+    <li><a href="#part-c" data-part="c"><b>C</b>題目怎麼變</a></li>
+    <li><a href="#part-d" data-part="d"><b>D</b>一頁整理</a></li>
+    <li><a href="#part-e" data-part="e"><b>E</b>做題</a></li>
+  </ol>
+</nav>
+
+<main class="lesson">
+
+  <section class="intro">
+    <p class="lead">上一關看的是一個國家<strong>之內</strong>：受害的消費者很多卻不出聲，受益的少數生產者很會遊說，所以保護政策留得下來。這一關把舞台換到國家<strong>之間</strong>。每個國家都知道大家一起自由貿易最好，<mark>結果卻是每個國家都在保護</mark>。</p>
+    <p>老師圈的這一題問：這個矛盾，用賽局理論要怎麼解釋。答案只有一個名詞，背後是一張 2 × 2 的表。先把那張表讀懂，再看各國怎麼用協定解開它，最後補上優惠貿易協定的兩個效果。</p>
+    <div class="takeaway">
+      <h2>讀完這一關，你會</h2>
+      <ul>
+        <li>看懂課本 Table 10-3 的報酬表，說得出為什麼兩國都選保護，結果卻比一起自由貿易差</li>
+        <li>分得出 <span class="t" lang="en">prisoner's dilemma</span>、<span class="t" lang="en">collective action</span>、<span class="t" lang="en">trade war</span>、<span class="t" lang="en">rent seeking</span> 各在講什麼</li>
+        <li>記住 GATT 和 WTO 的年代、烏拉圭回合、爭端解決，並分辨 <span class="t" lang="en">trade creation</span> 和 <span class="t" lang="en">trade diversion</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═════════ A ═════════ -->
+  <section class="part" id="part-a" data-label="A 需要的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">A</span>
+      <p class="eyebrow">這題需要的知識</p>
+      <h2><span class="nb">每個國家都想保護，</span><span class="nb">結果大家一起變差</span></h2>
+    </header>
+
+    <h3 id="a1"><i>A1</i>把兩國的選擇畫成一張表</h3>
+    <p>假設世界上只有美國和日本，各自要決定：開放市場，也就是<strong>自由貿易</strong>（<span class="t" lang="en">free trade</span>），或擋住進口，也就是<strong>保護</strong>（<span class="t" lang="en">protection</span>）。</p>
+    <p>一國的好壞還要看對方選什麼。兩國各兩個選擇，共四種結果；把每種結果下兩國各得多少填進表裡，就是賽局理論的<strong>報酬表</strong>（<span class="t" lang="en">payoff matrix</span>）。課本 Table 10-3 就是一張，標題叫 <span class="t" lang="en">The Problem of Trade Warfare</span>（貿易戰的問題）：</p>
+
+    <div class="tbl wide rv"><table>
+      <thead><tr><th scope="col"><span class="sr">美國的選擇</span></th><th scope="col">日本自由貿易<span lang="en">Japan: Free trade</span></th><th scope="col">日本保護<span lang="en">Japan: Protection</span></th></tr></thead>
+      <tbody>
+        <tr><th scope="row">美國自由貿易<span lang="en">U.S.: Free trade</span></th><td class="up">美國 10，日本 10</td><td>美國 −10，日本 20</td></tr>
+        <tr><th scope="row">美國保護<span lang="en">U.S.: Protection</span></th><td>美國 20，日本 −10</td><td class="down">美國 −5，日本 −5</td></tr>
+      </tbody>
+    </table></div>
+
+    <p>數字代表福利，越大越好，負的就是受損。都自由貿易，兩國各得 10。一國保護、一國開放，保護的那國得 20，開放的那國吃虧，得 −10。都保護，各得 −5。</p>
+    <p>老師在投影片上把「都自由貿易」那格標「最佳」，「都保護」那格標「最糟」。兩國加起來，都保護只有 −10，確實最糟。</p>
+
+    <div class="quick" data-right="b">
+      <p class="quick__label">先猜猜看</p>
+      <p class="quick__q">如果你是美國，而且確定日本會選自由貿易，你會選哪一個？</p>
+      <div class="quick__opts"><button type="button" data-k="a">自由貿易，拿 10</button><button type="button" data-k="b">保護，拿 20</button></div>
+      <p class="quick__why" hidden>日本開放、美國保護，美國拿 20，比一起自由貿易的 10 多。只看自己的話，保護比較划算。</p>
+    </div>
+
+    <h3 id="a2"><i>A2</i><span><span class="nb">不管對方怎麼做，</span><span class="nb">保護都比較划算</span></span></h3>
+    <p>日本也可能選保護。美國不知道日本會怎麼選，所以兩種情況都要想一遍。</p>
+
+    <figure class="fig wide rv" id="fig1">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>1</b></span>
+        <div><h4><span class="nb">日本怎麼選，</span><span class="nb">美國都是保護多拿</span></h4><p>切換日本的選擇，比較美國兩個選項各拿多少</p></div>
+      </header>
+      <div class="seg" role="group" aria-label="日本的選擇" id="f1-seg">
+        <button type="button" data-v="0" aria-pressed="true">日本選自由貿易</button>
+        <button type="button" data-v="1" aria-pressed="false">日本選保護</button>
+      </div>
+      <div class="split" style="margin-top:16px">
+        <div>
+          <table class="l20-mini" id="f1-mini">
+            <thead><tr><td></td><th scope="col"><small>日本</small>自由貿易</th><th scope="col"><small>日本</small>保護</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><small>美國</small>自由貿易</th><td data-c="0" data-r="0">美國拿<b>10</b></td><td data-c="1" data-r="0">美國拿<b>−10</b></td></tr>
+              <tr><th scope="row"><small>美國</small>保護</th><td data-c="0" data-r="1">美國拿<b>20</b></td><td data-c="1" data-r="1">美國拿<b>−5</b></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="l20-side"><div id="f1-bars"></div></div>
+      </div>
+      <p class="fig__note is-go" id="f1-note">日本選自由貿易時，美國保護拿 20，比自由貿易的 10 多 10。</p>
+      <figcaption>日本開放時，美國保護多拿 10；日本保護時，美國保護少虧 5。表是對稱的，換成日本來想也一樣。數字來自課本 Table 10-3。</figcaption>
+    </figure>
+
+    <p>這就是整件事的關鍵：<mark>不管對方怎麼做，自己選保護都比較好</mark>。這種選擇叫<strong>優勢策略</strong>（<span class="t" lang="en">dominant strategy</span>）。日本也這樣想，於是兩國都保護，落在 −5、−5 那一格。</p>
+    <p>可是 −5 比 10 差很多。兩國都替自己打算，最後一起走到都不想要的地方。這就是題目說的 <span class="t" lang="en">paradox</span>（矛盾）。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">In this example, each country acting individually would be better off with protection (20 &gt; 10), but both would be better off if both chose free trade than if both choose protection (10 &gt; -5).<span lang="zh-Hant">在這個例子裡，每個國家單獨行動時，選保護比較好（20 大於 10）；但兩國都選自由貿易，會比兩國都選保護更好（10 大於 −5）。</span></blockquote>
+    </div>
+
+    <p>這種「個別理性、集體變糟」的局面，賽局理論叫做<strong>囚犯困境</strong>（<span class="t" lang="en">prisoner's dilemma</span>）。名字來自一個故事：兩個共犯被分開審問，不管同伴招不招，自己招供都判得比較輕，所以兩人都招，結果比兩人都不招還慘。把「招供」換成「保護」，就是 Table 10-3。</p>
+
+    <aside class="tag">
+      <p class="tag__label">白話說</p>
+      <p>每個人都偷偷多拿一點，大家就一起變窮。問題不在誰笨，在於沒有人能保證對方不偷拿。</p>
+    </aside>
+
+    <h3 id="a3"><i>A3</i><span><span class="nb">協定，</span><span class="nb">讓兩國一起走到自由貿易</span></span></h3>
+    <p>問題出在沒辦法保證對方不保護，解法就是把保證做出來：簽一份<strong>有約束力的協定</strong>（<span class="t" lang="en">binding agreement</span>），誰違約就要付出代價。下面這張圖在 Table 10-3 上加一個違約代價 15，這個數字是為了說明而舉的例子，意思是違約的國家會被報復（B1 會講 WTO 怎麼做）。</p>
+
+    <figure class="fig wide rv" id="fig2">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>2</b></span>
+        <div><h4><span class="nb">違約要付代價，</span><span class="nb">均衡就換到自由貿易</span></h4><p>切換有沒有協定。數字下面有黃線的，是那一國面對對方選擇時的最佳選擇；黃底那格是均衡</p></div>
+      </header>
+      <div class="seg" role="group" aria-label="有沒有協定" id="f2-seg">
+        <button type="button" data-v="0" aria-pressed="true">沒有協定</button>
+        <button type="button" data-v="15" aria-pressed="false">有約束力的協定</button>
+      </div>
+      <div id="f2-pay" style="margin-top:14px"></div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>保護的一方要付的代價</dt><dd id="f2-pen">0</dd></div>
+        <div class="stat"><dt>兩國合計</dt><dd id="f2-sum">−10</dd></div>
+        <div class="stat stat--hot"><dt>均衡</dt><dd id="f2-eq">都保護</dd></div>
+      </dl>
+      <figcaption>沒有協定，均衡是都保護，兩國合計 −10。有了協定，保護的一方要被扣 15，保護不再划算，均衡換到都自由貿易，合計 20，正好是老師標「最佳」的那一格。</figcaption>
+    </figure>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">If Japan and the U.S. can establish a binding agreement to maintain free trade, both can avoid the temptation of protection and both can be made better off.<span lang="zh-Hant">如果日本和美國能建立一份有約束力的協定來維持自由貿易，兩國都能避開保護的誘惑，兩國都能變得更好。</span></blockquote>
+      <p>老師在 <span class="t" lang="en">temptation</span> 上面註記「誘惑」。</p>
+    </div>
+
+    <p>談判還有第二個好處。<strong>多邊談判</strong>（<span class="t" lang="en">multilateral negotiations</span>）把「我開放」和「你也開放」綁在一起，出口商相信外國市場會變大，就會出來支持自由貿易，抵銷進口競爭產業的反對。</p>
+
+    <h3 id="a4"><i>A4</i>對回題目的選項</h3>
+    <p>題目的關鍵字是 <span class="t" lang="en">A game-theory explanation</span>，要找一個<strong>賽局</strong>的名字：</p>
+    <div class="tbl wide rv"><table>
+      <thead><tr><th scope="col">選項</th><th scope="col">它在講什麼</th><th scope="col">是不是答案</th></tr></thead>
+      <tbody>
+        <tr class="is-hot"><th scope="row"><span lang="en">prisoner's dilemma</span>囚犯困境</th><td>賽局：各方都選保護，結果比一起合作差</td><td class="up">是</td></tr>
+        <tr><th scope="row"><span lang="en">trade war</span>貿易戰</th><td>各國都設限的「結果」，不是解釋它的理論</td><td class="down">不是</td></tr>
+        <tr><th scope="row"><span lang="en">collective action</span>集體行動</th><td>一國之內：每個消費者損失太小，不值得出來反對（第 19 關）</td><td class="down">不是</td></tr>
+        <tr><th scope="row"><span lang="en">rent seeking</span>尋租</th><td>花資源去爭取配額許可和它的利潤，是一種浪費</td><td class="down">不是</td></tr>
+        <tr><th scope="row"><span lang="en">benefit-cost analysis</span>成本效益分析</th><td>比較好處和代價的一般方法，不是賽局</td><td class="down">不是</td></tr>
+      </tbody>
+    </table></div>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p><span class="t" lang="en">Trade war</span> 是結果，問「解釋」時不選它。<span class="t" lang="en">Collective action</span> 講一國之內的人，囚犯困境講國與國之間。</p>
+    </div>
+
+    <div class="key">
+      <p class="key__label">一句話記住</p>
+      <p>不管對方怎麼做，保護都比較好，所以都保護，結果比都自由貿易差，這叫 <span class="t" lang="en">prisoner's dilemma</span>。解法是有約束力的國際協定。</p>
+    </div>
+  </section>
+
+  <!-- ═════════ B ═════════ -->
+  <section class="part" id="part-b" data-label="B 周圍的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">B</span>
+      <p class="eyebrow">周圍的相關知識</p>
+      <h2><span class="nb">解開困境的協定，</span><span class="nb">長什麼樣子</span></h2>
+    </header>
+    <p>協定可以解開囚犯困境。Ch10 後半段講的就是真實世界的協定：GATT、WTO，和只在少數國家之間的優惠貿易協定。這裡的題目，記得名稱和年代就能拿分。</p>
+
+    <h3 id="b1"><i>B1</i>從 GATT 到 WTO</h3>
+    <p>課本 Figure 10-5 畫出美國平均關稅：1930 年代初接近 60%，到 2000 年代只剩 5% 上下（從圖上讀出的大約數字）。這段下降主要靠國際談判。</p>
+
+    <figure class="fig wide rv steps" id="fig3">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>3</b></span>
+        <div><h4><span class="nb">從一國亂課稅，</span><span class="nb">到有警察的國際組織</span></h4><p>按「下一步」，時間軸上的黃點會往後走</p></div>
+      </header>
+      <div class="l20-tl" id="f3-chart"></div>
+      <ol class="steps__list">
+        <li><b>1930　Smoot-Hawley Act</b>美國通過一部投影片形容為「非常不負責任」的關稅法。關稅大幅上升，美國的貿易急遽下滑。這是一國單方面保護的下場。</li>
+        <li><b>1944 起　改走談判</b>投影片說，1944 年以後關稅和其他貿易限制的下降，大多來自國際談判。Smoot-Hawley 之後，最早的嘗試是雙邊談判：美國降低某些進口的關稅，換對方降低某些美國出口的關稅。但雙邊談判的好處會「外溢」給沒讓步的國家，沒有充分利用國際協調。</li>
+        <li><b>1947　GATT</b>23 個國家照一套臨時的規則開始談判，這套規則就是<span lang="en">General Agreement on Tariffs and Trade</span>（關稅暨貿易總協定）。老師在 <span lang="en">provisional</span> 旁邊註記「臨時」：GATT 只是一份協定，不是正式的組織。</li>
+        <li><b>1994　Uruguay Round</b>GATT 的多邊談判一輪一輪進行，叫做「回合」（<span lang="en">Round</span>）。烏拉圭回合在 1994 年批准，其中一項是紡織品和成衣的配額（Multi-Fiber Agreement）要在 2005 年以前全部取消。</li>
+        <li><b>1995　WTO</b>World Trade Organization（世界貿易組織）成立，是正式的國際組織，負責執行多邊貿易談判，也負責監督。服務貿易總協定（GATS）也在 1995 年 1 月上路。課本說 WTO 就是烏拉圭回合談出來的成果。</li>
+        <li><b>2001　Doha Round</b>新一輪談判在卡達的杜哈開始，投影片說還沒談出協定。剩下的保護多半在農業、紡織和成衣這些政治上很有組織的產業。老師也註記了：中國 2001 年 11 月、台灣 2002 年 1 月加入 WTO。</li>
+      </ol>
+      <div class="steps__nav"><button type="button" data-dir="-1">上一步</button><span class="steps__count">1 / 6</span><button type="button" data-dir="1">下一步</button></div>
+    </figure>
+
+    <p>年代記兩個：<mark>GATT 1947，WTO 1995</mark>，老師在投影片右上角就只寫這兩個。中間是烏拉圭回合，1994 年批准。WTO 和 GATT 不一樣的地方：</p>
+    <ul class="dots">
+      <li><strong>管的範圍變大</strong>。GATT 管<strong>商品貿易</strong>（<span class="t" lang="en">trade in goods</span>）；GATS 管<strong>服務貿易</strong>（<span class="t" lang="en">trade in services</span>），例如保險、顧問、銀行；TRIPS 管智慧財產權，例如專利。服務貿易是到 WTO 才納入的議題。</li>
+      <li><strong>有爭端解決程序</strong>（<span class="t" lang="en">dispute settlement procedure</span>）。貿易糾紛交給 WTO 專家小組裁決；不服從的國家，WTO 會允許其他國家對它的出口設限。這就是 A3 說的「違約要付代價」。</li>
+    </ul>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">The dispute settlement procedure: a formal procedure where countries in a trade dispute can bring their case to a panel of WTO experts to rule upon.<span lang="zh-Hant">爭端解決程序：一套正式的程序，有貿易糾紛的國家可以把案子交給 WTO 的專家小組裁決。</span></blockquote>
+    </div>
+
+    <h3 id="b2"><i>B2</i><span><span class="nb">優惠貿易協定：</span><span class="nb">創造還是轉向</span></span></h3>
+    <p>另一種協定只在少數國家之間：<strong>優惠貿易協定</strong>（<span class="t" lang="en">preferential trading agreement</span>，PTA），會員國互相降關稅，對其他國家不降。</p>
+    <p>WTO 原則上不准差別待遇：對任何國家的關稅都不高於待遇最好的那一國，叫<strong>最惠國待遇</strong>（<span class="t" lang="en">most favored nation</span>，MFN）。例外是會員間關稅降到零，有兩種：</p>
+    <div class="cards wide">
+      <div class="card card--box"><h5>自由貿易區</h5><p lang="en">Free trade area</p><p>會員間自由貿易，對非會員國各自有自己的貿易政策。</p><ul><li>例子：北美自由貿易協定（NAFTA）</li></ul></div>
+      <div class="card card--box"><h5>關稅同盟</h5><p lang="en">Customs union</p><p>會員間自由貿易，對非會員國用同一套對外政策。</p><ul><li>例子：歐盟（European Union）</li></ul></div>
+    </div>
+    <p>PTA 不一定讓國家變好。判斷時只問一個問題：<mark>簽了協定以後，會員國的貨取代了誰</mark>。</p>
+    <ul class="dots">
+      <li><strong>貿易創造</strong>（<span class="t" lang="en">trade creation</span>）：取代的是<strong>本國高成本的生產</strong>，福利上升。</li>
+      <li><strong>貿易轉向</strong>（<span class="t" lang="en">trade diversion</span>）：取代的是<strong>非會員國的低成本進口</strong>，改向比較貴的會員國買，福利下降。</li>
+    </ul>
+    <p>下面是為了說明而舉的例子：本國自己做每單位成本 10，會員國賣 7，非會員國賣 6。簽約前兩個外國都要付關稅，簽約後只有非會員國要付。</p>
+
+    <figure class="fig wide rv" id="fig4">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>4</b></span>
+        <div><h4><span class="nb">關稅原本多高，</span><span class="nb">決定是創造還是轉向</span></h4><p>拉滑桿調整簽協定之前的關稅，看黃色格子換到哪裡</p></div>
+      </header>
+      <div class="tbl l20-pta" id="f4-tbl"></div>
+      <div class="fig__ctrl">
+        <label for="f4-t">簽協定前每單位的關稅</label>
+        <input class="rng" id="f4-t" type="range" min="0.5" max="5.5" step="1" value="4.5">
+        <output for="f4-t" id="f4-to">4.5</output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>簽約前向誰買</dt><dd id="f4-before">本國生產</dd></div>
+        <div class="stat"><dt>簽約後向誰買</dt><dd id="f4-after">會員國</dd></div>
+        <div class="stat"><dt>國家每單位實際付出</dt><dd id="f4-cost">10 → 7</dd></div>
+        <div class="stat stat--hot"><dt>效果</dt><dd id="f4-eff">貿易創造</dd></div>
+      </dl>
+      <p class="fig__note is-go" id="f4-note"></p>
+      <figcaption>黃色格子是買家會選的最便宜來源。「國家實際付出」只算生產成本或付給外國的錢，關稅是買家付給政府，不算。這是簡化的說明，不考慮數量改變。</figcaption>
+    </figure>
+
+    <p>關稅高時，取代的是本國生產，是貿易創造。關稅低時，會員國免稅把原本最便宜的非會員國擠掉；買家付的價格變低了，但政府收不到關稅，國家實際付出從 6 變成 7，是貿易轉向。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">occurs when high-cost domestic production is replaced by low-cost imports from other members.<span lang="zh-Hant">（貿易創造）發生在本國的高成本生產，被來自其他會員國的低成本進口取代的時候。</span></blockquote>
+      <blockquote lang="en">occurs when low-cost imports from nonmembers are diverted to high-cost imports from member nations.<span lang="zh-Hant">（貿易轉向）發生在原本來自非會員國的低成本進口，轉成來自會員國的高成本進口的時候。</span></blockquote>
+      <p>老師在這兩句旁邊註記：貿易創造 welfare ↑，貿易轉向 welfare ↓。2025 期末考第 7 題考的就是第一句。</p>
+    </div>
+  </section>
+
+  <!-- ═════════ C ═════════ -->
+  <section class="part" id="part-c" data-label="C 題目怎麼變">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">C</span>
+      <p class="eyebrow">題目會怎麼變</p>
+      <h2><span class="nb">老師換個問法，</span><span class="nb">你要知道什麼</span></h2>
+    </header>
+    <p>這一關的題目有兩種：「描述一個現象，問它叫什麼」，選項會擺好幾個 Ch10 的名詞讓你混淆；還有「問機構和協定」的名稱、年代、範圍。先用分類遊戲練第一種，再用變形器練 2025 期末考那一題。</p>
+
+    <figure class="fig wide rv" id="fig5">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>5</b></span>
+        <div><h4><span class="nb">四個長得很像的名詞，</span><span class="nb">各講一件事</span></h4><p>每一句屬於哪一個，點一下就會告訴你對不對</p></div>
+      </header>
+      <div id="f5-sort"></div>
+      <figcaption>分不出來時問兩件事：這是在講國與國之間，還是一國之內；是在講原因，還是結果。</figcaption>
+    </figure>
+
+    <figure class="fig wide rv morph" id="fig6">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>6</b></span>
+        <div><h4>題目變形器</h4><p>換掉句子裡的三個詞，看這句話還對不對</p></div>
+      </header>
+      <p class="morph__sent" lang="en">Trade <b data-out="name">creation</b> occurs when <b data-out="from">high-cost domestic production</b> is replaced by <b data-out="to">low-cost imports from other members</b>.</p>
+      <div class="morph__rows">
+        <div class="morph__row">
+          <span>效果的名字</span>
+          <div class="seg" role="group" aria-label="效果的名字" data-slot="name">
+            <button type="button" data-v="creation" aria-pressed="true" lang="en">creation</button>
+            <button type="button" data-v="diversion" aria-pressed="false" lang="en">diversion</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>被取代的是</span>
+          <div class="seg" role="group" aria-label="被取代的是" data-slot="from">
+            <button type="button" data-v="high-cost domestic production" aria-pressed="true" lang="en">high-cost domestic production</button>
+            <button type="button" data-v="low-cost imports from nonmembers" aria-pressed="false" lang="en">low-cost imports from nonmembers</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>換成</span>
+          <div class="seg" role="group" aria-label="換成" data-slot="to">
+            <button type="button" data-v="low-cost imports from other members" aria-pressed="true" lang="en">low-cost imports from other members</button>
+            <button type="button" data-v="high-cost imports from member nations" aria-pressed="false" lang="en">high-cost imports from member nations</button>
+          </div>
+        </div>
+      </div>
+      <div class="verdict is-true" aria-live="polite">
+        <span class="verdict__mark" aria-hidden="true">
+          <svg class="i-yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19.5 7"/></svg>
+          <svg class="i-no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6.5 6.5 17.5 17.5M17.5 6.5 6.5 17.5"/></svg>
+        </span>
+        <h5></h5><p></p>
+      </div>
+    </figure>
+
+    <div class="ways wide">
+      <article class="way rv">
+        <p class="way__no">換法 1</p>
+        <h4>換說法，問名字</h4>
+        <p>看到 <span class="t" lang="en">game-theory</span> 就選 <span class="t" lang="en">prisoner's dilemma</span>。改問「每個國家都保護會造成什麼」，才是 <span class="t" lang="en">trade war</span>。</p>
+        <p class="src">老師圈題 Ch10 第 15 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 2</p>
+        <h4>問機構和回合</h4>
+        <p>WTO 是哪個回合談出來的：<span class="t" lang="en">Uruguay Round</span>。誰訂貿易爭端的解決程序：<span class="t" lang="en">World Trade Organization</span>。</p>
+        <p class="src">老師練習題 Ch10 第 3、5 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 3</p>
+        <h4>問成果和範圍</h4>
+        <p>GATT 和 WTO 帶來：<span class="t" lang="en">reductions in trade barriers via multilateral negotiations</span>。GATT 沒處理好、WTO 才納入的：<span class="t" lang="en">services trade</span>。</p>
+        <p class="src">老師練習題 Ch10 第 13、14 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 4</p>
+        <h4>換主題，問 PTA</h4>
+        <p>給定義問名字：取代本國高成本生產，是 <span class="t" lang="en">trade creation</span>；取代非會員國低成本進口，是 <span class="t" lang="en">trade diversion</span>。</p>
+        <p class="src">2025 期末考第 7 題</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ D ═════════ -->
+  <section class="part" id="part-d" data-label="D 一頁整理">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">D</span>
+      <p class="eyebrow">一頁整理</p>
+      <h2>考前只看這一頁</h2>
+    </header>
+
+    <div class="sheet rv">
+      <ol>
+        <li>Table 10-3：都自由貿易 (10, 10)，都保護 (−5, −5)。不管對方怎麼做，保護都比較好，所以都保護。</li>
+        <li>各自理性、一起變差，叫 <span class="t" lang="en">prisoner's dilemma</span>；結果是 <span class="t" lang="en">trade war</span>；解法是 <span class="t" lang="en">binding agreement</span>。</li>
+        <li><span class="t" lang="en">Collective action</span> 是一國之內的問題，<span class="t" lang="en">rent seeking</span> 是爭取配額租的浪費，兩個都不是賽局的答案。</li>
+        <li>GATT 1947（臨時），烏拉圭回合 1994 批准，WTO 1995（正式組織），多了服務貿易（GATS）和爭端解決程序。</li>
+        <li>PTA 取代的是本國高成本生產：<span class="t" lang="en">trade creation</span>，福利上升。取代的是非會員國低成本進口：<span class="t" lang="en">trade diversion</span>，福利下降。</li>
+      </ol>
+    </div>
+
+    <p class="subhead wide">名詞解釋可以這樣寫</p>
+    <div class="terms wide">
+      <article class="term rv">
+        <h4 lang="en">Prisoner's dilemma</h4>
+        <p class="term__zh">囚犯困境</p>
+        <p>一種賽局：不管對方怎麼做，每一方選保護都比較好，所以都選保護；但兩國都自由貿易，會比都保護更好。</p>
+        <p class="en" lang="en">A game in which each country is better off with protection regardless of what the other does, yet both would be better off if both chose free trade.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">World Trade Organization (WTO)</h4>
+        <p class="term__zh">世界貿易組織</p>
+        <p>1995 年成立的正式組織，取代 1947 年的臨時協定 GATT，執行並監督多邊貿易談判。</p>
+        <p class="en" lang="en">A formal organization established in 1995, replacing the provisional GATT of 1947, for implementing and policing multilateral trade negotiations.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Dispute settlement procedure</h4>
+        <p class="term__zh">爭端解決程序</p>
+        <p>貿易糾紛交給 WTO 專家小組裁決；不服從的國家，其出口可能被其他國家設限。</p>
+        <p class="en" lang="en">A formal WTO procedure in which a panel of experts rules on a trade dispute; a country that refuses to comply may face trade restrictions on its exports.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Trade creation</h4>
+        <p class="term__zh">貿易創造</p>
+        <p>優惠貿易協定讓本國高成本的生產，被會員國的低成本進口取代，國家福利上升。</p>
+        <p class="en" lang="en">Occurs when high-cost domestic production is replaced by low-cost imports from other members; national welfare rises.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Trade diversion</h4>
+        <p class="term__zh">貿易轉向</p>
+        <p>優惠貿易協定讓原本來自非會員國的低成本進口，轉成來自會員國的高成本進口，國家福利下降。</p>
+        <p class="en" lang="en">Occurs when low-cost imports from nonmembers are diverted to high-cost imports from member nations; national welfare falls.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ E ═════════ -->
+  <section class="part" id="part-e" data-label="E 做題">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">E</span>
+      <p class="eyebrow">做題</p>
+      <h2><span class="nb">換你了：</span><span class="nb">1 題圈題，</span><span class="nb">5 題變化題</span></h2>
+    </header>
+
+    <div class="gate" id="gate">
+      <h3>都讀完了嗎</h3>
+      <p><span class="nb">題目是考卷上的英文原文，</span><span class="nb">可以隨時打開中文對照。</span><span class="nb">每答一題，會逐一解釋每個選項。</span></p>
+      <div class="gate__list">
+        <span class="src src--circled">老師圈題 1 題</span>
+        <span class="src">老師練習題 4 題</span>
+        <span class="src src--exam">2025 期末考 1 題</span>
+      </div>
+      <button class="btn" id="gate-btn" type="button">開始做題<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+
+    <div class="quiz" id="quiz" hidden></div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  內容依據 Krugman, Obstfeld and Melitz《International Economics: Theory and Policy》第 12 版第 10 章，以及老師的上課投影片與練習題。
+</footer>
+
+<script src="js/stops.js"></script>
+<script src="js/site.js"></script>
+<script src="js/figs.js"></script>
+<script src="js/l20.js"></script>
+</body>
+</html>

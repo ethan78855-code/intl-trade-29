@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-ch="8">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 9 關｜貿易成本與出口決策：能賺錢，不一定出口｜國貿通關</title>
+<meta name="description" content="國貿期末 29 題，一題一關。第 9 關：老師圈題 Ch8 第 10 題，廠商的成本差異、貿易成本與出口決策，以及傾銷。">
+<meta name="theme-color" content="#0E7490">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('gm29.theme'); } catch (e) {}
+  if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t;
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Big+Shoulders+Stencil+Display:wght@900&family=LXGW+WenKai+TC&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<style>
+/* 第 9 關專用：圖上的對照點 */
+.p-dot.l09-ghost { stroke: var(--mist); }
+</style>
+</head>
+<body data-stop="09">
+
+<div class="bar">
+  <a class="bar__brand" href="index.html"><span class="bar__glyph" aria-hidden="true"></span>國貿通關</a>
+  <div class="bar__where">
+    <span class="bar__stop">09 / 29</span>
+    <span class="bar__part" id="bar-part">貿易成本與出口決策</span>
+  </div>
+  <button class="bar__theme" id="theme-btn" type="button" aria-label="切換深色或淺色">
+    <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>
+    <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg>
+  </button>
+  <span class="bar__read" aria-hidden="true"></span>
+</div>
+
+<div class="hero-wrap">
+  <header class="boxhero">
+    <div class="boxhero__rail" aria-hidden="true"></div>
+    <div class="boxhero__body">
+      <div class="boxhero__code" aria-hidden="true">CH08·Q10<small>09 / 29</small></div>
+      <div>
+        <p class="boxhero__chips"><span class="chip chip--solid">第 9 關</span><span class="chip chip--line">老師圈題 Ch8 第 10 題</span></p>
+        <h1 style="--h1n:5">能賺錢，<br>不一定出口</h1>
+        <p class="boxhero__sub">貿易成本與出口決策<span lang="en">Trade costs and export decisions</span></p>
+        <dl class="plate">
+          <div><dt>閱讀</dt><dd>13<small>分鐘</small></dd></div>
+          <div><dt>互動圖</dt><dd>6<small>張</small></dd></div>
+          <div><dt>題目</dt><dd>5<small>題</small></dd></div>
+        </dl>
+      </div>
+      <svg class="boxhero__curve" viewBox="0 0 440 290" role="img" aria-label="兩家廠商的成本加上貿易成本 5：成本 2 的廠商加上去是 7，低於門檻 c* = 10，會出口；成本 6 的廠商加上去是 11，超過門檻，只在國內賣。">
+        <path class="hc-axis" d="M40 14V250H436"/>
+        <text class="hc-cap" x="50" y="22">每單位成本</text>
+        <path class="hc-dash" d="M40 80H430"/>
+        <text class="hc-cap" x="50" y="70">門檻 c* = 10</text>
+        <rect class="hc-area" x="100" y="216" width="84" height="34"/>
+        <rect class="hc-area--hot" x="100" y="131" width="84" height="85"/>
+        <text class="hc-cap hc-ink" x="142" y="179" text-anchor="middle">+ t = 5</text>
+        <rect class="hc-area" x="262" y="148" width="84" height="102"/>
+        <rect class="hc-area--hot" x="262" y="63" width="84" height="85"/>
+        <text class="hc-cap hc-ink" x="304" y="111" text-anchor="middle">+ t = 5</text>
+        <text class="hc-cap" x="142" y="272" text-anchor="middle">c = 2</text>
+        <text class="hc-cap" x="304" y="272" text-anchor="middle">c = 6</text>
+        <g class="hc-pt"><text class="hc-mid" x="142" y="120" text-anchor="middle">7 出口</text></g>
+        <g class="hc-pt"><text class="hc-mid" x="304" y="50" text-anchor="middle">11 不出口</text></g>
+      </svg>
+    </div>
+    <div class="boxhero__rail" aria-hidden="true"></div>
+  </header>
+</div>
+
+<nav class="route" aria-label="這一關的路線">
+  <ol>
+    <li><a href="#part-a" data-part="a"><b>A</b>需要的知識</a></li>
+    <li><a href="#part-b" data-part="b"><b>B</b>周圍的知識</a></li>
+    <li><a href="#part-c" data-part="c"><b>C</b>題目怎麼變</a></li>
+    <li><a href="#part-d" data-part="d"><b>D</b>一頁整理</a></li>
+    <li><a href="#part-e" data-part="e"><b>E</b>做題</a></li>
+  </ol>
+</nav>
+
+<main class="lesson">
+
+  <section class="intro">
+    <p class="lead">第 7、8 關的壟斷性競爭模型有一個很方便的假設：產業裡每一家廠商都一模一樣。真實世界不是這樣。同一個產業裡，有的廠商成本低、做得大，有的成本高、勉強撐著。這一關把這個假設拿掉，問一個很實際的問題：<mark>哪些廠商會出口？</mark></p>
+    <p>答案出乎很多人意料。美國的製造業廠商，大部分完全不出口。原因是賣到國外要多付一筆<strong>貿易成本</strong>，只有成本夠低的廠商付得起。老師圈的這一題就在問貿易成本造成的結果。B 段還會教 2025 期末考名詞解釋考過的<strong>傾銷</strong>（<span class="t" lang="en">dumping</span>），它和貿易成本是同一套道理。</p>
+    <div class="takeaway">
+      <h2>讀完這一關，你會</h2>
+      <ul>
+        <li>說得出邊際成本低的廠商，為什麼價格比較低、賣得比較多、賺得比較多</li>
+        <li>用「c + t 有沒有低於 c*」判斷一家廠商會不會出口，知道為什麼只有一部分廠商出口</li>
+        <li>寫得出 <span class="t" lang="en">dumping</span> 的名詞解釋，包括它的兩個條件</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═════════ A ═════════ -->
+  <section class="part" id="part-a" data-label="A 需要的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">A</span>
+      <p class="eyebrow">這題需要的知識</p>
+      <h2><span class="nb">廠商不一樣，</span><span class="nb">再加上貿易成本</span></h2>
+    </header>
+
+    <h3 id="a1"><i>A1</i><span><span class="nb">成本低的廠商，</span><span class="nb">什麼都比較好</span></span></h3>
+    <p>先回想第 6 關：壟斷性競爭的廠商自己定價。它面對一條往右下走的需求線，想多賣就得降價。它會一直生產到<strong>邊際收益等於邊際成本</strong>（<span class="t" lang="en">MR = MC</span>）為止，再從需求線上讀出能賣的價格。</p>
+    <p>現在假設同一個產業裡有兩家廠商，面對同樣的需求，只差在<strong>邊際成本</strong>（<span class="t" lang="en">marginal cost</span>，多做一個要多花的錢）不同。為了說明，我們用一條簡單的需求線 <i>P</i> = 10 − <i>Q</i>：</p>
+    <ul class="dots">
+      <li>廠商 1 的邊際成本 <i>c</i><sub>1</sub> = 2 元。MR = 10 − 2<i>Q</i> = 2，所以 <i>Q</i> = 4，價格 <i>P</i> = 6。</li>
+      <li>廠商 2 的邊際成本 <i>c</i><sub>2</sub> = 6 元。MR = 10 − 2<i>Q</i> = 6，所以 <i>Q</i> = 2，價格 <i>P</i> = 8。</li>
+    </ul>
+    <p>每賣一個，廠商 1 賺 6 − 2 = 4 元，賣 4 個，一共 16 元；廠商 2 每個賺 8 − 6 = 2 元，賣 2 個，一共 4 元。這個「(價格 − 邊際成本) × 數量」叫<strong>營業利潤</strong>（<span class="t" lang="en">operating profit</span>），是還沒扣掉固定成本的利潤。投影片 Figure 8-6 寫成 Π = (<i>P</i> − <i>c</i>) × <i>Q</i>。</p>
+
+    <figure class="fig wide rv" id="fig1">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>1</b></span>
+        <div><h4><span class="nb">邊際成本越低，</span><span class="nb">價格越低、賣得越多、賺得越多</span></h4><p>拉滑桿，或直接在圖上上下拖曳，改變這家廠商的邊際成本</p></div>
+      </header>
+      <div id="f1-chart"></div>
+      <div class="legend"><span><i class="sw-l"></i>這一家的邊際成本 MC</span><span><i class="sw-l sw-l--dash"></i>對照：邊際成本 6 的廠商</span><span><i class="sw-go"></i>營業利潤</span></div>
+      <div class="fig__ctrl">
+        <label for="f1-c">邊際成本 c</label>
+        <input class="rng" id="f1-c" type="range" min="1" max="9" step="0.5" value="2">
+        <output for="f1-c" id="f1-co">2</output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>價格 P</dt><dd id="f1-p">6<small>元</small></dd></div>
+        <div class="stat"><dt>數量 Q</dt><dd id="f1-q">4<small>個</small></dd></div>
+        <div class="stat"><dt>每個賺 P − c</dt><dd id="f1-m">4<small>元</small></dd></div>
+        <div class="stat stat--hot"><dt>營業利潤</dt><dd id="f1-pi">16<small>元</small></dd></div>
+      </dl>
+      <figcaption>需求線 P = 10 − Q 是為了說明而舉的例子，圖的畫法照投影片 Figure 8-6(a)。把邊際成本往上拉，MC 線和 MR 的交點往左移：賣得少、價格高，綠色的利潤長方形一路縮小。邊際成本拉到接近 10 時，利潤幾乎是 0。</figcaption>
+    </figure>
+
+    <p>拉一拉就看得出規律：<mark>邊際成本低的廠商，價格比較低、產量比較多、利潤比較多</mark>。這正是老師練習題第 9 題的答案 <span class="t" lang="en">lower; more; more</span>。</p>
+    <p>注意最後那個門檻。需求線碰到縱軸的地方是 10 元，代表價格到 10 元就一個也賣不掉。邊際成本到了 10 元，怎麼定價都賺不到錢。投影片把這個門檻叫 <strong><i>c</i>*</strong>，老師在 Figure 8-6 旁邊寫了「當 MC = C* 時 Π = 0」。成本高於 <i>c</i>* 的廠商不會生產。</p>
+
+    <aside class="tag">
+      <p class="tag__label">白話說</p>
+      <p>同一條街上兩家飲料店，進貨成本低的那家可以賣得比較便宜，客人比較多，每杯還賺得比較多。成本高的那家只能少賣一點、賣貴一點。</p>
+    </aside>
+
+    <h3 id="a2"><i>A2</i><span><span class="nb">市場整合：</span><span class="nb">有人贏、有人輸、</span><span class="nb">有人退出</span></span></h3>
+    <p>把每一家廠商的營業利潤，對著它的邊際成本畫出來，會得到一條往右下走的曲線（投影片 Figure 8-6(b)）：成本越低，利潤越高；成本到 <i>c</i>* 時利潤剛好是 0。老師在這幾張投影片旁邊寫了「假設為異質性廠商」，意思就是：廠商的成本不一樣。</p>
+    <p>現在開放貿易，兩國市場整合在一起。對每一家廠商來說，有兩件事同時發生（投影片 Figure 8-7）：</p>
+    <ul class="dots">
+      <li><strong>市場變大</strong>（總銷售量 <i>S</i> 上升）：每家面對的需求線變平，同樣降一點價，可以多賣很多。老師的註記是「<i>S</i> 上升，斜率變小」。</li>
+      <li><strong>對手變多</strong>（廠商數 <i>n</i> 上升）：需求線碰到縱軸的位置往下掉，能定的最高價格變低。老師的註記是「<i>n</i> 上升，截距下降」。</li>
+    </ul>
+    <p>為了說明，假設需求線從 <i>P</i> = 10 − <i>Q</i> 變成比較平、比較低的 <i>P</i> = 8 − <i>Q</i>/2。成本 2 的廠商，原本 <i>Q</i> = 4、<i>P</i> = 6、利潤 16；整合後 MR = 8 − <i>Q</i> = 2，<i>Q</i> = 6、<i>P</i> = 5，利潤 (5 − 2) × 6 = 18，變多了。成本 5 的廠商，原本利潤 6.25；整合後 <i>Q</i> = 3、<i>P</i> = 6.5，利潤 4.5，變少了。</p>
+
+    <figure class="fig wide rv" id="fig2">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>2</b></span>
+        <div><h4><span class="nb">整合之後，</span><span class="nb">利潤線變陡：</span><span class="nb">強的更強，弱的出局</span></h4><p>切換整合前後，再拉滑桿換一家廠商</p></div>
+      </header>
+      <div class="seg" role="group" aria-label="市場整合前後" id="f2-seg">
+        <button type="button" data-v="before" aria-pressed="false">整合前</button>
+        <button type="button" data-v="after" aria-pressed="true">整合後</button>
+      </div>
+      <div id="f2-chart"></div>
+      <div class="legend"><span><i class="sw-l"></i>目前的營業利潤</span><span><i class="sw-l sw-l--dash"></i>整合前的營業利潤</span><span><i class="sw-go"></i>贏家</span><span><i class="sw-stop2"></i>退出</span></div>
+      <div class="fig__ctrl">
+        <label for="f2-c">這家廠商的邊際成本 c</label>
+        <input class="rng" id="f2-c" type="range" min="0.5" max="9.5" step="0.5" value="2">
+        <output for="f2-c" id="f2-co">2</output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>整合前的利潤</dt><dd id="f2-a">16<small>元</small></dd></div>
+        <div class="stat"><dt>整合後的利潤</dt><dd id="f2-b">18<small>元</small></dd></div>
+        <div class="stat stat--hot"><dt>這家廠商</dt><dd id="f2-w">贏家</dd></div>
+      </dl>
+      <p class="fig__note" id="f2-note"></p>
+      <figcaption>兩條需求線是為了說明而舉的例子，形狀照投影片 Figure 8-7(b)。兩條利潤線在 c 約 3.17 的地方相交：比它便宜的廠商利潤變多，是贏家；介於 3.17 和 8 之間的利潤變少，是輸家；門檻從 c* = 10 降到 c*′ = 8，成本在 8 以上的廠商被迫退出。</figcaption>
+    </figure>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">The best-performing firms take the greatest advantage of new sales opportunities and expand the most.<span lang="zh-Hant">表現最好的廠商最能利用新的銷售機會，擴張得最多。</span></blockquote>
+      <blockquote lang="en">When the better-performing firms expand and the worse-performing ones contract or exit, overall industry performance improves.<span lang="zh-Hant">表現較好的廠商擴張、表現較差的廠商萎縮或退出，整個產業的表現就提升了。</span></blockquote>
+      <p>這就是老師練習題第 8 題：廠商的平均成本曲線不同（<span class="t" lang="en">different average cost curves</span>），開放貿易會讓效率較差的廠商退出產業（<span class="t" lang="en">less efficient firms exit</span>）。生產集中到效率高的廠商，整個產業的效率提高，這是貿易的另一個好處。老師在投影片上寫，貿易和經濟整合的好處堪比科技進步。</p>
+    </div>
+
+    <h3 id="a3"><i>A3</i><span><span class="nb">賣到國外，</span><span class="nb">每個要多付 t</span></span></h3>
+    <p>到目前為止，賣到國外和賣在國內一樣容易。實際上，出口的每一個商品都要多付一筆錢：運費、保險、關稅，還有各種手續。這些統稱<strong>貿易成本</strong>（<span class="t" lang="en">trade costs</span>）。老師在投影片上寫的是「貿易成本 = 交通成本 + 關稅」。</p>
+    <p>用 <i>t</i> 代表每個出口品要多付的貿易成本。對廠商來說，<mark>在國內多賣一個的成本是 <i>c</i>，在國外多賣一個的成本變成 <i>c</i> + <i>t</i></mark>。其他什麼都沒變：假設外國市場的需求和國內一樣，門檻也是 <i>c</i>* = 10。</p>
+    <p>於是出口的判斷和 A1 一模一樣，只是把 <i>c</i> 換成 <i>c</i> + <i>t</i>：</p>
+    <div class="formula">
+      <b>會出口 ⇔ <em>c</em> + <em>t</em> &lt; <em>c</em>*</b>
+      <span lang="en">a firm exports only if c + t is below c*</span>
+    </div>
+
+    <div class="quick" data-right="b">
+      <p class="quick__label">先猜猜看</p>
+      <p class="quick__q">廠商 2 的邊際成本是 6 元，在國內每年賺 4 元的營業利潤。貿易成本 t = 5 時，它會出口嗎？</p>
+      <div class="quick__opts"><button type="button" data-k="a">會，國內都賺錢了</button><button type="button" data-k="b">不會</button></div>
+      <p class="quick__why" hidden>6 + 5 = 11，比門檻 10 還高。在外國就算一個都不賣，價格也撐不到 11 元，出口只會賠錢。在國內賺錢，不代表出口也賺錢。</p>
+    </div>
+
+    <figure class="fig wide rv" id="fig3">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>3</b></span>
+        <div><h4><span class="nb">加上貿易成本，</span><span class="nb">成本高的那家就跨不過門檻</span></h4><p>拉動貿易成本 t，看兩條實線有沒有超過 c*</p></div>
+      </header>
+      <div id="f3-chart"></div>
+      <div class="legend"><span><i class="sw-l sw-l--dash"></i>在國內的邊際成本 c</span><span><i class="sw-l sw-l--go"></i>c + t 低於 c*，出口</span><span><i class="sw-stop"></i>c + t 不低於 c*，不出口</span><span><i class="sw-go"></i>廠商 1 的出口利潤</span></div>
+      <div class="fig__ctrl">
+        <label for="f3-t">每單位貿易成本 t</label>
+        <input class="rng" id="f3-t" type="range" min="0" max="7" step="0.5" value="5">
+        <output for="f3-t" id="f3-to">5</output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>廠商 1（c = 2）國內利潤</dt><dd id="f3-d1">16<small>元</small></dd></div>
+        <div class="stat stat--hot"><dt>廠商 1 出口利潤</dt><dd id="f3-x1">2.25<small>元</small></dd></div>
+        <div class="stat"><dt>廠商 2（c = 6）國內利潤</dt><dd id="f3-d2">4<small>元</small></dd></div>
+        <div class="stat stat--hot"><dt>廠商 2 出口利潤</dt><dd id="f3-x2">不出口</dd></div>
+      </dl>
+      <p class="fig__note" id="f3-note"></p>
+      <figcaption>這是投影片 Figure 8-8(b) 外國市場的畫法，數字是為了說明而舉的例子。t = 5 時，廠商 1 在外國的邊際成本是 7，低於 c*，賣 1.5 個、價格 8.5、出口利潤 2.25。廠商 2 是 11，高過 c*，兩家在國內都賺錢，只有廠商 1 出口。t 低於 4，兩家都出口；拉到 8 以上，兩家都不出口。</figcaption>
+    </figure>
+
+    <h3 id="a4"><i>A4</i><span><span class="nb">誰出口、</span><span class="nb">誰只在國內賣</span></span></h3>
+    <p>把整個產業的廠商按邊際成本排成一排。門檻有兩個：<i>c</i>* 決定能不能在國內生存，<i>c</i>* − <i>t</i> 決定能不能出口。廠商自然分成三群：</p>
+    <ul class="dots">
+      <li>成本低於 <i>c</i>* − <i>t</i>：國內和國外都賺錢，<strong>出口</strong>。</li>
+      <li>成本介於 <i>c</i>* − <i>t</i> 和 <i>c</i>* 之間：國內賺錢，出口會賠，<strong>只在國內賣</strong>。</li>
+      <li>成本高於 <i>c</i>*：國內也賺不到，<strong>退出</strong>。</li>
+    </ul>
+
+    <figure class="fig wide rv" id="fig4">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>4</b></span>
+        <div><h4><span class="nb">貿易成本越高，</span><span class="nb">出口的廠商越少</span></h4><p>拉動貿易成本，看綠色的出口區縮小</p></div>
+      </header>
+      <div id="f4-chart"></div>
+      <div class="legend"><span><i class="sw-go"></i>出口</span><span><i class="sw-box"></i>只在國內賣</span><span><i class="sw-stop2"></i>退出</span></div>
+      <div class="fig__ctrl">
+        <label for="f4-t">每單位貿易成本 t</label>
+        <input class="rng" id="f4-t" type="range" min="0" max="9" step="0.5" value="5">
+        <output for="f4-t" id="f4-to">5</output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>出口門檻 c* − t</dt><dd id="f4-cut">5<small>以下</small></dd></div>
+        <div class="stat stat--hot"><dt>出口</dt><dd id="f4-ex">3<small>家</small></dd></div>
+        <div class="stat"><dt>只在國內賣</dt><dd id="f4-dom">3<small>家</small></dd></div>
+        <div class="stat"><dt>退出</dt><dd id="f4-out">1<small>家</small></dd></div>
+      </dl>
+      <p class="fig__note" id="f4-note"></p>
+      <figcaption>七家廠商的成本是為了說明而舉的例子。綠色區的右邊界就是 c* − t：貿易成本每提高 1，出口門檻就往左退 1，成本中等的廠商一家一家掉進「只在國內賣」。t = 0 時，國內賺錢的 6 家全部出口。</figcaption>
+    </figure>
+
+    <p>真實的資料正是這個樣子。投影片說，2002 年美國只有 18% 的製造業廠商有任何海外銷售。就算是出口很多的產業，出口的廠商也不到四成：</p>
+
+    <div class="tbl wide rv"><table>
+      <thead><tr><th scope="col">產業<span lang="en">Industry</span></th><th scope="col">有出口的廠商比例<span lang="en">Firms reporting export sales</span></th></tr></thead>
+      <tbody>
+        <tr><th scope="row">印刷<span lang="en">Printing</span></th><td>5%</td></tr>
+        <tr><th scope="row">家具<span lang="en">Furniture</span></th><td>7%</td></tr>
+        <tr><th scope="row">金屬製品<span lang="en">Fabricated Metals</span></th><td>14%</td></tr>
+        <tr><th scope="row">機械<span lang="en">Machinery</span></th><td>33%</td></tr>
+        <tr><th scope="row">化學<span lang="en">Chemicals</span></th><td>36%</td></tr>
+        <tr class="is-hot"><th scope="row">電腦與電子<span lang="en">Computer and Electronics</span></th><td>38%</td></tr>
+      </tbody>
+    </table></div>
+    <p>上表摘自課本 Table 8-3（美國 2002 年，原表共 11 個產業）。老師在投影片旁邊註記，台灣的情況不同，大部分廠商有外銷。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">A major reason why trade costs reduce trade so much is that they drastically reduce the number of firms selling to customers across the border.<span lang="zh-Hant">貿易成本讓貿易減少這麼多，一個主要原因是它大幅減少了把東西賣到國外的廠商家數。</span></blockquote>
+      <blockquote lang="en">Why only a subset of firms export, and why exporters are relatively larger and more productive (lower marginal costs).<span lang="zh-Hant">（貿易成本解釋了）為什麼只有一部分廠商出口，以及為什麼出口商相對比較大、生產力比較高（邊際成本比較低）。</span></blockquote>
+    </div>
+
+    <p>出口商為什麼比較大？看圖 3 的例子：廠商 1 在國內賣 4 個、國外再賣 1.5 個，一共 5.5 個；廠商 2 只在國內賣 2 個。成本低的廠商本來就賣得多，又多了一個市場。投影片說，美國一般的製造業裡，出口廠商平均是不出口廠商的兩倍以上大。</p>
+
+    <ol class="chain wide">
+      <li><b>有貿易成本 t</b><small lang="en">trade costs</small></li>
+      <li><b>出口的邊際成本變成 c + t</b></li>
+      <li><b>只有 c + t &lt; c* 的廠商出口</b><small lang="en">only a subset of firms export</small></li>
+      <li class="is-end"><b>有些國內賺錢的廠商不出口</b><small lang="en">refrain from exporting</small></li>
+    </ol>
+
+    <div class="key">
+      <p class="key__label">一句話記住</p>
+      <p>出口的成本是 <i>c</i> + <i>t</i>。只有成本夠低的廠商跨得過門檻，所以 <span class="t" lang="en">some firms that can earn a profit on domestic sales refrain from exporting</span>。</p>
+    </div>
+  </section>
+
+  <!-- ═════════ B ═════════ -->
+  <section class="part" id="part-b" data-label="B 周圍的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">B</span>
+      <p class="eyebrow">周圍的相關知識</p>
+      <h2><span class="nb">同一套道理，</span><span class="nb">也解釋了傾銷</span></h2>
+    </header>
+    <p>這一題的錯誤選項不是亂寫的，其中一個碰到了投影片緊接著要講的傾銷。把它們也弄懂，題目換個方向問就不會被騙。</p>
+
+    <h3 id="b1"><i>B1</i><span><span class="nb">傾銷：</span><span class="nb">出口賣得比國內便宜</span></span></h3>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Dumping is the practice of charging a lower price for exported goods than for goods sold domestically.<span lang="zh-Hant">傾銷是出口商品的定價低於國內銷售商品的做法。</span></blockquote>
+    </div>
+
+    <p>同一個東西，賣不同的客人不同的價格，叫<strong>差別取價</strong>（<span class="t" lang="en">price discrimination</span>）。<strong>傾銷</strong>（<span class="t" lang="en">dumping</span>）就是一種差別取價：賣給外國客人比較便宜。老師在投影片上舉的例子是教科書：同一本書的美國版和國際版價格不同。</p>
+    <p>投影片說，差別取價和傾銷只有在兩個條件<strong>都</strong>成立時才可能發生：</p>
+    <ul class="dots">
+      <li><strong>不完全競爭</strong>（<span class="t" lang="en">imperfect competition</span>）：廠商能影響價格，是自己定價的 <span class="t" lang="en">price setter</span>。完全競爭的廠商只能接受市場價格，沒得選。</li>
+      <li><strong>市場區隔</strong>（<span class="t" lang="en">markets are segmented</span>）：商品不容易在一個市場買進、再拿到另一個市場轉賣。不然大家會去便宜的地方買，搬回貴的地方賣，價差馬上被拉平。</li>
+    </ul>
+    <p>老師練習題第 11 題就是把這兩個條件寫在題幹裡（<span class="t" lang="en">imperfectly competitive</span>、<span class="t" lang="en">segmented</span>），問會發生什麼事。答案是廠商可能發現傾銷有利可圖。</p>
+
+    <p>為什麼傾銷會「有利可圖」？投影片的說法是：邊際成本比較高的廠商，會把<strong>加成</strong>（<span class="t" lang="en">markup</span>，價格減掉邊際成本，老師註記 P = MC + markup）訂得比較低。A1 已經看過：成本 2 的廠商每個賺 4 元，成本 6 的廠商每個只賺 2 元。出口的邊際成本是 <i>c</i> + <i>t</i>，比國內高，所以廠商在出口市場自然會把加成壓低。</p>
+
+    <figure class="fig wide rv" id="fig5">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>5</b></span>
+        <div><h4><span class="nb">只要有貿易成本，</span><span class="nb">出口實收就比國內低</span></h4><p>一家邊際成本 2 元的廠商，拉動貿易成本 t</p></div>
+      </header>
+      <div id="f5-bars"></div>
+      <div class="fig__ctrl">
+        <label for="f5-t">每單位貿易成本 t</label>
+        <input class="rng" id="f5-t" type="range" min="0" max="4" step="0.5" value="2">
+        <output for="f5-t" id="f5-to">2</output>
+      </div>
+      <p class="fig__note" id="f5-note"></p>
+      <figcaption>兩國需求都是 P = 10 − Q，是為了說明而舉的例子。t = 2 時，外國消費者付 7 元，比國內的 6 元還貴；但廠商得先付 2 元的貿易成本，實收 5 元，出口的加成只剩 3 元。廠商沒有惡意壓價，只是照 MR = MC 定價，結果就符合傾銷的定義。</figcaption>
+    </figure>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Therefore, an exporting firm will respond to the trade cost by lowering its markup for the export market.<span lang="zh-Hant">因此，出口廠商面對貿易成本，會降低它在出口市場的加成。</span></blockquote>
+    </div>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p>「出口價格」有兩種看法。外國消費者付的價格（7 元）其實比國內（6 元）<strong>高</strong>；扣掉貿易成本、廠商實際拿到的（5 元）才比國內<strong>低</strong>。圈題的選項 A 說國內價格高於出口價格：如果指外國消費者付的價格，其實是出口比較貴（7 元對 6 元），A 不成立；如果指廠商扣掉貿易成本後實收的價格，才是出口比較低，那是傾銷的說法，題目沒有這樣定義。投影片明列的預測是 only a subset of firms export，完全對得上的是 E。</p>
+    </div>
+
+    <h3 id="b2"><i>B2</i><span><span class="nb">反傾銷稅：</span><span class="nb">常被當成保護的藉口</span></span></h3>
+    <p>大多數國家把傾銷看成「不公平」的貿易行為。投影片用美國的程序說明：</p>
+    <ol class="chain wide">
+      <li><b>美國廠商申訴</b><small>向商務部（Commerce Department）</small></li>
+      <li><b>商務部調查，課反傾銷稅</b><small lang="en">anti-dumping duty</small></li>
+      <li class="is-end"><b>國際貿易委員會判定有沒有損害</b><small>ITC；有損害，稅就留著</small></li>
+    </ol>
+    <p><strong>反傾銷稅</strong>（<span class="t" lang="en">anti-dumping duty</span>）的稅額，等於進口品的實際價格和「公平」價格的差距。「公平」價格指的是這個產品在製造商自己國內市場的正常售價。老師在投影片上註記，台灣負責判定損害的是經濟部貿易調查委員會，常見的案子像螺絲螺帽、鋼鐵。另一種常一起出現的是<strong>平衡稅</strong>（<span class="t" lang="en">countervailing duty</span>），它對付的是外國政府的補貼，不是廠商自己的低價。</p>
+    <p>不過，投影片說<mark>大多數經濟學家認為反傾銷的執法是被誤導的</mark>（<span class="t" lang="en">misguided</span>），理由有兩個：</p>
+    <ul class="dots">
+      <li>貿易成本本來就會讓廠商自然地降低出口的加成，就像圖 5，不一定是惡意的。</li>
+      <li>反傾銷很容易被過度使用，變成保護國內產業的藉口（<span class="t" lang="en">an excuse for protectionism</span>）。</li>
+    </ul>
+
+    <h3 id="b3"><i>B3</i><span><span class="nb">圈題的其他選項，</span><span class="nb">各錯在哪</span></span></h3>
+    <ul class="dots">
+      <li><strong>A 國內價格高於出口價格</strong>：外國消費者付的其實比較高，扣掉貿易成本才比較低，那是 B1 的傾銷。</li>
+      <li><strong>B 國內的邊際成本比較高</strong>：反了，出口是 <i>c</i> + <i>t</i>。</li>
+      <li><strong>C <span class="t" lang="en">all</span> 國內賺錢的廠商都出口</strong>：成本介於 <i>c</i>* − <i>t</i> 和 <i>c</i>* 之間的不出口。</li>
+      <li><strong>D 各國互相補貼消除貿易成本</strong>：模型和投影片都沒有這種預測。</li>
+    </ul>
+    <p>貿易成本也會影響下一關。廠商如果不想每個都付 <i>t</i>，還有另一條路：直接到外國設廠，靠近客人生產。這叫水平式對外直接投資（<span class="t" lang="en">horizontal FDI</span>），是第 10 關的主題。投影片說，這類投資的決定裡，貿易和運輸成本比生產成本的差異重要得多。</p>
+  </section>
+
+  <!-- ═════════ C ═════════ -->
+  <section class="part" id="part-c" data-label="C 題目怎麼變">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">C</span>
+      <p class="eyebrow">題目會怎麼變</p>
+      <h2><span class="nb">老師換個問法，</span><span class="nb">你要知道什麼</span></h2>
+    </header>
+    <p>圈題的正解可以改寫成一句完整的話。句子裡有三個地方可以換：有沒有貿易成本、是一部分還是全部的廠商、出口還是不出口。先自己換換看，每一種組合下面都會說明對不對。</p>
+
+    <figure class="fig wide rv morph" id="fig6">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>6</b></span>
+        <div><h4>題目變形器</h4><p>換掉句子裡藍色的三個詞</p></div>
+      </header>
+      <p class="morph__sent" lang="en">With <b data-out="tc">positive</b> trade costs, <b data-out="who">some</b> firms that can earn a profit on domestic sales <b data-out="act">refrain from exporting</b>.</p>
+      <div class="morph__rows">
+        <div class="morph__row">
+          <span>貿易成本</span>
+          <div class="seg" role="group" aria-label="貿易成本" data-slot="tc">
+            <button type="button" data-v="positive" aria-pressed="true" lang="en">positive</button>
+            <button type="button" data-v="zero" aria-pressed="false" lang="en">zero</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>多少廠商</span>
+          <div class="seg" role="group" aria-label="多少廠商" data-slot="who">
+            <button type="button" data-v="some" aria-pressed="true" lang="en">some</button>
+            <button type="button" data-v="all" aria-pressed="false" lang="en">all</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>做什麼</span>
+          <div class="seg" role="group" aria-label="做什麼" data-slot="act">
+            <button type="button" data-v="refrain from exporting" aria-pressed="true" lang="en">refrain from exporting</button>
+            <button type="button" data-v="export" aria-pressed="false" lang="en">export</button>
+          </div>
+        </div>
+      </div>
+      <div class="verdict is-true" aria-live="polite">
+        <span class="verdict__mark" aria-hidden="true">
+          <svg class="i-yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19.5 7"/></svg>
+          <svg class="i-no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6.5 6.5 17.5 17.5M17.5 6.5 6.5 17.5"/></svg>
+        </span>
+        <h5></h5><p></p>
+      </div>
+    </figure>
+
+    <div class="ways wide">
+      <article class="way rv">
+        <p class="way__no">換法 1</p>
+        <h4>往前問一步：成本差異</h4>
+        <p>不問貿易成本，改問兩家成本不同的廠商誰比較好。邊際成本低的：價格 <span class="t" lang="en">lower</span>、產量 <span class="t" lang="en">more</span>、利潤 <span class="t" lang="en">more</span>。三格一起記，選項常把其中一格說反。</p>
+        <p class="src">老師練習題 Ch8 第 9 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 2</p>
+        <h4>換情境：市場整合</h4>
+        <p>不講出口，講開放貿易後的贏家輸家。關鍵是廠商要 <span class="t" lang="en">different</span>，才會有 <span class="t" lang="en">less efficient firms exit</span>。看到 <span class="t" lang="en">symmetric</span> 配上效率高低，可以直接刪。</p>
+        <p class="src">老師練習題 Ch8 第 8 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 3</p>
+        <h4>換主題：傾銷</h4>
+        <p>題幹給你兩個條件：<span class="t" lang="en">imperfectly competitive</span> 和 <span class="t" lang="en">segmented markets</span>，問結果。這兩個詞一起出現，答案就是 <span class="t" lang="en">dumping</span>。也可能倒過來，給你 dumping 問它需要什麼條件。</p>
+        <p class="src">老師練習題 Ch8 第 11 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 4</p>
+        <h4>名詞解釋：Dumping</h4>
+        <p>要寫三件事：中文是傾銷；定義是出口價低於國內價；兩個條件是不完全競爭和市場區隔。有餘力再補一句：它是一種差別取價，貿易成本會讓廠商自然降低出口加成。D 段的名詞卡可以直接照寫。</p>
+        <p class="src">2025 期末考名詞解釋第 4 題</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ D ═════════ -->
+  <section class="part" id="part-d" data-label="D 一頁整理">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">D</span>
+      <p class="eyebrow">一頁整理</p>
+      <h2>考前只看這一頁</h2>
+    </header>
+
+    <div class="sheet rv">
+      <ol>
+        <li>邊際成本低的廠商：價格 <span class="t" lang="en">lower</span>、產量 <span class="t" lang="en">more</span>、利潤 <span class="t" lang="en">more</span>。成本到 <i>c</i>* 時營業利潤是 0。</li>
+        <li>市場整合：效率好的擴張，效率差的萎縮或退出，產業整體效率提高。前提是廠商 <span class="t" lang="en">different</span>，不是 <span class="t" lang="en">symmetric</span>。</li>
+        <li>貿易成本讓出口的邊際成本變成 <i>c</i> + <i>t</i>。只有 <i>c</i> + <i>t</i> &lt; <i>c</i>* 的廠商出口，所以 <span class="t" lang="en">some firms that can earn a profit on domestic sales refrain from exporting</span>。出口商比較大、生產力比較高。</li>
+        <li>傾銷：出口價低於國內價，是一種差別取價。條件是 <span class="t" lang="en">imperfect competition</span> 加上 <span class="t" lang="en">segmented markets</span>。</li>
+        <li>反傾銷稅等於實際價格和「公平」價格的差距。多數經濟學家認為反傾銷執法被誤導，常被當成保護的藉口。</li>
+      </ol>
+    </div>
+
+    <p class="subhead wide">名詞解釋可以這樣寫</p>
+    <div class="terms wide">
+      <article class="term rv">
+        <h4 lang="en">Dumping</h4>
+        <p class="term__zh">傾銷<em>2025 期末考考過</em></p>
+        <p>廠商把出口品的價格訂得比國內銷售的價格低，是一種差別取價。只有在不完全競爭（廠商能自己定價）而且市場區隔（商品不容易買進再轉賣）時才可能發生。</p>
+        <p class="en" lang="en">The practice of charging a lower price for exported goods than for goods sold domestically. It is a form of price discrimination and can occur only if there is imperfect competition and markets are segmented.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Price discrimination</h4>
+        <p class="term__zh">差別取價</p>
+        <p>同一種商品，向不同的顧客收不同的價格。傾銷是它的一種。</p>
+        <p class="en" lang="en">The practice of charging different customers different prices for the same product.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Trade costs</h4>
+        <p class="term__zh">貿易成本</p>
+        <p>把商品賣到國外每單位要多付的成本，例如運費和關稅。它讓出口的邊際成本高於國內，所以只有成本夠低的廠商出口。</p>
+        <p class="en" lang="en">Extra costs of selling abroad, such as transport costs and tariffs. They raise the marginal cost of exporting, so only a subset of firms, the most productive ones, export.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Markup</h4>
+        <p class="term__zh">加成</p>
+        <p>價格減掉邊際成本，也就是每賣一個多賺的錢。邊際成本越高，廠商選的加成越低，所以出口的加成比國內低。</p>
+        <p class="en" lang="en">The difference between price and marginal cost. A firm with a higher marginal cost sets a lower markup, so exporters lower their markups in the export market.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Anti-dumping duty</h4>
+        <p class="term__zh">反傾銷稅</p>
+        <p>進口國對被認定傾銷、而且造成國內廠商損害的進口品課的稅，稅額是實際價格和「公平」價格（出口國國內正常售價）的差距。</p>
+        <p class="en" lang="en">A tax on dumped imports that injure domestic firms, equal to the difference between the actual price and the "fair" price, the price normally charged in the manufacturer's domestic market.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ E ═════════ -->
+  <section class="part" id="part-e" data-label="E 做題">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">E</span>
+      <p class="eyebrow">做題</p>
+      <h2><span class="nb">換你了：</span><span class="nb">1 題圈題，</span><span class="nb">4 題變化題</span></h2>
+    </header>
+
+    <div class="gate" id="gate">
+      <h3>都讀完了嗎</h3>
+      <p><span class="nb">題目是考卷上的英文原文，</span><span class="nb">可以隨時打開中文對照。</span><span class="nb">每答一題，會逐一解釋每個選項。</span></p>
+      <div class="gate__list">
+        <span class="src src--circled">老師圈題 1 題</span>
+        <span class="src">老師練習題 3 題</span>
+        <span class="src">自編變化題 1 題</span>
+      </div>
+      <button class="btn" id="gate-btn" type="button">開始做題<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+
+    <div class="quiz" id="quiz" hidden></div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  內容依據 Krugman, Obstfeld and Melitz《International Economics: Theory and Policy》第 12 版第 8 章，以及老師的上課投影片與練習題。
+</footer>
+
+<script src="js/stops.js"></script>
+<script src="js/site.js"></script>
+<script src="js/figs.js"></script>
+<script src="js/l09.js"></script>
+</body>
+</html>

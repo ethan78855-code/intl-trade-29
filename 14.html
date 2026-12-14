@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-ch="9">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 14 關｜出口補貼：補貼出口，全國倒貼｜國貿通關</title>
+<meta name="description" content="國貿期末 29 題，一題一關。第 14 關：老師圈題 Ch9 第 12 題，出口補貼的福利效果，含 2025 期末考畫圖計算題。">
+<meta name="theme-color" content="#6D28D9">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('gm29.theme'); } catch (e) {}
+  if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t;
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Big+Shoulders+Stencil+Display:wght@900&family=LXGW+WenKai+TC&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<style>
+.l14-q, .l14-write { margin-top: 26px; padding: 20px 24px 22px; border-radius: 12px; background: var(--paper); box-shadow: inset 0 0 0 1px var(--line); }
+.l14-q__label, .l14-write__label { font-size: 13.5px; font-weight: 900; letter-spacing: .14em; color: var(--box-ink); }
+.l14-q p[lang=en], .l14-write p[lang=en] { margin-top: 10px; font-family: var(--f-en); font-size: 17px; line-height: 1.7; }
+.l14-q .l14-zh, .l14-write .l14-zh { margin-top: 4px; font-size: 15px; line-height: 1.7; color: var(--steel); }
+.l14-write h5 { margin-top: 18px; font-size: 15px; font-weight: 900; }
+.l14-write h5:first-of-type { margin-top: 12px; }
+.fig .tbl th.is-hot, .fig .tbl td.is-hot { background: var(--buoy-tint); }
+@media (max-width: 560px) {
+  #f3-tbl [data-col]:not(.is-hot) { display: none; }
+  .l14-q, .l14-write { padding: 18px 16px 20px; }
+  .l14-q p[lang=en], .l14-write p[lang=en] { font-size: 16px; }
+}
+</style>
+</head>
+<body data-stop="14">
+
+<div class="bar">
+  <a class="bar__brand" href="index.html"><span class="bar__glyph" aria-hidden="true"></span>國貿通關</a>
+  <div class="bar__where">
+    <span class="bar__stop">14 / 29</span>
+    <span class="bar__part" id="bar-part">出口補貼</span>
+  </div>
+  <button class="bar__theme" id="theme-btn" type="button" aria-label="切換深色或淺色">
+    <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>
+    <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg>
+  </button>
+  <span class="bar__read" aria-hidden="true"></span>
+</div>
+
+<div class="hero-wrap">
+  <header class="boxhero">
+    <div class="boxhero__rail" aria-hidden="true"></div>
+    <div class="boxhero__body">
+      <div class="boxhero__code" aria-hidden="true">CH09·Q12<small>14 / 29</small></div>
+      <div>
+        <p class="boxhero__chips"><span class="chip chip--solid">第 14 關</span><span class="chip chip--line">老師圈題 Ch9 第 12 題</span></p>
+        <h1 style="--h1n:5">補貼出口，<br>全國倒貼</h1>
+        <p class="boxhero__sub">出口補貼<span lang="en">Export subsidy</span></p>
+        <dl class="plate">
+          <div><dt>閱讀</dt><dd>14<small>分鐘</small></dd></div>
+          <div><dt>互動圖</dt><dd>5<small>張</small></dd></div>
+          <div><dt>題目</dt><dd>5<small>題</small></dd></div>
+        </dl>
+      </div>
+      <svg class="boxhero__curve" viewBox="0 0 440 290" role="img" aria-label="鋼鐵的供給和需求：世界價格 7，每單位出口補貼 1，國內價格漲到 8。政府付出 6，生產者剩餘加 7.5，消費者剩餘減 2.5，全國福利減 1。">
+        <path class="hc-axis" d="M40 14V250H312"/>
+        <text class="hc-cap" x="50" y="22">價格</text>
+        <path class="hc-line2" d="M40 30 300 250"/>
+        <path class="hc-line" d="M40 250 300 30"/>
+        <text class="hc-cap" x="270" y="34">S</text>
+        <text class="hc-cap" x="270" y="246">D</text>
+        <rect class="hc-area--hot" x="92" y="74" width="156" height="22"/>
+        <path class="hc-dash" d="M40 96H222M40 74H248"/>
+        <text class="hc-cap hc-ink" x="170" y="90" text-anchor="middle">政府付 6</text>
+        <text class="hc-cap" x="258" y="80">國內 8</text>
+        <text class="hc-cap" x="232" y="114">世界 7</text>
+        <g class="hc-pt"><text class="hc-cap" x="330" y="52">生產者剩餘</text><text class="hc-mid" x="330" y="82">+7.5</text></g>
+        <g class="hc-pt"><text class="hc-cap" x="330" y="120">消費者剩餘</text><text class="hc-mid" x="330" y="150">−2.5</text></g>
+        <g class="hc-pt"><rect class="hc-box--hot" x="322" y="178" width="108" height="84" rx="6"/><text class="hc-cap hc-ink" x="334" y="202">全國福利</text><text class="hc-num hc-ink" x="334" y="244">−1</text></g>
+      </svg>
+    </div>
+    <div class="boxhero__rail" aria-hidden="true"></div>
+  </header>
+</div>
+
+<nav class="route" aria-label="這一關的路線">
+  <ol>
+    <li><a href="#part-a" data-part="a"><b>A</b>需要的知識</a></li>
+    <li><a href="#part-b" data-part="b"><b>B</b>周圍的知識</a></li>
+    <li><a href="#part-c" data-part="c"><b>C</b>題目怎麼變</a></li>
+    <li><a href="#part-d" data-part="d"><b>D</b>一頁整理</a></li>
+    <li><a href="#part-e" data-part="e"><b>E</b>做題</a></li>
+  </ol>
+</nav>
+
+<main class="lesson">
+
+  <section class="intro">
+    <p class="lead">前面幾關講的都是進口：課關稅、算有效保護率，政府擋的是外國貨。這一關換到出口那一邊。政府不收錢，反而<mark>每出口一單位就發錢給廠商</mark>，這叫出口補貼。</p>
+    <p>聽起來像是在幫自己的產業賺外匯，可是課本的結論很直接：出口補貼一定讓全國的福利下降。老師圈的這一題有四個空格，要你一口氣說出生產者、消費者、政府、整個國家各自變好還是變壞。去年期末考除了一題選擇題，還有一整題 10 分的畫圖計算題考的就是出口補貼，所以這一關會把那題從頭算一次。</p>
+    <div class="takeaway">
+      <h2>讀完這一關，你會</h2>
+      <ul>
+        <li>說得出出口補貼為什麼會讓國內價格上升，以及誰賺、誰賠、政府付多少</li>
+        <li>在 Figure 9-11 上指出 a、b、c、d（大國再加 e、f、g）各是什麼</li>
+        <li>把 2025 期末考的出口補貼計算題完整算完，並用英文寫出答案</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═════════ A ═════════ -->
+  <section class="part" id="part-a" data-label="A 需要的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">A</span>
+      <p class="eyebrow">這題需要的知識</p>
+      <h2><span class="nb">價格先漲，</span><span class="nb">再算四個人的帳</span></h2>
+    </header>
+
+    <h3 id="a1"><i>A1</i><span><span class="nb">出口補貼</span><span class="nb">怎麼把國內價格推上去</span></span></h3>
+    <p>假設你是一家鋼鐵廠，鋼鐵在世界市場上一單位賣 8 元（這一節的數字都是為了說明而舉的例子）。現在政府宣布：<strong>每出口一單位，補你 2 元</strong>。</p>
+    <p>這時候你把一單位賣到國外，可以拿到 8 + 2 = 10 元。賣給國內的客人，對方只出 8 元，你當然不賣。所有鋼鐵廠都這樣想，國內的買家要買得到鋼鐵，就得出到 10 元。結果是國內價格從 8 元漲到 10 元，剛好漲了一個補貼的金額。</p>
+
+    <div class="quick" data-right="c">
+      <p class="quick__label">先猜猜看</p>
+      <p class="quick__q">國內價格漲到 10 元以後，國內的鋼鐵廠會怎麼調整？</p>
+      <div class="quick__opts"><button type="button" data-k="a">少生產一點</button><button type="button" data-k="b">產量不變</button><button type="button" data-k="c">多生產，而且多出口</button></div>
+      <p class="quick__why" hidden>價格變高，廠商願意多生產；國內的人嫌貴、少買一點。多生產的加上少買的，全部都拿去出口，所以出口量變大。</p>
+    </div>
+
+    <ol class="chain wide">
+      <li><b>政府補貼出口</b><small lang="en">export subsidy</small></li>
+      <li><b>賣到國外比較划算</b></li>
+      <li><b>國內價格上升</b><small lang="en">P<sub>W</sub> → P<sub>S</sub></small></li>
+      <li><b>生產增加、消費減少</b></li>
+      <li class="is-end"><b>出口增加</b></li>
+    </ol>
+
+    <p>這種政策叫<strong>出口補貼</strong>（<span class="t" lang="en">export subsidy</span>）。和關稅一樣，它有兩種算法。每出口一單位給固定的錢，叫<strong>從量補貼</strong>（<span class="t" lang="en">specific subsidy</span>），老師在投影片上註記為「從量補貼（定額補貼）」；照出口的價值給一個比例，叫<strong>從價補貼</strong>（<span class="t" lang="en">ad valorem subsidy</span>）。課本的圖和考題用的都是從量補貼，每單位補貼寫成 <i>s</i>。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">A specific subsidy is a payment per unit exported.<span lang="zh-Hant">從量補貼是按每出口一單位給付的金額。</span></blockquote>
+      <blockquote lang="en">An export subsidy raises the price in the exporting country, decreasing its consumer surplus (consumers worse off) and increasing its producer surplus (producers better off).<span lang="zh-Hant">出口補貼讓出口國的價格上升，使它的消費者剩餘減少（消費者變差），生產者剩餘增加（生產者變好）。</span></blockquote>
+      <p>這一句已經給了圈題前兩格的答案：<span class="t" lang="en">producer surplus</span> 增加，<span class="t" lang="en">consumer surplus</span> 減少。</p>
+    </div>
+
+    <h3 id="a2"><i>A2</i><span><span class="nb">誰賺、誰賠、</span><span class="nb">政府付多少</span></span></h3>
+    <p>第 12 關教過剩餘：<strong>消費者剩餘</strong>（<span class="t" lang="en">consumer surplus</span>）是買家願意付的減掉實際付的，在圖上是需求線以下、價格線以上的面積；<strong>生產者剩餘</strong>（<span class="t" lang="en">producer surplus</span>）是賣家實際拿到的減掉願意接受的，是價格線以下、供給線以上的面積。價格從 <i>P<sub>W</sub></i> 漲到 <i>P<sub>S</sub></i>，夾在兩條價格線中間的那一條橫帶就是要分的帳。課本 Figure 9-11 把它切成四塊：</p>
+    <ul class="dots">
+      <li><strong>a</strong>：最左邊的長方形。國內消費者還在買的那些量，每單位多付了 <i>s</i>，這些錢轉到生產者手上。</li>
+      <li><strong>b</strong>：需求線旁邊的小三角形。價格變貴，消費者少買的那一段原本享有的剩餘，現在沒了。</li>
+      <li><strong>c</strong>：中間最大的一塊，夾在需求線和供給線之間。它是政府付的補貼裡，真正落到生產者手上的部分。下緣的寬度是補貼前的出口量，上緣是補貼後的出口量，所以面積 = <i>s</i> ×（補貼前出口量 + 補貼後出口量）÷ 2。</li>
+      <li><strong>d</strong>：供給線旁邊的小三角形。為了拿補貼多生產的那一段，成本比世界價格高。</li>
+    </ul>
+    <p>下面這張圖可以自己拉補貼的大小，再按上面的按鈕，一次只看一個人的帳。</p>
+
+    <figure class="fig wide rv" id="fig1">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>1</b></span>
+        <div><h4><span class="nb">生產者賺到的，</span><span class="nb">比消費者和政府付出的少</span></h4><p>拉滑桿改補貼的大小，再按按鈕切換要看誰的帳</p></div>
+      </header>
+      <div class="seg" role="group" aria-label="看哪一塊" id="f1-hi">
+        <button type="button" data-v="" aria-pressed="true">全部</button>
+        <button type="button" data-v="ab" aria-pressed="false">消費者損失</button>
+        <button type="button" data-v="abc" aria-pressed="false">生產者得到</button>
+        <button type="button" data-v="bcd" aria-pressed="false">政府支出</button>
+        <button type="button" data-v="bd" aria-pressed="false">全國損失</button>
+      </div>
+      <div class="split">
+        <div class="plot-host" id="f1-chart"></div>
+        <div id="f1-bars"></div>
+      </div>
+      <div class="legend"><span><i class="sw-box"></i>a 消費者付給生產者</span><span><i class="sw-buoy"></i>c 政府付給生產者</span><span><i class="sw-stop"></i>b、d 效率損失</span></div>
+      <div class="fig__ctrl">
+        <label for="f1-s">每單位補貼</label>
+        <input class="rng" id="f1-s" type="range" min="0" max="3" step="0.5" value="2">
+        <output for="f1-s" id="f1-so">2<small>元</small></output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>國內價格</dt><dd id="f1-p">10<small>元</small></dd></div>
+        <div class="stat"><dt>國內生產</dt><dd id="f1-qs">10</dd></div>
+        <div class="stat"><dt>國內消費</dt><dd id="f1-qd">2</dd></div>
+        <div class="stat stat--hot"><dt>出口</dt><dd id="f1-x">8</dd></div>
+      </dl>
+      <p class="fig__note" id="f1-note"></p>
+      <figcaption>需求 P = 12 − Q、供給 P = Q、世界價格 8，是為了說明而舉的例子。補貼越大，國內價格漲得越多，出口越多，政府要付的錢也越多。不管補貼多少，生產者得到的 a+b+c 永遠比消費者損失的 a+b 加上政府付的 b+c+d 少，差額就是 b+d。</figcaption>
+    </figure>
+
+    <p>把四個人的帳加起來：</p>
+    <div class="formula">
+      <b>全國福利的變化 ＝ <em>(a+b+c)</em> − <em>(a+b)</em> − <em>(b+c+d)</em> ＝ −(b+d)</b>
+      <span lang="en">national welfare change = producer gain − consumer loss − government cost = −(b + d)</span>
+    </div>
+    <p>a 從消費者轉給生產者，c 從政府轉給生產者，這兩塊只是換了口袋，加總起來互相抵銷。<mark>b 和 d 是誰都沒拿到的淨損失</mark>，課本叫它<strong>效率損失</strong>（<span class="t" lang="en">efficiency loss</span>）。</p>
+    <ul class="dots">
+      <li><strong>d 是生產扭曲</strong>（<span class="t" lang="en">production distortion</span>）：多生產出來的那些量，成本在 <i>P<sub>W</sub></i> 和 <i>P<sub>S</sub></i> 之間，比世界價格貴，卻只能用世界價格賣出去。</li>
+      <li><strong>b 是消費扭曲</strong>（<span class="t" lang="en">consumption distortion</span>）：國內消費者少買的那些量，他們願意付的錢高過世界價格，本來買了對國家是划算的。</li>
+    </ul>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">The export subsidy distorts production and consumption decisions: producers produce too much and consumers consume too little compared to the market outcome.<span lang="zh-Hant">出口補貼扭曲了生產和消費的決策：和市場本來的結果相比，生產者生產太多，消費者消費太少。</span></blockquote>
+    </div>
+
+    <aside class="tag">
+      <p class="tag__label">白話說</p>
+      <p>補貼 2 元時，政府花了 16 元，消費者少了 6 元，一共付出 22 元；生產者只多了 18 元。差的 4 元誰都沒拿到，這就是 b+d。</p>
+    </aside>
+
+    <h3 id="a3"><i>A3</i><span><span class="nb">大國更慘：</span><span class="nb">連出口價格都被自己壓低</span></span></h3>
+    <p>上面假設的是小國，出口再多也動不了世界價格。可是課本 Figure 9-11 畫的其實是大國。老師在這張投影片的圖上方寫了「大國」，旁邊打了一個「小國?」，提醒你小國的版本要自己想。</p>
+    <p>大國的出口量大到會影響世界價格。補貼讓它拚命出口，世界上的鋼鐵變多，外國買家付的價格就被壓低。補貼的錢等於拉開了兩個價格：</p>
+    <div class="formula">
+      <b>外國買家付的價格 ＝ <em>國內價格</em> − <em>補貼</em></b>
+      <span lang="en">P<sub>S</sub>* = P<sub>S</sub> − s</span>
+    </div>
+    <p>所以在大國，國內價格漲不到一整個 <i>s</i>，外國價格同時下跌。政府付的錢還是「每單位補貼 × 出口量」，在圖上是從 <i>P<sub>S</sub></i> 到 <i>P<sub>S</sub>*</i> 的整個長方形，比小國多出 <i>P<sub>W</sub></i> 以下的 e、f、g 三塊。這三塊是政府付出去、卻落到<strong>外國消費者</strong>手上的錢：本國出口的東西賣得比以前便宜，這就是<strong>貿易條件</strong>（<span class="t" lang="en">terms of trade</span>，出口價格相對於進口價格）變差。</p>
+
+    <figure class="fig wide rv" id="fig2">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>2</b></span>
+        <div><h4><span class="nb">大國的補貼，</span><span class="nb">有一部分送給了外國</span></h4><p>切換小國和大國，再拉補貼的大小</p></div>
+      </header>
+      <div class="seg" role="group" aria-label="國家大小" id="f2-size">
+        <button type="button" data-v="small" aria-pressed="false">小國</button>
+        <button type="button" data-v="large" aria-pressed="true">大國</button>
+      </div>
+      <div class="split">
+        <div class="plot-host" id="f2-chart"></div>
+        <div id="f2-bars"></div>
+      </div>
+      <div class="legend"><span><i class="sw-box"></i>a</span><span><i class="sw-buoy"></i>c</span><span><i class="sw-stop"></i>b、d 效率損失</span><span><i class="sw-stop2"></i>e+f+g 貿易條件損失</span></div>
+      <div class="fig__ctrl">
+        <label for="f2-s">每單位補貼</label>
+        <input class="rng" id="f2-s" type="range" min="0.5" max="3" step="0.5" value="2">
+        <output for="f2-s" id="f2-so">2<small>元</small></output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>國內價格</dt><dd id="f2-p">9<small>元</small></dd></div>
+        <div class="stat"><dt>外國價格</dt><dd id="f2-pf">7<small>元</small></dd></div>
+        <div class="stat"><dt>出口</dt><dd id="f2-x">6</dd></div>
+        <div class="stat stat--hot"><dt>全國損失</dt><dd id="f2-w">7</dd></div>
+      </dl>
+      <figcaption>數字和圖 1 是同一個例子，大國的情況假設補貼一半反映在國內價格、一半反映在外國價格。同樣補貼 2 元，大國的國內價格只漲到 9，外國價格從 8 跌到 7。大國的損失是 b+d 再加上 e+f+g，比小國更大。</figcaption>
+    </figure>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">An export subsidy lowers the price paid in importing countries PS* = PS - s.<span lang="zh-Hant">出口補貼讓進口國付的價格下降，P<sub>S</sub>* = P<sub>S</sub> − s。</span></blockquote>
+      <blockquote lang="en">An export subsidy damages national welfare.<span lang="zh-Hant">出口補貼會損害國家的福利。</span></blockquote>
+    </div>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p>投影片 9-35 的文字把政府的補貼成本寫成 b + c + d + f + g，漏了 e；前一張 Figure 9-11 底下的圖例寫的是 b + c + d + e + f + g。補貼成本等於每單位補貼乘上出口量，就是 <i>P<sub>S</sub></i> 到 <i>P<sub>S</sub>*</i>、從 D² 到 S² 的整個長方形，e 在裡面。作答時照圖例寫，大國的全國損失是 b + d + e + f + g。</p>
+    </div>
+
+    <h3 id="a4"><i>A4</i>四個空格，逐一對回</h3>
+    <p>回到老師圈的題目：<span class="t" lang="en">An export subsidy will ___ producer surplus, ___ consumer surplus, ___ government revenue, and ___ overall domestic national welfare.</span> 每一格都已經有答案了：</p>
+
+    <div class="tbl wide rv">
+      <table>
+        <thead><tr><th scope="col">空格</th><th scope="col">怎麼變<span lang="en">Effect</span></th><th scope="col">面積<span lang="en">Area</span></th><th scope="col">理由</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">生產者剩餘<span lang="en">Producer surplus</span></th><td class="up">增加<small lang="en">increase</small></td><td>+(a+b+c)</td><td>賣得更貴、賣得更多</td></tr>
+          <tr><th scope="row">消費者剩餘<span lang="en">Consumer surplus</span></th><td class="down">減少<small lang="en">decrease</small></td><td>−(a+b)</td><td>國內價格上升</td></tr>
+          <tr><th scope="row">政府收入<span lang="en">Government revenue</span></th><td class="down">減少<small lang="en">decrease</small></td><td>−(b+c+d)</td><td>政府要付補貼</td></tr>
+          <tr class="is-hot"><th scope="row">整體福利<span lang="en">National welfare</span></th><td class="down">減少<small lang="en">decrease</small></td><td>−(b+d)<small>大國再加 e+f+g</small></td><td>只有損失，沒有可以抵銷的利得</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>答案是 <span class="t" lang="en">increase; decrease; decrease; decrease</span>。最後一格不是 <span class="t" lang="en">ambiguous</span>：關稅的福利之所以「不一定」，是因為大國可能有貿易條件利得；出口補貼的貿易條件只會變差，所以不管大國小國都一定下降。</p>
+
+    <div class="key">
+      <p class="key__label">一句話記住</p>
+      <p>出口補貼：生產者 <span class="t" lang="en">increase</span>，消費者、政府、全國三個都 <span class="t" lang="en">decrease</span>。全國損失是 b+d，大國再加 e+f+g。</p>
+    </div>
+  </section>
+
+  <!-- ═════════ B ═════════ -->
+  <section class="part" id="part-b" data-label="B 周圍的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">B</span>
+      <p class="eyebrow">周圍的相關知識</p>
+      <h2><span class="nb">把出口補貼</span><span class="nb">放回四種政策裡看</span></h2>
+    </header>
+    <p>這一題的錯誤選項不是亂寫的。它們用的是關稅、進口配額、自願出口設限的答案，老師拿同一個句型出了好幾題。把四種政策並排弄清楚，換一個政策問也不會被騙。</p>
+
+    <h3 id="b1"><i>B1</i><span><span class="nb">和關稅比：</span><span class="nb">價格同方向，貿易條件反方向</span></span></h3>
+    <p>關稅和出口補貼都會讓國內價格上升，生產者都賺、消費者都賠。差別在兩個地方：錢往哪裡流，以及大國的世界價格往哪邊動對自己有利。</p>
+
+    <div class="cmp wide rv">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col"><span class="sr">比較項目</span></th>
+            <th scope="col"><span lang="en">Tariff</span>進口關稅</th>
+            <th scope="col"><span lang="en">Export subsidy</span>出口補貼</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">國內價格</th><td>上升</td><td>上升</td></tr>
+          <tr><th scope="row">政府</th><td>收稅，收入增加</td><td>付錢，收入減少</td></tr>
+          <tr><th scope="row">大國的世界價格</th><td>被壓低，<strong>買進來</strong>的東西變便宜</td><td>被壓低，<strong>賣出去</strong>的東西變便宜</td></tr>
+          <tr><th scope="row">貿易條件</th><td>變好，有利得 e<br><span class="t" lang="en">TOT gain</span></td><td>變差，有損失 e+f+g<br><span class="t" lang="en">TOT loss</span></td></tr>
+          <tr><th scope="row">整體福利</th><td>不一定（小國一定下降）<br><span class="t" lang="en">ambiguous</span></td><td>一定下降<br><span class="t" lang="en">falls</span></td></tr>
+          <tr><th scope="row">效率損失</th><td>b 生產扭曲、d 消費扭曲</td><td>b 消費扭曲、d 生產扭曲</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">In contrast to a tariff, an export subsidy worsens the terms of trade by lowering the price of exports in world markets.<span lang="zh-Hant">和關稅相反，出口補貼壓低了出口品在世界市場的價格，使貿易條件惡化。</span></blockquote>
+    </div>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p>同樣叫 b 和 d，兩張圖指的東西相反。關稅的 Figure 9-9 裡，b 靠供給線，是生產扭曲；d 靠需求線，是消費扭曲。出口補貼的 Figure 9-11 是出口國，需求線在左邊，所以 b 靠需求線，是消費扭曲；d 靠供給線，是生產扭曲。看到代號先看它貼著哪一條線。</p>
+    </div>
+
+    <h3 id="b2"><i>B2</i><span><span class="nb">課本 Table 9-1：</span><span class="nb">四種政策一張表</span></span></h3>
+    <p>Ch9 最後用一張表把四種政策的效果並排。前兩列四種政策都一樣，差別全在後兩列：政府收入，和整體福利。</p>
+
+    <figure class="fig wide rv" id="fig3">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>3</b></span>
+        <div><h4><span class="nb">四種政策，</span><span class="nb">差在錢給誰</span></h4><p>按一種政策，看它那一欄和理由</p></div>
+      </header>
+      <div class="seg" role="group" aria-label="政策" id="f3-seg">
+        <button type="button" data-v="tar" aria-pressed="false">關稅</button>
+        <button type="button" data-v="sub" aria-pressed="true">出口補貼</button>
+        <button type="button" data-v="quo" aria-pressed="false">進口配額</button>
+        <button type="button" data-v="ver" aria-pressed="false">自願出口設限</button>
+      </div>
+      <div class="tbl" id="f3-tbl" style="margin-top:16px">
+        <table>
+          <thead><tr><th scope="col"><span class="sr">項目</span></th><th scope="col" data-col="tar">關稅<span lang="en">Tariff</span></th><th scope="col" data-col="sub">出口補貼<span lang="en">Export Subsidy</span></th><th scope="col" data-col="quo">進口配額<span lang="en">Import Quota</span></th><th scope="col" data-col="ver">自願出口設限<span lang="en">Voluntary Export Restraint</span></th></tr></thead>
+          <tbody>
+            <tr><th scope="row">生產者剩餘<span lang="en">Producer surplus</span></th><td class="up" data-col="tar">增加<small lang="en">Increases</small></td><td class="up" data-col="sub">增加<small lang="en">Increases</small></td><td class="up" data-col="quo">增加<small lang="en">Increases</small></td><td class="up" data-col="ver">增加<small lang="en">Increases</small></td></tr>
+            <tr><th scope="row">消費者剩餘<span lang="en">Consumer surplus</span></th><td class="down" data-col="tar">減少<small lang="en">Falls</small></td><td class="down" data-col="sub">減少<small lang="en">Falls</small></td><td class="down" data-col="quo">減少<small lang="en">Falls</small></td><td class="down" data-col="ver">減少<small lang="en">Falls</small></td></tr>
+            <tr><th scope="row">政府收入<span lang="en">Government revenue</span></th><td class="up" data-col="tar">增加<small lang="en">Increases</small></td><td class="down" data-col="sub">減少<small lang="en">Falls (government spending rises)</small></td><td class="flat" data-col="quo">不變<small lang="en">No change (rents to license holders)</small></td><td class="flat" data-col="ver">不變<small lang="en">No change (rents to foreigners)</small></td></tr>
+            <tr><th scope="row">整體福利<span lang="en">Overall national welfare</span></th><td class="amb" data-col="tar">不一定<small lang="en">Ambiguous (falls for small country)</small></td><td class="down" data-col="sub">減少<small lang="en">Falls</small></td><td class="amb" data-col="quo">不一定<small lang="en">Ambiguous (falls for small country)</small></td><td class="down" data-col="ver">減少<small lang="en">Falls</small></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="fig__note" id="f3-note"></p>
+      <figcaption>表格內容照課本 Table 9-1，括號裡的英文是原表的寫法。福利「不一定」的兩種政策，都是因為大國可能有貿易條件利得；一定下降的兩種，一種是貿易條件只會變差，一種是中間那塊錢送給了外國。</figcaption>
+    </figure>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">For each trade policy, the price rises in the Home country adopting the policy.<span lang="zh-Hant">每一種貿易政策，都會讓採用它的本國價格上升。</span></blockquote>
+      <blockquote lang="en">Tariffs generate government revenue; export subsidies drain it; import quotas do not affect government revenue.<span lang="zh-Hant">關稅帶來政府收入；出口補貼消耗政府收入；進口配額不影響政府收入。</span></blockquote>
+    </div>
+    <p>進口配額和自願出口設限的細節是下一關（第 15 關）的主題。這一關先記住它們在表上的位置：政府收入都是「不變」，差在整體福利一個不一定、一個一定下降。</p>
+
+    <h3 id="b3"><i>B3</i><span><span class="nb">投影片的實例：</span><span class="nb">歐盟的共同農業政策</span></span></h3>
+    <p>課本舉的出口補貼例子是歐盟的<strong>共同農業政策</strong>（<span class="t" lang="en">Common Agricultural Policy</span>，簡稱 CAP）。老師在 Figure 9-12 上寫了註記：歐盟原本的自給自足價格（<span class="t" lang="en">autarky price</span>）比世界價格高，開放貿易以後，歐盟本來應該<strong>進口</strong>農產品。但 CAP 訂了一個很高的支撐價格（<span class="t" lang="en">support price</span>），高到歐盟的農產品過度生產、供過於求，多出來的部分只好靠補貼出口賣掉。</p>
+    <p>也就是說，補貼不只讓出口變多，甚至能把一個本來該進口的地區變成出口者。圖上的斜線長方形就是政府的補貼成本。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">The European Union’s Common Agricultural Policy sets high prices for agricultural products and subsidizes exports to dispose of excess production.<span lang="zh-Hant">歐盟的共同農業政策替農產品訂了很高的價格，再補貼出口，把過剩的產量處理掉。</span></blockquote>
+      <blockquote lang="en">The cost of this policy for European taxpayers is almost $30 billion more than its benefits (in 2007).<span lang="zh-Hant">這個政策讓歐洲納稅人付出的成本，比它帶來的好處多了將近 300 億美元（2007 年）。</span></blockquote>
+      <p>這就是「全國倒貼」的真實版本。投影片也提到，補貼的出口壓低了世界農產品價格，和 A3 講的大國情況一樣。</p>
+    </div>
+    <p>投影片在「其他貿易政策」裡還提到一種變形：<strong>出口信用補貼</strong>（<span class="t" lang="en">export credit subsidies</span>），政府用比較便宜的利率借錢給出口商，例子是美國和中華民國的輸出入銀行（<span class="t" lang="en">Export-Import Bank</span>）。形式是貸款，效果一樣是在補貼出口。</p>
+  </section>
+
+  <!-- ═════════ C ═════════ -->
+  <section class="part" id="part-c" data-label="C 題目怎麼變">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">C</span>
+      <p class="eyebrow">題目會怎麼變</p>
+      <h2><span class="nb">選擇題換政策，</span><span class="nb">畫圖題換成數字</span></h2>
+    </header>
+
+    <h3 id="c1"><i>C1</i>選擇題：同一個句型，換一個政策</h3>
+    <p>老師的練習題第 12 到 14 題用同一個四格句型，分別問出口補貼、進口配額和自願出口設限，2025 期末考第 12 題又把它改寫成「幫助還是傷害消費者、提高還是降低福利」。先用下面的變形器把句型玩熟。生產者增加、消費者減少四種政策都一樣，所以只留下會變的三個地方。</p>
+
+    <figure class="fig wide rv morph" id="fig4">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>4</b></span>
+        <div><h4>題目變形器</h4><p>換掉句子裡藍色的三個詞</p></div>
+      </header>
+      <p class="morph__sent" lang="en"><b data-out="pol">An export subsidy</b> will increase producer surplus, decrease consumer surplus, <b data-out="gov">decrease</b> government revenue, and <b data-out="w">decrease</b> overall domestic national welfare.</p>
+      <div class="morph__rows">
+        <div class="morph__row">
+          <span>哪一種政策</span>
+          <div class="seg" role="group" aria-label="哪一種政策" data-slot="pol">
+            <button type="button" data-v="An export subsidy" aria-pressed="true" lang="en">export subsidy</button>
+            <button type="button" data-v="A tariff" aria-pressed="false" lang="en">tariff</button>
+            <button type="button" data-v="An import quota" aria-pressed="false" lang="en">import quota</button>
+            <button type="button" data-v="A voluntary export restraint" aria-pressed="false" lang="en">VER</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>政府收入</span>
+          <div class="seg" role="group" aria-label="政府收入" data-slot="gov">
+            <button type="button" data-v="decrease" aria-pressed="true" lang="en">decrease</button>
+            <button type="button" data-v="increase" aria-pressed="false" lang="en">increase</button>
+            <button type="button" data-v="have no effect on" aria-pressed="false" lang="en">have no effect on</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>整體福利</span>
+          <div class="seg" role="group" aria-label="整體福利" data-slot="w">
+            <button type="button" data-v="decrease" aria-pressed="true" lang="en">decrease</button>
+            <button type="button" data-v="have an ambiguous effect on" aria-pressed="false" lang="en">have an ambiguous effect on</button>
+          </div>
+        </div>
+      </div>
+      <div class="verdict is-true" aria-live="polite">
+        <span class="verdict__mark" aria-hidden="true">
+          <svg class="i-yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19.5 7"/></svg>
+          <svg class="i-no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6.5 6.5 17.5 17.5M17.5 6.5 6.5 17.5"/></svg>
+        </span>
+        <h5></h5><p></p>
+      </div>
+    </figure>
+
+    <div class="ways wide">
+      <article class="way rv">
+        <p class="way__no">換法 1</p>
+        <h4>換說法</h4>
+        <p>不用剩餘，改說 <span class="t" lang="en">help / hurt consumers</span>、<span class="t" lang="en">raise / lower welfare</span>。意思一樣：消費者 <span class="t" lang="en">hurt</span>，福利 <span class="t" lang="en">lower</span>。看到 <span class="t" lang="en">help consumers</span> 或 <span class="t" lang="en">raise welfare</span> 直接刪。</p>
+        <p class="src">2025 期末考第 12 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 2</p>
+        <h4>換政策</h4>
+        <p>同一個四格句型換成 <span class="t" lang="en">import quota</span> 或 <span class="t" lang="en">VER</span>。前兩格不變，政府收入變成 <span class="t" lang="en">have no effect on</span>，福利一個 <span class="t" lang="en">ambiguous</span>、一個 <span class="t" lang="en">decrease</span>。</p>
+        <p class="src">老師練習題 Ch9 第 13、14 題（第 15 關）</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 3</p>
+        <h4>換國家大小</h4>
+        <p>問大國：外國價格 <span class="t" lang="en">falls</span>，貿易條件 <span class="t" lang="en">worsens</span>，福利還是下降，而且損失更大。不要和關稅的 <span class="t" lang="en">TOT gain</span> 搞混。</p>
+        <p class="src">投影片 9-33、9-35；E 段自編變化題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 4</p>
+        <h4>換成計算</h4>
+        <p>給供給、需求、世界價格和補貼，要你算出口量、CS、PS、補貼支出和福利。算法就是 A2 的四塊面積加上兩個三角形，下面一步一步算。</p>
+        <p class="src">2025 期末考畫圖第 1 題</p>
+      </article>
+    </div>
+
+    <h3 id="c2"><i>C2</i><span><span class="nb">2025 期末考畫圖第 1 題，</span><span class="nb">從頭算一次</span></span></h3>
+    <p>這一題佔 10 分，四個小題全部是出口補貼。先看原題：</p>
+
+    <div class="l14-q">
+      <p class="l14-q__label">2025 期末考 畫圖第 1 題（10%）</p>
+      <p lang="en">Consider a perfectly competitive market of steel in a small country. The inverse supply function is P = Q, and the inverse demand function is P = 10 − Q. The world price of steel is P = 7.<br>A) Please calculate the social welfare.<br>B) Now, when the government of this small country imposes an export subsidy of 1 (S = 1). What is the quantity of export (with the export subsidy)?<br>C) Based on the part B), please calculate the consumer surplus, producer surplus, subsidy expenditure, and social welfare.<br>D) Does this policy increase or decrease the country’s total welfare? Why?</p>
+      <p class="l14-zh">小國的鋼鐵市場是完全競爭，反供給函數 P = Q，反需求函數 P = 10 − Q，世界價格 7。A）算社會福利。B）政府每單位出口補貼 1，出口量是多少？C）承 B，算消費者剩餘、生產者剩餘、補貼支出和社會福利。D）這個政策讓總福利增加還是減少？為什麼？</p>
+    </div>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p>題目裡的「S = 1」指的是補貼（<span class="t" lang="en">subsidy</span>）等於 1，不是供給。供給是 P = Q。另外，不貿易時的價格是 P = Q = 10 − Q，也就是 5，世界價格 7 比它高，所以這個國家是<strong>出口國</strong>，這也是為什麼它能做出口補貼。</p>
+    </div>
+
+    <figure class="fig wide rv steps" id="fig5">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>5</b></span>
+        <div><h4><span class="nb">補貼 1 元，</span><span class="nb">福利從 29 降到 28</span></h4><p>按「下一步」，一個小題一個小題算</p></div>
+      </header>
+      <div id="f5-chart"></div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>消費者剩餘</dt><dd id="f5-cs">4.5</dd></div>
+        <div class="stat"><dt>生產者剩餘</dt><dd id="f5-ps">24.5</dd></div>
+        <div class="stat"><dt>補貼支出</dt><dd id="f5-g">0</dd></div>
+        <div class="stat stat--hot"><dt>社會福利</dt><dd id="f5-w">29</dd></div>
+      </dl>
+      <ol class="steps__list">
+        <li><b>先畫出市場</b>世界價格 7：國內生產 Q = 7，國內消費 10 − 7 = 3，出口 7 − 3 = 4。</li>
+        <li><b>A）自由貿易的社會福利</b>CS 是需求線下、價格 7 以上的三角形，½ × 3 × 3 = 4.5。PS 是價格 7 以下、供給線上的三角形，½ × 7 × 7 = 24.5。沒有政府收支，福利 = 4.5 + 24.5 = 29。</li>
+        <li><b>B）補貼 1 之後的出口量</b>小國的世界價格不動，國內價格漲到 7 + 1 = 8。生產 8，消費 10 − 8 = 2，出口 8 − 2 = 6。</li>
+        <li><b>C）新的 CS 和 PS</b>CS 變成 ½ × 2 × 2 = 2，PS 變成 ½ × 8 × 8 = 32。</li>
+        <li><b>C）補貼支出</b>每單位 1 × 出口 6 = 6，就是 b+c+d 那個長方形。社會福利 = 2 + 32 − 6 = 28。</li>
+        <li><b>D）福利下降 1</b>29 − 28 = 1，剛好是兩個小三角形：消費扭曲 b = ½ × 1 × 1 = 0.5，生產扭曲 d = ½ × 1 × 1 = 0.5。</li>
+      </ol>
+      <div class="steps__nav"><button type="button" data-dir="-1">上一步</button><span class="steps__count">1 / 6</span><button type="button" data-dir="1">下一步</button></div>
+    </figure>
+
+    <div class="calc">
+      <p class="calc__label">算給你看</p>
+      <ol>
+        <li>自由貿易。<code>Qs = 7，Qd = 10 − 7 = 3，X = 4；CS = ½ × 3 × 3 = <b>4.5</b>，PS = ½ × 7 × 7 = <b>24.5</b>，W = <b>29</b></code></li>
+        <li>補貼後的價格和數量。<code>P = 7 + 1 = 8；Qs = 8，Qd = 10 − 8 = 2，X = 8 − 2 = <b>6</b></code></li>
+        <li>補貼後的各方。<code>CS = ½ × 2 × 2 = <b>2</b>，PS = ½ × 8 × 8 = <b>32</b>，補貼支出 = 1 × 6 = <b>6</b>，W = 2 + 32 − 6 = <b>28</b></code></li>
+        <li>用 A2 的面積驗算。<code>a = 1 × 2 = 2，b = 0.5，c = 1 × (4 + 6) ÷ 2 = 5，d = 0.5；ΔCS = −(a+b) = −2.5，ΔPS = a+b+c = +7.5，補貼 = b+c+d = 6，ΔW = −(b+d) = <b>−1</b></code></li>
+      </ol>
+    </div>
+
+    <p>第 4 步是檢查用的：用公式算出來的變化，要和第 1、3 步的前後相減一致（4.5 − 2 = 2.5，32 − 24.5 = 7.5，29 − 28 = 1）。考試時兩種算法都對得上，就不會錯。</p>
+
+    <div class="l14-write">
+      <p class="l14-write__label">英文作答示範</p>
+      <h5>A）</h5>
+      <p lang="en">Under free trade the domestic price equals the world price, P = 7. Qs = 7 and Qd = 10 − 7 = 3, so the country exports 4. CS = ½ × 3 × 3 = 4.5 and PS = ½ × 7 × 7 = 24.5. Social welfare = CS + PS = 29.</p>
+      <h5>B）</h5>
+      <p lang="en">With a subsidy of 1 per unit exported, the domestic price rises to 7 + 1 = 8 (the world price stays at 7 because the country is small). Qs = 8 and Qd = 2, so exports = 8 − 2 = 6.</p>
+      <h5>C）</h5>
+      <p lang="en">CS = ½ × 2 × 2 = 2. PS = ½ × 8 × 8 = 32. Subsidy expenditure = 1 × 6 = 6. Social welfare = CS + PS − subsidy = 2 + 32 − 6 = 28.</p>
+      <h5>D）</h5>
+      <p lang="en">Total welfare decreases by 1 (from 29 to 28). Producers gain 7.5, but consumers lose 2.5 and the government pays 6. The net loss equals the consumption distortion (0.5) plus the production distortion (0.5): producers produce too much and consumers consume too little. Since the country is small, there is no terms-of-trade effect.</p>
+      <p class="l14-zh">畫圖時記得標出：座標軸 P、Q，供給 S 和需求 D，價格 7 和 8，數量 2、3、7、8，再把 CS、PS 的三角形和補貼的長方形畫出來，b、d 兩個小三角形標成 <span lang="en">consumption distortion</span> 和 <span lang="en">production distortion</span>。</p>
+    </div>
+  </section>
+
+  <!-- ═════════ D ═════════ -->
+  <section class="part" id="part-d" data-label="D 一頁整理">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">D</span>
+      <p class="eyebrow">一頁整理</p>
+      <h2>考前只看這一頁</h2>
+    </header>
+
+    <div class="sheet rv">
+      <ol>
+        <li>出口補貼讓國內價格上升：小國從 <i>P<sub>W</sub></i> 漲到 <i>P<sub>W</sub></i> + <i>s</i>。生產增加、消費減少，出口增加。</li>
+        <li>四個空格：<span class="t" lang="en">increase; decrease; decrease; decrease</span>。生產者 +(a+b+c)，消費者 −(a+b)，政府 −(b+c+d)，全國 −(b+d)。</li>
+        <li>出口補貼的 b 是消費扭曲、d 是生產扭曲，和關稅圖的 b、d 剛好相反。</li>
+        <li>大國：外國價格 <i>P<sub>S</sub>*</i> = <i>P<sub>S</sub></i> − <i>s</i> 下跌，貿易條件變差，再多損失 e+f+g。和關稅相反，補貼沒有貿易條件利得，所以福利一定下降。</li>
+        <li>Table 9-1：政府收入，關稅增加、補貼減少、配額和 VER 不變；整體福利，關稅和配額不一定，補貼和 VER 一定下降。</li>
+      </ol>
+    </div>
+
+    <p class="subhead wide">名詞解釋可以這樣寫</p>
+    <div class="terms wide">
+      <article class="term rv">
+        <h4 lang="en">Export subsidy</h4>
+        <p class="term__zh">出口補貼</p>
+        <p>政府對出口的廠商給付補貼。出口國的國內價格上升，生產者得利，消費者受損，政府要付錢，整體福利一定下降。</p>
+        <p class="en" lang="en">A payment by the government to firms that export. It raises the domestic price, helps producers, hurts consumers, costs the government money, and lowers national welfare.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Specific subsidy</h4>
+        <p class="term__zh">從量補貼（定額補貼）</p>
+        <p>每出口一單位，給付固定的金額。</p>
+        <p class="en" lang="en">A payment per unit exported.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Ad valorem subsidy</h4>
+        <p class="term__zh">從價補貼</p>
+        <p>按出口價值的一個比例給付補貼。</p>
+        <p class="en" lang="en">A payment as a proportion of the value exported.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Terms of trade</h4>
+        <p class="term__zh">貿易條件</p>
+        <p>出口價格相對於進口價格的比率。大國做出口補貼會壓低自己出口品的世界價格，貿易條件變差；大國課關稅則壓低進口品的價格，貿易條件變好。</p>
+        <p class="en" lang="en">The price of a country's exports relative to the price of its imports. An export subsidy by a large country lowers the world price of its exports and worsens its terms of trade.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Common Agricultural Policy (CAP)</h4>
+        <p class="term__zh">共同農業政策</p>
+        <p>歐盟替農產品訂很高的支撐價格，造成過度生產，再補貼出口把過剩的產量賣掉。補貼的出口壓低了世界農產品價格，成本遠大於好處。</p>
+        <p class="en" lang="en">The EU policy that sets high prices for agricultural products and subsidizes exports to dispose of excess production, lowering world prices of agricultural products.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ E ═════════ -->
+  <section class="part" id="part-e" data-label="E 做題">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">E</span>
+      <p class="eyebrow">做題</p>
+      <h2><span class="nb">換你了：</span><span class="nb">1 題圈題，</span><span class="nb">4 題變化題</span></h2>
+    </header>
+
+    <div class="gate" id="gate">
+      <h3>都讀完了嗎</h3>
+      <p><span class="nb">題目是考卷上的英文原文，</span><span class="nb">可以隨時打開中文對照。</span><span class="nb">每答一題，會逐一解釋每個選項。</span></p>
+      <div class="gate__list">
+        <span class="src src--circled">老師圈題 1 題</span>
+        <span class="src src--exam">2025 期末考 1 題</span>
+        <span class="src">自編變化題 3 題</span>
+      </div>
+      <button class="btn" id="gate-btn" type="button">開始做題<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+
+    <div class="quiz" id="quiz" hidden></div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  內容依據 Krugman, Obstfeld and Melitz《International Economics: Theory and Policy》第 12 版第 9 章（Figure 9-11、Figure 9-12、Table 9-1），以及老師的上課投影片、練習題與 2025 期末考。
+</footer>
+
+<script src="js/stops.js"></script>
+<script src="js/site.js"></script>
+<script src="js/figs.js"></script>
+<script src="js/l14.js"></script>
+</body>
+</html>

@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-ch="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 23 關｜進口替代工業化：擋住進口，出口也受傷｜國貿通關</title>
+<meta name="description" content="國貿期末 29 題，一題一關。第 23 關：老師圈題 Ch11 第 6 題，進口替代工業化與一般均衡。">
+<meta name="theme-color" content="#A34A14">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('gm29.theme'); } catch (e) {}
+  if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t;
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Big+Shoulders+Stencil+Display:wght@900&family=LXGW+WenKai+TC&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<style>
+/* 第 23 關專用 */
+.p-line.l23-dom { stroke: var(--box); stroke-width: 9; stroke-linecap: butt; }
+.p-line.l23-imp { stroke: var(--mist); stroke-width: 9; stroke-linecap: butt; }
+.p-line.l23-up { stroke: var(--go); stroke-width: 7; stroke-linecap: butt; }
+.p-line.l23-down { stroke: var(--stop); stroke-width: 7; stroke-linecap: butt; }
+
+.l23-cost__track { position: relative; height: 58px; margin: 44px 0 14px; border-radius: 6px; background: var(--wash); box-shadow: inset 0 0 0 1px var(--line); }
+.l23-cost__segs { position: absolute; inset: 0; display: flex; overflow: hidden; border-radius: 6px; }
+.l23-cost__segs i { flex: none; height: 100%; transition: width .3s cubic-bezier(.2, .8, .3, 1); }
+.l23-c-in { width: 46.154%; background: var(--box); }
+.l23-c-tax { width: 4.615%; background: color-mix(in srgb, var(--buoy) 70%, var(--paper)); }
+.l23-c-oth { width: 23.077%; background: var(--mist); }
+.l23-cost__gap { position: absolute; top: 0; bottom: 0; transition: left .3s cubic-bezier(.2, .8, .3, 1), width .3s cubic-bezier(.2, .8, .3, 1); }
+.l23-cost.is-go .l23-cost__gap { background: color-mix(in srgb, var(--go) 55%, var(--paper)); }
+.l23-cost.is-stop .l23-cost__gap { background: color-mix(in srgb, var(--stop) 55%, var(--paper)); }
+.l23-cost__price { position: absolute; left: 76.923%; top: -36px; bottom: -8px; width: 0; border-left: 3px solid var(--hull); }
+.l23-cost__price span { position: absolute; top: -2px; right: 8px; white-space: nowrap; font-size: 14px; font-weight: 900; line-height: 1.5; }
+</style>
+</head>
+<body data-stop="23">
+
+<div class="bar">
+  <a class="bar__brand" href="index.html"><span class="bar__glyph" aria-hidden="true"></span>國貿通關</a>
+  <div class="bar__where">
+    <span class="bar__stop">23 / 29</span>
+    <span class="bar__part" id="bar-part">進口替代工業化</span>
+  </div>
+  <button class="bar__theme" id="theme-btn" type="button" aria-label="切換深色或淺色">
+    <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>
+    <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg>
+  </button>
+  <span class="bar__read" aria-hidden="true"></span>
+</div>
+
+<div class="hero-wrap">
+  <header class="boxhero">
+    <div class="boxhero__rail" aria-hidden="true"></div>
+    <div class="boxhero__body">
+      <div class="boxhero__code" aria-hidden="true">CH11·Q06<small>23 / 29</small></div>
+      <div>
+        <p class="boxhero__chips"><span class="chip chip--solid">第 23 關</span><span class="chip chip--line">老師圈題 Ch11 第 6 題</span></p>
+        <h1 style="--h1n:5">擋住進口，<br>出口也受傷</h1>
+        <p class="boxhero__sub">進口替代工業化<span lang="en">Import-substituting industrialization</span></p>
+        <dl class="plate">
+          <div><dt>閱讀</dt><dd>13<small>分鐘</small></dd></div>
+          <div><dt>互動圖</dt><dd>5<small>張</small></dd></div>
+          <div><dt>題目</dt><dd>5<small>題</small></dd></div>
+        </dl>
+      </div>
+      <svg class="boxhero__curve" viewBox="0 0 440 290" role="img" aria-label="一條生產可能線，示意用的數字。關稅是 0 的時候，出口產業的產量是 89。關稅拉到 200%，資源被拉去受保護的製造業，出口產業的產量掉到 55。">
+        <path class="hc-axis" d="M40 14V250H436"/>
+        <text class="hc-cap" x="50" y="20">出口產業的產量</text>
+        <text class="hc-cap" x="436" y="272" text-anchor="end">受保護製造業的產量</text>
+        <path class="hc-line" d="M40 34A360 216 0 0 1 400 250"/>
+        <text class="hc-mid" x="62" y="142">DISCOURAGING</text>
+        <text class="hc-big" x="60" y="202">EXPORTS</text>
+        <path class="hc-arrow" d="M217 65 323.6 121.8M309.6 122.3 323.6 121.8 316.2 109.9"/>
+        <g class="hc-pt"><circle class="hc-dot" cx="201" cy="56.8" r="8"/><text x="216" y="50"><tspan class="hc-num">89</tspan><tspan class="hc-unit" dx="6">關稅 0%</tspan></text></g>
+        <g class="hc-pt"><circle class="hc-dot" cx="339.5" cy="130.2" r="8"/><text class="hc-num" x="362" y="112">55</text><text class="hc-unit" x="362" y="138">關稅 200%</text></g>
+      </svg>
+    </div>
+    <div class="boxhero__rail" aria-hidden="true"></div>
+  </header>
+</div>
+
+<nav class="route" aria-label="這一關的路線">
+  <ol>
+    <li><a href="#part-a" data-part="a"><b>A</b>需要的知識</a></li>
+    <li><a href="#part-b" data-part="b"><b>B</b>周圍的知識</a></li>
+    <li><a href="#part-c" data-part="c"><b>C</b>題目怎麼變</a></li>
+    <li><a href="#part-d" data-part="d"><b>D</b>一頁整理</a></li>
+    <li><a href="#part-e" data-part="e"><b>E</b>做題</a></li>
+  </ol>
+</nav>
+
+<main class="lesson">
+
+  <section class="intro">
+    <p class="lead">前兩關講的是保護的理由：有些產業現在還拚不過外國，先擋一陣子，以後可能很強，這叫幼稚產業論。這一關講的是照這個理由做出來的政策。很多開發中國家把進口品擋在門外，要國內的工廠自己做。它有一個不太直覺的後果：<mark>擋住進口，出口也跟著受傷</mark>。</p>
+    <p>老師圈的這一題只有一句話，關鍵是開頭的 <span class="t" lang="en">general equilibrium</span>。它要你把鏡頭拉遠：不要只盯著被保護的那個市場，要看整個經濟。先把下面的內容讀懂，最後再做題。</p>
+    <div class="takeaway">
+      <h2>讀完這一關，你會</h2>
+      <ul>
+        <li>說得出 <span class="t" lang="en">import-substituting industrialization</span> 是什麼、靠什麼工具擋進口</li>
+        <li>分得出「只看一個市場」和「看整個經濟」，結論差在哪裡</li>
+        <li>看到 <span class="t" lang="en">discouraging</span>、<span class="t" lang="en">encouraging</span> 和後面接的東西被換掉，都判斷得出對錯</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═════════ A ═════════ -->
+  <section class="part" id="part-a" data-label="A 需要的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">A</span>
+      <p class="eyebrow">這題需要的知識</p>
+      <h2><span class="nb">先看一個市場，</span><span class="nb">再看整個經濟</span></h2>
+    </header>
+
+    <h3 id="a1"><i>A1</i><span><span class="nb">進口替代：</span><span class="nb">原本用買的，</span><span class="nb">改成自己做</span></span></h3>
+    <p>假設有個開發中國家，國內要用的機車大部分從國外買。政府希望國內也有自己的機車工廠，可是國產的成本比進口貨高，照市場價格賣不掉。政府的做法是把進口貨變貴或變少，讓國產的有市場。</p>
+    <p>這種政策叫<strong>進口替代工業化</strong>（<span class="t" lang="en">import-substituting industrialization</span>）：用國內自己生產的製造品，取代原本進口的製造品。投影片說，它最主要的理由就是前兩關的幼稚產業論（<span class="t" lang="en">infant industry argument</span>）。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Import-substituting industrialization was a trade policy adopted by many low- and middle-income countries before the 1980s.<span lang="zh-Hant">進口替代工業化是 1980 年代以前，許多低所得和中所得國家採用的貿易政策。</span></blockquote>
+      <blockquote lang="en">The policy aimed to encourage domestic industries by limiting competing imports.<span lang="zh-Hant">這個政策的目標，是靠限制和國產品競爭的進口品，來扶植國內的產業。</span></blockquote>
+      <p>三個關鍵字：誰採用（<span class="t" lang="en">low- and middle-income countries</span>，投影片說開發中國家指的就是這些國家）、什麼時候（<span class="t" lang="en">before the 1980s</span>）、怎麼做（<span class="t" lang="en">limiting competing imports</span>）。</p>
+    </div>
+
+    <p>擋進口的工具是 Ch9 學過的兩種：</p>
+    <ul class="dots">
+      <li><strong>關稅</strong>（<span class="t" lang="en">tariff</span>）：對進口品課稅，進口品在國內就變貴。</li>
+      <li><strong>進口配額</strong>（<span class="t" lang="en">import quota</span>）：直接規定最多能進口多少。</li>
+    </ul>
+    <p>兩種的結果一樣：進口變少，國內價格上升，國內工廠的產量增加。下面用關稅示範。</p>
+
+    <figure class="fig wide rv" id="fig1">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>1</b></span>
+        <div><h4><span class="nb">關稅越高，</span><span class="nb">國產的越多、</span><span class="nb">進口的越少</span></h4><p>拉滑桿調整關稅，看價格線上兩段的長度</p></div>
+      </header>
+      <div id="f1-chart"></div>
+      <div class="legend"><span><i></i>國內工廠生產的</span><span><i class="sw-mist"></i>進口的</span><span>S 是國內工廠的供給，D 是國內的需求</span></div>
+      <div class="fig__ctrl">
+        <label for="f1-t">每台機車課多少關稅</label>
+        <input class="rng" id="f1-t" type="range" min="0" max="3" step="0.5" value="1">
+        <output for="f1-t" id="f1-to">1<small>萬元</small></output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>國內價格</dt><dd id="f1-p">3<small>萬元</small></dd></div>
+        <div class="stat"><dt><i></i>國內工廠生產</dt><dd id="f1-qs">3<small>萬台</small></dd></div>
+        <div class="stat"><dt><i class="sw-var"></i>進口</dt><dd id="f1-m">4<small>萬台</small></dd></div>
+        <div class="stat stat--hot"><dt>國產佔國內市場</dt><dd id="f1-share">43<small>%</small></dd></div>
+      </dl>
+      <p class="fig__note" id="f1-note">關稅 <b>1</b> 萬元：國內價格從 2 萬元漲到 <b>3</b> 萬元。國產從 2 萬台增加到 <b>3</b> 萬台，進口從 6 萬台減少到 <b>4</b> 萬台。</p>
+      <figcaption>這是為了說明而舉的例子，世界價格是 2 萬元。關稅每加 1 萬元，國內價格就漲 1 萬元，國產多 1 萬台，進口少 2 萬台。加到 3 萬元，進口完全消失，國內市場全部由國產供應，進口就被「替代」掉了。</figcaption>
+    </figure>
+
+    <p>只看這張圖，政策像是成功了：國內真的多了機車工廠，產量也增加了。消費者多付的錢和效率損失，第 11 關算過，這裡先放一邊。這一題要你看的，是這張圖沒有畫到的地方。</p>
+
+    <h3 id="a2"><i>A2</i><span><span class="nb">把鏡頭拉遠：</span><span class="nb">資源只有這麼多</span></span></h3>
+    <p>圖 1 只畫了機車一個市場。只看一個市場、假設其他市場都不受影響，這種分析叫<strong>局部均衡</strong>（<span class="t" lang="en">partial equilibrium</span>），Ch9 的供需圖都是這一種。</p>
+
+    <div class="quick" data-right="b">
+      <p class="quick__label">先猜猜看</p>
+      <p class="quick__q">國內的機車工廠要多做 1 萬台，多出來的工人、廠房和資金從哪裡來？</p>
+      <div class="quick__opts"><button type="button" data-k="a">政府一保護，資源自然變多</button><button type="button" data-k="b">從國內別的產業挪過來</button><button type="button" data-k="c">不用多的資源，原本的就夠</button></div>
+      <p class="quick__why" hidden>一個國家的工人、土地和資金就這麼多。機車工廠多用一個工人，別的產業就少一個。保護不會讓資源變多，只會改變資源放在哪裡。</p>
+    </div>
+
+    <p>把所有市場放在一起看、考慮它們互相影響，這種分析叫<strong>一般均衡</strong>（<span class="t" lang="en">general equilibrium</span>）。題目開頭的 <span class="t" lang="en">general equilibrium considerations</span>，意思就是「把整個經濟一起考慮」。一拉遠就會看到：受保護的產業多拿的資源，<mark>一定是別的產業少拿的</mark>。</p>
+    <p>把這個國家的產業簡化成兩種。一種是受保護、和進口品競爭的製造業。另一種是它本來就有比較利益、做來出口的產業，例如農產品。全國的資源全部用上時，兩種最多各能做多少，可以畫成一條<strong>生產可能線</strong>（<span class="t" lang="en">production possibility frontier</span>），期中前學過。</p>
+
+    <figure class="fig wide rv" id="fig2">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>2</b></span>
+        <div><h4><span class="nb">製造業多做一些，</span><span class="nb">出口產業就得少做一些</span></h4><p>拉滑桿或在圖上拖曳，看生產的位置往哪裡跑</p></div>
+      </header>
+      <div id="f2-chart"></div>
+      <div class="legend"><span><i class="sw-go"></i>製造業多做的</span><span><i class="sw-stop"></i>出口產業少做的</span></div>
+      <div class="fig__ctrl">
+        <label for="f2-t">保護製造業的關稅</label>
+        <input class="rng" id="f2-t" type="range" min="0" max="200" step="10" value="100">
+        <output for="f2-t" id="f2-to">100<small>%</small></output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>製造業產量</dt><dd id="f2-m">71</dd></div>
+        <div class="stat"><dt>和自由貿易比</dt><dd id="f2-dm">+26</dd></div>
+        <div class="stat"><dt>出口產業產量</dt><dd id="f2-x">71</dd></div>
+        <div class="stat stat--hot"><dt>和自由貿易比</dt><dd id="f2-dx">−18</dd></div>
+      </dl>
+      <figcaption>示意圖，數字是為了說明而假設的。關稅是 0 的時候，製造業做 45、出口產業做 89。關稅越高，製造品在國內賣得越貴，資源就越往製造業移動，生產的位置沿著線往右下走。製造業的產量增加，出口產業的產量一定減少。這條線上沒有「兩種一起增加」的走法。</figcaption>
+    </figure>
+
+    <aside class="tag">
+      <p class="tag__label">白話說</p>
+      <p>一個國家的工人和資金像一條棉被。往製造業那邊拉，出口產業那邊就露出來。</p>
+    </aside>
+
+    <h3 id="a3"><i>A3</i>出口是怎麼受傷的</h3>
+    <p>生產可能線只畫出結果。實際上，出口產業至少從兩個地方被擠壓。</p>
+    <ul class="dots">
+      <li><strong>資源被搶走</strong>：受保護的製造業有錢賺，就會用更高的薪水和租金把工人、土地、資金拉過去。出口產業想留住這些資源，成本就上升。</li>
+      <li><strong>原料和零件變貴</strong>：關稅不只課在消費者買的東西上，也課在工廠要用的進口機器和原料上。出口廠商的成本上升，可是它在國外只能照世界價格賣，<mark>成本漲了，售價卻漲不了</mark>。</li>
+    </ul>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">It set high tariff rates for consumers, including firms that needed to buy imported inputs for their products.<span lang="zh-Hant">它讓消費者面對很高的關稅，其中包括需要買進口原料和零件來生產的廠商。</span></blockquote>
+      <p>這句是投影片列的進口替代成本之一。<span class="t" lang="en">imported inputs</span> 就是進口的原料、零件和機器。</p>
+    </div>
+
+    <figure class="fig wide rv" id="fig3">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>3</b></span>
+        <div><h4><span class="nb">進口零件一課稅，</span><span class="nb">出口商的利潤就被吃掉</span></h4><p>拉滑桿調高進口布料和零件的關稅，看成本什麼時候超過售價</p></div>
+      </header>
+      <div class="l23-cost is-go" id="f3-box">
+        <div class="l23-cost__track">
+          <div class="l23-cost__segs"><i class="l23-c-in"></i><i class="l23-c-tax" id="f3-s-tax"></i><i class="l23-c-oth"></i></div>
+          <i class="l23-cost__gap" id="f3-gap"></i>
+          <div class="l23-cost__price"><span>世界價格 100</span></div>
+        </div>
+      </div>
+      <div class="legend"><span><i></i>進口的布料和零件 60</span><span><i class="sw-buoy"></i>零件的關稅</span><span><i class="sw-mist"></i>工資和其他成本 30</span><span><i class="sw-go"></i>利潤</span><span><i class="sw-stop"></i>虧損</span></div>
+      <div class="fig__ctrl">
+        <label for="f3-t">進口零件的關稅</label>
+        <input class="rng" id="f3-t" type="range" min="0" max="40" step="5" value="10">
+        <output for="f3-t" id="f3-to">10<small>%</small></output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>零件多付的關稅</dt><dd id="f3-tax">6</dd></div>
+        <div class="stat"><dt>出口一批的成本</dt><dd id="f3-cost">96</dd></div>
+        <div class="stat"><dt>在國外的售價</dt><dd>100</dd></div>
+        <div class="stat stat--hot"><dt>出口一批的利潤</dt><dd id="f3-pro">4</dd></div>
+      </dl>
+      <p class="fig__note is-go" id="f3-note">成本 <b>96</b>，比世界價格 100 低，每出口一批還賺 <b>4</b>。</p>
+      <figcaption>這是為了說明而舉的例子。一家成衣廠出口一批衣服，在國外只能賣世界價格 100。成本裡有 60 是進口的布料和機器零件，30 是工資和其他開銷。零件的關稅課到 20%，成本變成 102，出口就變成賠錢生意。這家工廠什麼都沒做錯，只是替保護政策付了帳。</figcaption>
+    </figure>
+
+    <p>第 13 關的有效保護率講過同一個道理：零件被課稅，用零件做成品的人就吃虧。</p>
+
+    <details class="more">
+      <summary>想多知道一點：課本為什麼說出口「必然」減少</summary>
+      <p>課本在這裡問了一個問題：為什麼不能一邊做進口替代，一邊鼓勵出口？它的回答很重：減少進口的關稅，也必然減少出口。</p>
+      <p>理由來自期中前 Ch6 的一般均衡模型。在那個模型裡，一個國家買進口品的錢，來自賣出口品的收入，所以進口值等於出口值。進口被關稅壓下去，出口也跟著縮小。</p>
+      <p>換個角度看也一樣。關稅讓進口品在國內相對變貴，等於讓出口品相對變便宜，資源自然往進口替代的產業流。所以課本的結論是：選擇做進口替代，也就選擇了不鼓勵出口成長。</p>
+    </details>
+
+    <p>回到老師圈的這一題。題目問：從 <span class="t" lang="en">general equilibrium</span> 的角度，會發現進口替代政策有什麼效果。答案是 <span class="t" lang="en">discouraging exports</span>，抑制出口。另外四個選項各錯在哪裡：</p>
+    <ul class="dots">
+      <li><span class="t" lang="en">encouraging exports</span>：方向剛好相反。</li>
+      <li><span class="t" lang="en">encouraging an efficient use of a country's resources</span>：保護把資源拉進成本比較高的產業。投影片的用字是 <span class="t" lang="en">wasteful use of resources</span>，是浪費，不是有效率。</li>
+      <li><span class="t" lang="en">generating large tariff revenues</span>：關稅收入只看被保護的那個市場就算得出來，用不到一般均衡。而且進口替代是要把進口擋掉，擋得越乾淨，能課稅的進口品越少。圖 1 把關稅拉到 3 萬元，進口是 0，稅收也是 0。</li>
+      <li><span class="t" lang="en">creating competitive manufacturing sectors</span>：這是政策的期望，不是一般均衡告訴你的事。受保護的產業後來大多沒有變得有競爭力，第 24 關會講。</li>
+    </ul>
+
+    <div class="key">
+      <p class="key__label">一句話記住</p>
+      <p><span class="t" lang="en">General equilibrium</span> 就是看整個經濟。資源有限，保護進口替代的產業，就等於 <span class="t" lang="en">discouraging exports</span>。</p>
+    </div>
+  </section>
+
+  <!-- ═════════ B ═════════ -->
+  <section class="part" id="part-b" data-label="B 周圍的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">B</span>
+      <p class="eyebrow">周圍的相關知識</p>
+      <h2><span class="nb">保護得多重，</span><span class="nb">另一條路是什麼</span></h2>
+    </header>
+    <p>這一題的錯誤選項不是亂寫的，每一個都對應到這一章的一段內容。把周圍的東西也弄懂，題目換個方向問就不會被騙。</p>
+
+    <h3 id="b1"><i>B1</i>實際上保護得有多重</h3>
+    <p>進口替代不是課一點點關稅而已。課本用第 13 關學過的<strong>有效保護率</strong>（<span class="t" lang="en">effective rate of protection</span>）來量：保護讓這個產業的附加價值，比自由貿易時多出百分之幾。附加價值是賣價減掉原料和零件的錢，也就是拿來付工資、利息和利潤的那一塊。</p>
+
+    <figure class="fig wide rv" id="fig4">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>4</b></span>
+        <div><h4><span class="nb">課本 Table 11-2：</span><span class="nb">製造業的有效保護率</span></h4><p>點一個國家，看這個數字代表什麼</p></div>
+      </header>
+      <div class="seg" role="group" aria-label="國家" id="f4-seg">
+        <button type="button" data-v="mx" aria-pressed="false">墨西哥</button>
+        <button type="button" data-v="ph" aria-pressed="false">菲律賓</button>
+        <button type="button" data-v="br" aria-pressed="false">巴西</button>
+        <button type="button" data-v="cl" aria-pressed="false">智利</button>
+        <button type="button" data-v="pk" aria-pressed="true">巴基斯坦</button>
+      </div>
+      <div id="f4-bars"></div>
+      <p class="fig__note" id="f4-note"><b>巴基斯坦</b>（1963 年）的有效保護率是 <b>271%</b>。自由貿易時附加價值 100 元的生產，在保護下可以拿到 <b>371</b> 元。</p>
+      <figcaption>資料是課本 Table 11-2，單位是百分比，國名下面是資料的年份。有這麼厚的保護，工廠就算比國外的同行沒效率很多，也活得下去。</figcaption>
+    </figure>
+
+    <p>保護越重，製造業搶資源的力道越大，出口部門被擠得越厲害。圈題選項 C 說的 <span class="t" lang="en">efficient use of a country's resources</span>，和這張表的意思正好相反。</p>
+
+    <h3 id="b2"><i>B2</i>另一條路：出口導向</h3>
+    <p>進口替代是守住國內市場的做法。東亞有幾個經濟體走了相反的路：扶植特定產業，去賺外國人的錢。這是第 25 關的主題，這裡先認得它：圈題選項 B 的 <span class="t" lang="en">encouraging exports</span>，講的其實是這一種政策。英文會寫成 <span class="t" lang="en">export-oriented growth</span>（投影片）或 <span class="t" lang="en">export promotion</span>（練習題）。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Instead of import substitution, several countries in East Asia adopted trade policies that promoted exports in targeted industries.<span lang="zh-Hant">東亞有幾個國家不用進口替代，改採在特定產業推動出口的貿易政策。</span></blockquote>
+    </div>
+
+    <div class="cmp wide rv">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col"><span class="sr">比較項目</span></th>
+            <th scope="col"><span lang="en">Import substitution</span>進口替代</th>
+            <th scope="col"><span lang="en">Export-oriented growth</span>出口導向</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">做法</th><td>限制和國產品競爭的進口<br><span class="t" lang="en">limiting competing imports</span></td><td>在特定產業推動出口<br><span class="t" lang="en">promoted exports in targeted industries</span></td></tr>
+          <tr><th scope="row">產品賣給誰</th><td>國內市場</td><td>世界市場</td></tr>
+          <tr><th scope="row">對出口</th><td>抑制<br><span class="t" lang="en">discouraging exports</span></td><td>鼓勵</td></tr>
+          <tr><th scope="row">投影片的例子</th><td>1950、60 年代的拉丁美洲</td><td>日本、台灣、南韓等東亞經濟體</td></tr>
+          <tr><th scope="row">哪一關</th><td>這一關、第 24 關</td><td>第 25 關</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>老師在這一章的大綱上，在進口替代工業化旁邊寫了「TW 有兩次」，提醒你台灣自己也實行過進口替代。</p>
+
+    <h3 id="b3"><i>B3</i>哪些才是進口替代的工具</h3>
+    <p>老師的練習題 Ch11 第 7 題直接問：進口替代用什麼工具。判斷的原則只有一個：<mark>它擋的是進來的東西，保護的是還拚不過進口品的產業</mark>。</p>
+
+    <div class="quick" data-right="a">
+      <p class="quick__label">先猜猜看</p>
+      <p class="quick__q">下面哪一個是進口替代的做法？</p>
+      <div class="quick__opts"><button type="button" data-k="a">對進口的汽車課高關稅</button><button type="button" data-k="b">限制本國的稻米出口</button><button type="button" data-k="c">補貼已經很會出口的產業</button></div>
+      <p class="quick__why" hidden>進口替代限制的是進口。限制出口是另一種政策；已經很會出口的產業本來就有比較利益，不是進口替代要扶植的對象。</p>
+    </div>
+
+    <p>第 7 題的五個選項可以這樣看：</p>
+    <ul class="dots">
+      <li><span class="t" lang="en">tariffs that discourage goods from entering a country</span>：擋的是進來的東西，這就是正解。</li>
+      <li><span class="t" lang="en">quotas applied to goods that are shipped abroad</span>：<span class="t" lang="en">shipped abroad</span> 是運出國，這是出口配額。進口配額才是進口替代的工具，看到 <span class="t" lang="en">quotas</span> 先看清楚貨往哪個方向走。</li>
+      <li><span class="t" lang="en">production subsidies</span> 或 <span class="t" lang="en">tax breaks granted to industries with comparative advantage</span>：對象錯了。已經有比較利益的產業不需要靠擋進口來扶植。</li>
+      <li><span class="t" lang="en">production facilities provided by industrialized countries</span>：進口替代是本國政府的貿易政策，不是外國送設備。</li>
+    </ul>
+  </section>
+
+  <!-- ═════════ C ═════════ -->
+  <section class="part" id="part-c" data-label="C 題目怎麼變">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">C</span>
+      <p class="eyebrow">題目會怎麼變</p>
+      <h2><span class="nb">方向換一個詞，</span><span class="nb">對象換一個詞</span></h2>
+    </header>
+    <p>這一題的句子最後只有兩個地方可以動：效果的方向（<span class="t" lang="en">discouraging</span> 或 <span class="t" lang="en">encouraging</span>），和被影響的東西。先自己換換看，每一種組合都會告訴你對不對、為什麼。</p>
+
+    <figure class="fig wide rv morph" id="fig5">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>5</b></span>
+        <div><h4>題目變形器</h4><p>換掉句子裡的兩個詞</p></div>
+      </header>
+      <p class="morph__sent" lang="en">Import-substituting policies have an effect of <b data-out="dir">discouraging</b> <b data-out="obj">exports</b>.</p>
+      <div class="morph__rows">
+        <div class="morph__row">
+          <span>方向</span>
+          <div class="seg" role="group" aria-label="效果的方向" data-slot="dir">
+            <button type="button" data-v="discouraging" aria-pressed="true" lang="en">discouraging</button>
+            <button type="button" data-v="encouraging" aria-pressed="false" lang="en">encouraging</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>影響什麼</span>
+          <div class="seg" role="group" aria-label="被影響的東西" data-slot="obj">
+            <button type="button" data-v="exports" aria-pressed="true" lang="en">exports</button>
+            <button type="button" data-v="competing imports" aria-pressed="false" lang="en">competing imports</button>
+            <button type="button" data-v="domestic manufacturing" aria-pressed="false" lang="en">domestic manufacturing</button>
+            <button type="button" data-v="an efficient use of resources" aria-pressed="false" lang="en">an efficient use of resources</button>
+          </div>
+        </div>
+      </div>
+      <div class="verdict is-true" aria-live="polite">
+        <span class="verdict__mark" aria-hidden="true">
+          <svg class="i-yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19.5 7"/></svg>
+          <svg class="i-no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6.5 6.5 17.5 17.5M17.5 6.5 6.5 17.5"/></svg>
+        </span>
+        <h5></h5><p></p>
+      </div>
+    </figure>
+
+    <div class="ways wide">
+      <article class="way rv">
+        <p class="way__no">換法 1</p>
+        <h4>換方向</h4>
+        <p>把 <span class="t" lang="en">discouraging</span> 換成 <span class="t" lang="en">encouraging</span>。進口替代對出口永遠是 <span class="t" lang="en">discouraging</span>，看到 <span class="t" lang="en">encouraging exports</span> 可以直接刪掉。</p>
+        <p class="src">圈題的選項 A、B</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 2</p>
+        <h4>換問題：問工具</h4>
+        <p>不問效果，改問政策用什麼工具。答案要是擋進口的東西，例如 <span class="t" lang="en">tariffs</span>。看到 <span class="t" lang="en">shipped abroad</span> 或 <span class="t" lang="en">industries with comparative advantage</span> 就不對。</p>
+        <p class="src">老師練習題 Ch11 第 7 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 3</p>
+        <h4>換說法</h4>
+        <p>題目不寫 <span class="t" lang="en">general equilibrium</span>，直接描述過程：保護進口替代的產業，會把資源從出口部門拉走。看到這種描述，要認得它講的就是一般均衡的結論。</p>
+        <p class="src">自編變化題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 4</p>
+        <h4>換問題：問定義</h4>
+        <p>問誰採用、什麼時候、怎麼做。三個關鍵字：<span class="t" lang="en">low- and middle-income countries</span>、<span class="t" lang="en">before the 1980s</span>、<span class="t" lang="en">limiting competing imports</span>。</p>
+        <p class="src">自編變化題</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ D ═════════ -->
+  <section class="part" id="part-d" data-label="D 一頁整理">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">D</span>
+      <p class="eyebrow">一頁整理</p>
+      <h2>考前只看這一頁</h2>
+    </header>
+
+    <div class="sheet rv">
+      <ol>
+        <li><span class="t" lang="en">Import-substituting industrialization</span>：1980 年代以前，許多 <span class="t" lang="en">low- and middle-income countries</span> 用關稅和進口配額 <span class="t" lang="en">limiting competing imports</span>，扶植國內的製造業。理由是幼稚產業論。</li>
+        <li><span class="t" lang="en">General equilibrium</span> 是把整個經濟一起看。資源有限，受保護的產業多用，出口產業就少用，所以進口替代的效果是 <span class="t" lang="en">discouraging exports</span>。</li>
+        <li>出口受傷的兩個管道：資源被搶走；進口的原料和零件（<span class="t" lang="en">imported inputs</span>）被課稅，成本上升。</li>
+        <li>圈題的錯誤選項：<span class="t" lang="en">encouraging exports</span> 方向反了；<span class="t" lang="en">efficient use of resources</span> 其實是 <span class="t" lang="en">wasteful</span>；<span class="t" lang="en">large tariff revenues</span> 和一般均衡無關；<span class="t" lang="en">competitive manufacturing sectors</span> 只是期望。</li>
+        <li>相反的做法是東亞的出口導向：<span class="t" lang="en">promoted exports in targeted industries</span>（第 25 關）。</li>
+      </ol>
+    </div>
+
+    <p class="subhead wide">名詞解釋可以這樣寫</p>
+    <div class="terms wide">
+      <article class="term rv">
+        <h4 lang="en">Import-substituting industrialization</h4>
+        <p class="term__zh">進口替代工業化</p>
+        <p>1980 年代以前，許多低所得和中所得國家採用的貿易政策：用關稅、進口配額限制和國產品競爭的進口品，讓國內的製造業發展起來。主要的理由是幼稚產業論。</p>
+        <p class="en" lang="en">A trade policy adopted by many low- and middle-income countries before the 1980s that aimed to encourage domestic industries by limiting competing imports.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">General equilibrium analysis</h4>
+        <p class="term__zh">一般均衡分析</p>
+        <p>把經濟裡所有的市場放在一起看，考慮它們互相的影響。用它來看進口替代，會發現保護把資源從出口部門拉走，所以抑制了出口。</p>
+        <p class="en" lang="en">An analysis that looks at all markets in the economy together. It shows that protecting import-substituting industries draws resources away from export sectors and so discourages exports.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Partial equilibrium analysis</h4>
+        <p class="term__zh">局部均衡分析</p>
+        <p>只看一個市場，假設其他市場不受影響。Ch9 的供需圖都是這一種。它看得到關稅讓國內產量增加，看不到出口部門付出的代價。</p>
+        <p class="en" lang="en">An analysis that looks at a single market and ignores the effects on the rest of the economy.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Developing countries</h4>
+        <p class="term__zh">開發中國家</p>
+        <p>沒有精確的定義，是許多低所得和中所得國家的統稱。老師在投影片上另外寫了 less-developed countries。</p>
+        <p class="en" lang="en">A name given to many low- and middle-income countries; the term does not have a precise definition.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ E ═════════ -->
+  <section class="part" id="part-e" data-label="E 做題">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">E</span>
+      <p class="eyebrow">做題</p>
+      <h2><span class="nb">換你了：</span><span class="nb">1 題圈題，</span><span class="nb">4 題變化題</span></h2>
+    </header>
+
+    <div class="gate" id="gate">
+      <h3>都讀完了嗎</h3>
+      <p><span class="nb">題目是考卷上的英文原文，</span><span class="nb">可以隨時打開中文對照。</span><span class="nb">每答一題，會逐一解釋每個選項。</span></p>
+      <div class="gate__list">
+        <span class="src src--circled">老師圈題 1 題</span>
+        <span class="src">老師練習題 1 題</span>
+        <span class="src">自編變化題 3 題</span>
+      </div>
+      <button class="btn" id="gate-btn" type="button">開始做題<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+
+    <div class="quiz" id="quiz" hidden></div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  內容依據 Krugman, Obstfeld and Melitz《International Economics: Theory and Policy》第 12 版第 11 章，以及老師的上課投影片與練習題。
+</footer>
+
+<script src="js/stops.js"></script>
+<script src="js/site.js"></script>
+<script src="js/figs.js"></script>
+<script src="js/l23.js"></script>
+</body>
+</html>

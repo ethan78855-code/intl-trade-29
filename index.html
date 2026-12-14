@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>國貿通關｜老師圈的 29 題，一題一關</title>
+<meta name="description" content="國際貿易期末（Krugman Ch7–12）：老師圈的 29 題各做成一關，先把觀念教懂，再做題。附 2025 期末考整份解析和英文名詞總表。">
+<meta name="theme-color" content="#0E1F33">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('gm29.theme'); } catch (e) {}
+  if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t;
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Big+Shoulders+Stencil+Display:wght@900&family=LXGW+WenKai+TC&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/home.css">
+</head>
+<body data-page="home">
+
+<div class="bar">
+  <a class="bar__brand" href="index.html" aria-current="page"><span class="bar__glyph" aria-hidden="true"></span>國貿通關</a>
+  <nav class="bar__links" aria-label="其他頁面">
+    <a href="exam2025.html">2025 期末考</a>
+    <a href="terms.html">名詞總表</a>
+  </nav>
+  <button class="bar__theme" id="theme-btn" type="button" aria-label="切換深色或淺色">
+    <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>
+    <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg>
+  </button>
+  <span class="bar__read" aria-hidden="true"></span>
+</div>
+
+<main class="home">
+
+  <header class="home-hero">
+    <div>
+      <p class="home-eyebrow"><span lang="en">INTERNATIONAL TRADE · FINAL</span>國際貿易期末・Krugman Ch7–12</p>
+      <h1>老師圈的 <b>29</b> 題，<br>一題一關。</h1>
+      <p class="home-lead">每一關只講一題。先把這一題要用的觀念從頭教到懂，再看題目會怎麼變，最後才做題。全部答對，這個貨櫃就放行。</p>
+      <div class="home-go">
+        <a class="btn" id="go-btn" href="01.html"><span id="go-label">從第 1 關開始</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <p class="home-count"><span>已放行</span><b id="n-cleared">0</b><i>/ 29</i></p>
+      </div>
+    </div>
+    <nav class="yard" aria-label="29 關一覽，點貨櫃直接進那一關">
+      <div class="yard__stack" data-ch="7"><a class="yard__box" href="01.html" data-stop="01" aria-label="第 1 關：做越多，越便宜"><span>01</span></a><a class="yard__box" href="02.html" data-stop="02" aria-label="第 2 關：很多小廠，也能便宜"><span>02</span></a><a class="yard__box" href="03.html" data-stop="03" aria-label="第 3 關：聚在一起，好處有三個"><span>03</span></a><a class="yard__box" href="04.html" data-stop="04" aria-label="第 4 關：貿易不一定兩邊都賺"><span>04</span></a><a class="yard__box" href="05.html" data-stop="05" aria-label="第 5 關：越做越熟，越熟越便宜"><span>05</span></a></div>
+      <div class="yard__stack" data-ch="8"><a class="yard__box" href="06.html" data-stop="06" aria-label="第 6 關：照邊際成本賣，一定賠錢"><span>06</span></a><a class="yard__box" href="07.html" data-stop="07" aria-label="第 7 關：市場變大，又多又便宜"><span>07</span></a><a class="yard__box" href="08.html" data-stop="08" aria-label="第 8 關：你賣我車，我也賣你車"><span>08</span></a><a class="yard__box" href="09.html" data-stop="09" aria-label="第 9 關：能賺錢，不一定出口"><span>09</span></a><a class="yard__box" href="10.html" data-stop="10" aria-label="第 10 關：把生產切一段出去"><span>10</span></a></div>
+      <div class="yard__stack" data-ch="9"><a class="yard__box" href="11.html" data-stop="11" aria-label="第 11 關：小國課關稅，自己全吞"><span>11</span></a><a class="yard__box" href="12.html" data-stop="12" aria-label="第 12 關：大國課關稅，可能會賺"><span>12</span></a><a class="yard__box" href="13.html" data-stop="13" aria-label="第 13 關：零件也課稅，保護就縮水"><span>13</span></a><a class="yard__box" href="14.html" data-stop="14" aria-label="第 14 關：補貼出口，全國倒貼"><span>14</span></a><a class="yard__box" href="15.html" data-stop="15" aria-label="第 15 關：自願少賣，好處送給外國"><span>15</span></a></div>
+      <div class="yard__stack" data-ch="10"><a class="yard__box" href="16.html" data-stop="16" aria-label="第 16 關：拿掉關稅，損失就消失"><span>16</span></a><a class="yard__box" href="17.html" data-stop="17" aria-label="第 17 關：關稅不高不低，福利最大"><span>17</span></a><a class="yard__box" href="18.html" data-stop="18" aria-label="第 18 關：市場壞了，關稅只是次佳"><span>18</span></a><a class="yard__box" href="19.html" data-stop="19" aria-label="第 19 關：受害的人多，卻沒人出聲"><span>19</span></a><a class="yard__box" href="20.html" data-stop="20" aria-label="第 20 關：都知道該開放，卻都保護"><span>20</span></a></div>
+      <div class="yard__stack" data-ch="11"><a class="yard__box" href="21.html" data-stop="21" aria-label="第 21 關：現在不會，以後可能很強"><span>21</span></a><a class="yard__box" href="22.html" data-stop="22" aria-label="第 22 關：要保護，先找出市場失靈"><span>22</span></a><a class="yard__box" href="23.html" data-stop="23" aria-label="第 23 關：擋住進口，出口也受傷"><span>23</span></a><a class="yard__box" href="24.html" data-stop="24" aria-label="第 24 關：保護了很久，卻沒長大"><span>24</span></a><a class="yard__box" href="25.html" data-stop="25" aria-label="第 25 關：一起發生，不等於因果"><span>25</span></a></div>
+      <div class="yard__stack" data-ch="12"><a class="yard__box" href="26.html" data-stop="26" aria-label="第 26 關：知識被白用，社會卻賺到"><span>26</span></a><a class="yard__box" href="27.html" data-stop="27" aria-label="第 27 關：補貼一點點，嚇退對手"><span>27</span></a><a class="yard__box" href="28.html" data-stop="28" aria-label="第 28 關：貿易之後，誰的薪水受傷"><span>28</span></a><a class="yard__box" href="29.html" data-stop="29" aria-label="第 29 關：勞動標準，也可能是保護"><span>29</span></a></div>
+      <span class="yard__ground" aria-hidden="true"></span>
+      <a class="yard__ch" href="#ch7" data-ch="7" aria-label="跳到第 7 章">CH7</a>
+      <a class="yard__ch" href="#ch8" data-ch="8" aria-label="跳到第 8 章">CH8</a>
+      <a class="yard__ch" href="#ch9" data-ch="9" aria-label="跳到第 9 章">CH9</a>
+      <a class="yard__ch" href="#ch10" data-ch="10" aria-label="跳到第 10 章">CH10</a>
+      <a class="yard__ch" href="#ch11" data-ch="11" aria-label="跳到第 11 章">CH11</a>
+      <a class="yard__ch" href="#ch12" data-ch="12" aria-label="跳到第 12 章">CH12</a>
+      <p class="yard__key"><span><i class="k-done" aria-hidden="true"></i>已放行</span><span><i class="k-next" aria-hidden="true"></i>接下來這一關</span></p>
+    </nav>
+  </header>
+
+  <section class="walk" aria-labelledby="walk-h">
+    <h2 class="home-label" id="walk-h">每一關都照這個順序走</h2>
+    <ol>
+      <li><b>A</b><h3>這題需要的知識</h3><p>答這一題要懂的觀念，從零講起。</p></li>
+      <li><b>B</b><h3>周圍的相關知識</h3><p>同一個主題裡，常跟著一起考的內容。</p></li>
+      <li><b>C</b><h3>題目會怎麼變</h3><p>換一個字、換一個問法，答案怎麼跟著變。</p></li>
+      <li><b>D</b><h3>一頁整理</h3><p>重點和英文名詞收成一頁，考前回來看這裡。</p></li>
+      <li><b>E</b><h3>做題</h3><p>圈題原題加上變化題。全部答對，貨櫃才放行。</p></li>
+    </ol>
+  </section>
+
+  <div class="bays">
+    <h2 class="home-label">29 個貨櫃，照章排好</h2>
+    <section class="bay" data-ch="7" id="ch7" aria-labelledby="ch7-h">
+      <header class="bay__head">
+        <span class="bay__code" aria-hidden="true">CH07</span>
+        <h3 class="bay__title" id="ch7-h">外部規模經濟</h3>
+        <p lang="en">External Economies of Scale and the International Location of Production</p>
+        <span class="bay__count"><b>0</b>/ 5 放行</span>
+      </header>
+      <ol class="bay__list">
+        <li><a class="box" href="01.html" data-stop="01">
+          <span class="box__no" aria-hidden="true">01</span>
+          <span class="box__code">CH07·Q01</span>
+          <span class="box__t"><span>做越多，</span><span>越便宜</span></span>
+          <span class="box__topic">規模經濟</span>
+          <span class="box__foot"><span>12 分鐘・5 題</span><span class="box__state"></span></span>
+        </a></li>
+        <li><a class="box" href="02.html" data-stop="02">
+          <span class="box__no" aria-hidden="true">02</span>
+          <span class="box__code">CH07·Q05</span>
+          <span class="box__t"><span>很多小廠，</span><span>也能便宜</span></span>
+          <span class="box__topic">外部規模經濟與完全競爭</span>
+          <span class="box__foot"><span>15 分鐘・5 題</span><span class="box__state"></span></span>
+        </a></li>
+        <li><a class="box" href="03.html" data-stop="03">
+          <span class="box__no" aria-hidden="true">03</span>
+          <span class="box__code">CH07·Q14</span>
+          <span class="box__t"><span>聚在一起，</span><span>好處有三個</span></span>
+          <span class="box__topic">產業聚集的三個來源</span>
+          <span class="box__foot"><span>12 分鐘・5 題</span><span class="box__state"></span></span>
+        </a></li>
+        <li><a class="box" href="04.html" data-stop="04">
+          <span class="box__no" aria-hidden="true">04</span>
+          <span class="box__code">CH07·Q09</span>
+          <span class="box__t"><span>貿易不一定</span><span>兩邊都賺</span></span>
+          <span class="box__topic">外部規模經濟下的貿易與福利</span>
+          <span class="box__foot"><span>14 分鐘・5 題</span><span class="box__state"></span></span>
+        </a></li>
+        <li><a class="box" href="05.html" data-stop="05">
+          <span class="box__no" aria-hidden="true">05</span>
+          <span class="box__code">CH07·Q10<em>2025 考過</em></span>
+          <span class="box__t"><span>越做越熟，</span><span>越熟越便宜</span></span>
+          <span class="box__topic">學習曲線</span>
+          <span class="box__foot"><span>12 分鐘・5 題</span><span class="box__state"></span></span>
+        </a></li>
+      </ol>
+    </section>
+
+    <section class="bay" data-ch="8" id="ch8" aria-labelledby="ch8-h">
+      <header class="bay__head">
+        <span class="bay__code" aria-hidden="true">CH08</span>
+        <h3 class="bay__title" id="ch8-h">全球經濟中的廠商</h3>
+        <p lang="en">Firms in the Global Economy: Export Decisions, Outsourcing, and Multinational Enterprises</p>
+        <span class="bay__count"><b>0</b>/ 5 放行</span>
+      </header>
+      <ol class="bay__list">
+        <li><a class="box" href="06.html" data-stop="06">
+          <span class="box__no" aria-hidden="true">06</span>
+          <span class="box__code">CH08·Q01</span>
+          <span class="box__t"><span>照邊際成本賣，</span><span>一定賠錢</span></span>
+          <span class="box__topic">規模經濟下的定價</span>
+          <span class="box__foot"><span>16 分鐘・5 題</span><span class="box__state"></span></span>
+        </a></li>
+        <li><a class="box" href="07.html" data-stop="07">
+          <span class="box__no" aria-hidden="true">07</span>
+          <span class="box__code">CH08·Q04</span>
+          <span class="box__t"><span>市場變大，</span><span>又多又便宜</span></span>
+          <span class="box__topic">壟斷性競爭與市場規模</span>
+          <span class="box__foot"><span>13 分鐘・5 題</span><span class="box__state"></span></span>
+        </a></li>
+        <li><a class="box" href="08.html" data-stop="08">
+          <span class="box__no" aria-hidden="true">08</span>
+          <span class="box__code">CH08·Q06</span>
+          <span class="box__t"><span>你賣我車，</span><span>我也賣你車</span></span>
+          <span class="box__topic">產業內貿易</span>
+          <span class="box__foot"><span>14 分鐘・5 題</span><span class="box__state"></span></span>
+        </a></li>
+        <li><a class="box" href="09.html" data-stop="09">
+          <span class="box__no" aria-hidden="true">09</span>
+          <span class="box__code">CH08·Q10</span>
+          <span class="box__t"><span>能賺錢，</span><span>不一定出口</span></span>
+          <span class="box__topic">貿易成本與出口決策</span>
+          <span class="box__foot"><span>13 分鐘・5 題</span><span class="box__state"></span></span>
+        </a></li>
+        <li><a class="box" href="10.html" data-stop="10">
+          <span class="box__no" aria-hidden="true">10</span>
+          <span class="box__code">CH08·Q14</span>
+          <span class="box__t"><span>把生產</span><span>切一段出去</span></span>
+          <span class="box__topic">垂直與水平對外直接投資</span>
+          <span class="box__foot"><span>13 分鐘・5 題</span><span class="box__state"></span></span>
+        </a></li>
+      </ol>
+    </section>
+
+    <section class="bay" data-ch="9" id="ch9" aria-labelledby="ch9-h">
+      <header class="bay__head">
+        <span class="bay__code" aria-hidden="true">CH09</span>
+        <h3 class="bay__title" id="ch9-h">貿易政策的工具</h3>
+        <p lang="en">The Instruments of Trade Policy</p>
+        <span class="bay__count"><b>0</b>/ 5 放行</span>
+      </header>
+      <ol class="bay__list">
+        <li><a class="box" href="11.html" data-stop="11">
+          <span class="box__no" aria-hidden="true">11</span>
+          <span class="box__code">CH09·Q07<em>2025 考過</em></span>
+          <span class="box__t"><span>小國課關稅，</span><span>自己全吞</span></span>
+          <span class="box__topic">小國的關稅</span>
+          <span class="box__foot"><span>14 分鐘・6 題</span><span class="box__state"></span></span>
+        </a></li>
+        <li><a class="box" href="12.html" data-stop="12">
+          <span class="box__no" aria-hidden="true">12</span>
+          <span class="box__code">CH09·Q10</span>
+          <span class="box__t"><span>大國課關稅，</span><span>可能會賺</span></span>
+          <span class="box__topic">大國關稅的福利</span>
+          <span class="box__foot"><span>14 分鐘・5 題</span><span class="box__state"></span></span>
+        </a></li>
+        <li><a class="box" href="13.html" data-stop="13">
+          <span class="box__no" aria-hidden="true">13</span>
+          <span class="box__code">CH09·Q09</span>
+          <span class="box__t"><span>零件也課稅，</span><span>保護就縮水</span></span>
+          <span class="box__topic">有效保護率</span>
+          <span class="box__foot"><span>15 分鐘・5 題</span><span class="box__state"></span></span>
+        </a></li>
+        <li><a class="box" href="14.html" data-stop="14">
+          <span class="box__no" aria-hidden="true">14</span>
+          <span class="box__code">CH09·Q12</span>
+          <span class="box__t"><span>補貼出口，</span><span>全國倒貼</span></span>
+          <span class="box__topic">出口補貼</span>
+          <span class="box__foot"><span>14 分鐘・5 題</span><span class="box__state"></span></span>
+        </a></li>
+        <li><a class="box" href="15.html" data-stop="15">
+          <span class="box__no" aria-hidden="true">15</span>
+          <span class="box__code">CH09·Q14</span>
+          <span class="box__t"><span>自願少賣，</span><span>好處送給外國</span></span>
+          <span class="box__topic">自願出口設限</span>
+          <span class="box__foot"><span>13 分鐘・5 題</span><span class="box__state"></span></span>
+        </a></li>
+      </ol>
+    </section>
+
+    <section class="bay" data-ch="10" id="ch10" aria-labelledby="ch10-h">
+      <header class="bay__head">
+        <span class="bay__code" aria-hidden="true">CH10</span>
+        <h3 class="bay__title" id="ch10-h">貿易政策的政治經濟</h3>
+        <p lang="en">The Political Economy of Trade Policy</p>
+        <span class="bay__count"><b>0</b>/ 5 放行</span>
+      </header>
+      <ol class="bay__list">
+        <li><a class="box" href="16.html" data-stop="16">
+          <span class="box__no" aria-hidden="true">16</span>
+          <span class="box__code">CH10·Q01</span>
+          <span class="box__t"><span>拿掉關稅，</span><span>損失就消失</span></span>
+          <span class="box__topic">自由貿易的效率論點</span>
+          <span class="box__foot"><span>15 分鐘・6 題</span><span class="box__state"></span></span>
+        </a></li>
+        <li><a class="box" href="17.html" data-stop="17">
+          <span class="box__no" aria-hidden="true">17</span>
+          <span class="box__code">CH10·Q06</span>
+          <span class="box__t"><span>關稅不高不低，</span><span>福利最大</span></span>
+          <span class="box__topic">最適關稅</span>
+          <span class="box__foot"><span>14 分鐘・5 題</span><span class="box__state"></span></span>
+        </a></li>
+        <li><a class="box" href="18.html" data-stop="18">
+          <span class="box__no" aria-hidden="true">18</span>
+          <span class="box__code">CH10·Q08</span>
+          <span class="box__t"><span>市場壞了，</span><span>關稅只是次佳</span></span>
+          <span class="box__topic">國內市場失靈與次佳理論</span>
+          <span class="box__foot"><span>15 分鐘・5 題</span><span class="box__state"></span></span>
+        </a></li>
+        <li><a class="box" href="19.html" data-stop="19">
+          <span class="box__no" aria-hidden="true">19</span>
+          <span class="box__code">CH10·Q10<em>2025 考過</em></span>
+          <span class="box__t"><span>受害的人多，</span><span>卻沒人出聲</span></span>
+          <span class="box__topic">集體行動問題</span>
+          <span class="box__foot"><span>12 分鐘・5 題</span><span class="box__state"></span></span>
+        </a></li>
+        <li><a class="box" href="20.html" data-stop="20">
+          <span class="box__no" aria-hidden="true">20</span>
+          <span class="box__code">CH10·Q15</span>
+          <span class="box__t"><span>都知道該開放，</span><span>卻都保護</span></span>
+          <span class="box__topic">囚犯困境與貿易談判</span>
+          <span class="box__foot"><span>14 分鐘・6 題</span><span class="box__state"></span></span>
+        </a></li>
+      </ol>
+    </section>
+
+    <section class="bay" data-ch="11" id="ch11" aria-labelledby="ch11-h">
+      <header class="bay__head">
+        <span class="bay__code" aria-hidden="true">CH11</span>
+        <h3 class="bay__title" id="ch11-h">開發中國家的貿易政策</h3>
+        <p lang="en">Trade Policy in Developing Countries</p>
+        <span class="bay__count"><b>0</b>/ 5 放行</span>
+      </header>
+      <ol class="bay__list">
+        <li><a class="box" href="21.html" data-stop="21">
+          <span class="box__no" aria-hidden="true">21</span>
+          <span class="box__code">CH11·Q03</span>
+          <span class="box__t"><span>現在不會，</span><span>以後可能很強</span></span>
+          <span class="box__topic">幼稚產業論</span>
+          <span class="box__foot"><span>12 分鐘・5 題</span><span class="box__state"></span></span>
+        </a></li>
+        <li><a class="box" href="22.html" data-stop="22">
+          <span class="box__no" aria-hidden="true">22</span>
+          <span class="box__code">CH11·Q04</span>
+          <span class="box__t"><span>要保護，</span><span>先找出市場失靈</span></span>
+          <span class="box__topic">幼稚產業保護的條件</span>
+          <span class="box__foot"><span>13 分鐘・5 題</span><span class="box__state"></span></span>
+        </a></li>
+        <li><a class="box" href="23.html" data-stop="23">
+          <span class="box__no" aria-hidden="true">23</span>
+          <span class="box__code">CH11·Q06</span>
+          <span class="box__t"><span>擋住進口，</span><span>出口也受傷</span></span>
+          <span class="box__topic">進口替代工業化</span>
+          <span class="box__foot"><span>13 分鐘・5 題</span><span class="box__state"></span></span>
+        </a></li>
+        <li><a class="box" href="24.html" data-stop="24">
+          <span class="box__no" aria-hidden="true">24</span>
+          <span class="box__code">CH11·Q08</span>
+          <span class="box__t"><span>保護了很久，</span><span>卻沒長大</span></span>
+          <span class="box__topic">進口替代的結果</span>
+          <span class="box__foot"><span>13 分鐘・5 題</span><span class="box__state"></span></span>
+        </a></li>
+        <li><a class="box" href="25.html" data-stop="25">
+          <span class="box__no" aria-hidden="true">25</span>
+          <span class="box__code">CH11·Q09</span>
+          <span class="box__t"><span>一起發生，</span><span>不等於因果</span></span>
+          <span class="box__topic">東亞奇蹟與出口導向</span>
+          <span class="box__foot"><span>12 分鐘・5 題</span><span class="box__state"></span></span>
+        </a></li>
+      </ol>
+    </section>
+
+    <section class="bay" data-ch="12" id="ch12" aria-labelledby="ch12-h">
+      <header class="bay__head">
+        <span class="bay__code" aria-hidden="true">CH12</span>
+        <h3 class="bay__title" id="ch12-h">貿易政策的爭議</h3>
+        <p lang="en">Controversies in Trade Policy</p>
+        <span class="bay__count"><b>0</b>/ 4 放行</span>
+      </header>
+      <ol class="bay__list">
+        <li><a class="box" href="26.html" data-stop="26">
+          <span class="box__no" aria-hidden="true">26</span>
+          <span class="box__code">CH12·Q04</span>
+          <span class="box__t"><span>知識被白用，</span><span>社會卻賺到</span></span>
+          <span class="box__topic">技術外溢與外部性</span>
+          <span class="box__foot"><span>13 分鐘・5 題</span><span class="box__state"></span></span>
+        </a></li>
+        <li><a class="box" href="27.html" data-stop="27">
+          <span class="box__no" aria-hidden="true">27</span>
+          <span class="box__code">CH12·Q02</span>
+          <span class="box__t"><span>補貼一點點，</span><span>嚇退對手</span></span>
+          <span class="box__topic">策略性貿易政策</span>
+          <span class="box__foot"><span>13 分鐘・5 題</span><span class="box__state"></span></span>
+        </a></li>
+        <li><a class="box" href="28.html" data-stop="28">
+          <span class="box__no" aria-hidden="true">28</span>
+          <span class="box__code">CH12·Q08</span>
+          <span class="box__t"><span>貿易之後，</span><span>誰的薪水受傷</span></span>
+          <span class="box__topic">全球化與低技術勞工</span>
+          <span class="box__foot"><span>14 分鐘・5 題</span><span class="box__state"></span></span>
+        </a></li>
+        <li><a class="box" href="29.html" data-stop="29">
+          <span class="box__no" aria-hidden="true">29</span>
+          <span class="box__code">CH12·Q10</span>
+          <span class="box__t"><span>勞動標準，</span><span>也可能是保護</span></span>
+          <span class="box__topic">貿易與勞動標準</span>
+          <span class="box__foot"><span>14 分鐘・5 題</span><span class="box__state"></span></span>
+        </a></li>
+      </ol>
+    </section>
+  </div>
+
+  <section class="after" aria-labelledby="after-h">
+    <h2 class="home-label" id="after-h">走完 29 關之後</h2>
+    <div class="after__grid">
+      <a class="after__card after__card--exam" href="exam2025.html">
+        <span class="after__k" lang="en">FINAL·2025</span>
+        <h3>2025 期末考，整份走一遍</h3>
+        <p>20 題選擇、5 個名詞解釋、2 題畫圖，全英文。每一題都有解析，並連回教這個觀念的那一關。</p>
+        <span class="after__go">打開 2025 期末考<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="after__done" id="exam-done" hidden>選擇題全對</span>
+      </a>
+      <a class="after__card" href="terms.html">
+        <span class="after__k" lang="en">KEY TERMS</span>
+        <h3>英文名詞總表</h3>
+        <p>29 關出現過的 124 個英文名詞，每個都有中文和一句可以寫在考卷上的英文定義，可以搜尋。</p>
+        <span class="after__go">打開名詞總表<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+    </div>
+  </section>
+
+  <footer class="home-foot">
+    <p class="foot">內容依據 Krugman, Obstfeld and Melitz《International Economics: Theory and Policy》第 12 版第 7 到 12 章，以及老師的上課投影片、練習題和 2025 期末考。題目的答案是自己解出來的，不是老師公布的版本；和老師講的不一樣的時候，以老師為準。</p>
+    <div class="reset" id="reset" hidden>
+      <span id="reset-note">通關紀錄只存在這台裝置的瀏覽器裡。</span>
+      <button type="button" id="reset-ask">清除通關紀錄</button>
+      <button type="button" id="reset-yes" class="is-danger" hidden>確定清除</button>
+      <button type="button" id="reset-no" hidden>先不要</button>
+    </div>
+  </footer>
+
+</main>
+
+<script src="js/stops.js"></script>
+<script src="js/site.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

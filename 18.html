@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-ch="10">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 18 關｜國內市場失靈與次佳理論：市場壞了，關稅只是次佳｜國貿通關</title>
+<meta name="description" content="國貿期末 29 題，一題一關。第 18 關：老師圈題 Ch10 第 8 題，國內市場失靈論點與次佳理論。">
+<meta name="theme-color" content="#BE185D">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('gm29.theme'); } catch (e) {}
+  if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t;
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Big+Shoulders+Stencil+Display:wght@900&family=LXGW+WenKai+TC&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<style>
+/* 第 18 關專用 */
+.l18-types td { text-align: left; }
+.l18-types tbody th span { white-space: normal; }
+.l18-msb { transition: opacity .25s; }
+.l18-msb.is-off { opacity: .24; }
+.l18-side { display: grid; gap: 14px; align-content: start; }
+.l18-side .fig__note { margin-top: 0; }
+.l18-side .steps__list { margin-top: 0; }
+.legend i.l18-l-stop { border-top-color: var(--stop); }
+</style>
+</head>
+<body data-stop="18">
+
+<div class="bar">
+  <a class="bar__brand" href="index.html"><span class="bar__glyph" aria-hidden="true"></span>國貿通關</a>
+  <div class="bar__where">
+    <span class="bar__stop">18 / 29</span>
+    <span class="bar__part" id="bar-part">國內市場失靈與次佳理論</span>
+  </div>
+  <button class="bar__theme" id="theme-btn" type="button" aria-label="切換深色或淺色">
+    <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>
+    <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg>
+  </button>
+  <span class="bar__read" aria-hidden="true"></span>
+</div>
+
+<div class="hero-wrap">
+  <header class="boxhero">
+    <div class="boxhero__rail" aria-hidden="true"></div>
+    <div class="boxhero__body">
+      <div class="boxhero__code" aria-hidden="true">CH10·Q08<small>18 / 29</small></div>
+      <div>
+        <p class="boxhero__chips"><span class="chip chip--solid">第 18 關</span><span class="chip chip--line">老師圈題 Ch10 第 8 題</span></p>
+        <h1 style="--h1n:6">市場壞了，<br>關稅只是次佳</h1>
+        <p class="boxhero__sub">國內市場失靈與次佳理論<span lang="en">Domestic market failure and the second best</span></p>
+        <dl class="plate">
+          <div><dt>閱讀</dt><dd>15<small>分鐘</small></dd></div>
+          <div><dt>互動圖</dt><dd>5<small>張</small></dd></div>
+          <div><dt>題目</dt><dd>5<small>題</small></dd></div>
+        </dl>
+      </div>
+      <svg class="boxhero__curve" viewBox="0 0 440 290" role="img" aria-label="兩根長條比較整體福利增加多少：直接補貼生產是 first-best，福利增加 1；課關稅是 second-best，福利只增加 0.5，少掉的是消費扭曲。">
+        <path class="hc-axis" d="M40 14V236H430"/>
+        <text class="hc-cap" x="50" y="20">整體福利增加多少</text>
+        <path class="hc-dash" d="M214 86H400"/>
+        <g class="hc-pt">
+          <rect class="hc-box--hot" x="72" y="86" width="140" height="150" rx="3"/>
+          <text class="hc-num hc-ink" x="142" y="158" text-anchor="middle">+1</text>
+          <text class="hc-cap hc-ink" x="142" y="186" text-anchor="middle">沒有消費扭曲</text>
+        </g>
+        <g class="hc-pt">
+          <rect class="hc-box" x="260" y="161" width="140" height="75" rx="3"/>
+          <text class="hc-num" x="330" y="210" text-anchor="middle">+0.5</text>
+        </g>
+        <text class="hc-mid" x="142" y="72" text-anchor="middle">FIRST-BEST</text>
+        <text class="hc-mid" x="330" y="147" text-anchor="middle">SECOND-BEST</text>
+        <text class="hc-cap" x="330" y="112" text-anchor="middle">少掉的是消費扭曲</text>
+        <text class="hc-cap" x="142" y="262" text-anchor="middle">直接補貼生產</text>
+        <text class="hc-cap" x="330" y="262" text-anchor="middle">課關稅</text>
+      </svg>
+    </div>
+    <div class="boxhero__rail" aria-hidden="true"></div>
+  </header>
+</div>
+
+<nav class="route" aria-label="這一關的路線">
+  <ol>
+    <li><a href="#part-a" data-part="a"><b>A</b>需要的知識</a></li>
+    <li><a href="#part-b" data-part="b"><b>B</b>周圍的知識</a></li>
+    <li><a href="#part-c" data-part="c"><b>C</b>題目怎麼變</a></li>
+    <li><a href="#part-d" data-part="d"><b>D</b>一頁整理</a></li>
+    <li><a href="#part-e" data-part="e"><b>E</b>做題</a></li>
+  </ol>
+</nav>
+
+<main class="lesson">
+
+  <section class="intro">
+    <p class="lead">第 16 關的結論很乾脆：關稅會留下兩個三角形的損失，拿掉關稅，損失就消失。但那個算法有一個沒說出口的前提：國內的市場本來運作得好好的。如果某個市場<mark>本來就壞了</mark>，照著價格算出來的損失就不準，關稅甚至可能讓整體福利上升。</p>
+    <p>這是課本反對自由貿易的另一個理由，叫做國內市場失靈論點。老師圈的這一題只有一行，問它屬於哪一個更大的理論。答案很短，但背後有三件事要懂：市場哪裡壞了、關稅為什麼可能幫得上忙、為什麼它還是比不上直接把市場修好。先把下面的內容讀懂，最後再做題。</p>
+    <div class="takeaway">
+      <h2>讀完這一關，你會</h2>
+      <ul>
+        <li>認得出投影片列的六種 <span class="t" lang="en">market failure</span>，其中一種 2025 期末考考過</li>
+        <li>看懂課本 Figure 10-3：為什麼 <span class="t" lang="en">c &gt; a + b</span> 的時候，關稅會讓福利上升</li>
+        <li>分清楚 <span class="t" lang="en">first-best</span> 和 <span class="t" lang="en">second-best</span> 各指什麼，被對調也認得出來</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═════════ A ═════════ -->
+  <section class="part" id="part-a" data-label="A 需要的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">A</span>
+      <p class="eyebrow">這題需要的知識</p>
+      <h2><span class="nb">先看市場哪裡壞了，</span><span class="nb">再看關稅補到什麼</span></h2>
+    </header>
+
+    <h3 id="a1"><i>A1</i>市場失靈：價格不能照單全收</h3>
+    <p>前面幾關算關稅的損失，用的是同一套工具：消費者剩餘和生產者剩餘。這套工具完全相信市場價格。投影片說它假設 <span class="t" lang="en">markets function well</span>，也就是市場運作良好。</p>
+    <p>市場不一定運作良好。想像一家晶片廠多做了一批晶片。廠商賺到的是賣晶片的錢，但工程師在過程中練出來的技術，以後換到別家公司也用得上。這份好處落在整個社會，廠商收不到錢，晶片的價格裡也沒有它。</p>
+    <p>像這樣，<mark>市場照著價格運作，卻得不到對整個社會最好的結果</mark>，就叫<strong>市場失靈</strong>（<span class="t" lang="en">market failure</span>）。投影片列了六種：</p>
+
+    <div class="tbl wide rv l18-types">
+      <table>
+        <thead>
+          <tr><th scope="col">種類</th><th scope="col">投影片怎麼描述</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">勞動市場失靈<span lang="en">Labor market failure</span></th><td>工資不調整，勞工長期嚴重就業不足。</td></tr>
+          <tr><th scope="row">資本市場失靈<span lang="en">Capital market failure</span></th><td>價格不調整，廠房和設備等資本長期大量閒置。</td></tr>
+          <tr><th scope="row">制度環境失靈<span lang="en">Institutional environment failure</span></th><td>財產權沒有界定清楚，或沒有確實執行。</td></tr>
+          <tr><th scope="row">正的外部性<span lang="en">Positive externality</span></th><td>私人生產替社會帶來技術上的好處，廠商卻賺不到全部。</td></tr>
+          <tr><th scope="row">負的外部性<span lang="en">Negative externality</span></th><td>私人生產造成環境成本，廠商卻沒有全額負擔。</td></tr>
+          <tr class="is-hot"><th scope="row">資訊不對稱<span lang="en">Asymmetric information</span></th><td>賣方不清楚生產的成本，或買方不清楚消費能得到多少價值。</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>晶片廠的例子是第四種。老師在課本 Figure 10-3 那一頁投影片寫的例子，就是台積電的晶片代工和高端 COVID-19 疫苗。</p>
+    <p>最後一列標了黃色，因為 2025 期末考第 3 題把它的描述幾乎原封不動搬上考卷，問它叫什麼名字。下面六句是投影片的英文原句，替每一句選出它是哪一種，練到一看見描述就叫得出名字。</p>
+
+    <figure class="fig wide rv" id="fig1">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>1</b></span>
+        <div><h4><span class="nb">看到描述，</span><span class="nb">叫得出是哪一種市場失靈</span></h4><p>每一句按一個分類，按下去會立刻告訴你對不對</p></div>
+      </header>
+      <div id="f1-sorter"></div>
+      <figcaption>認的方法是抓名詞。看到 <span class="t" lang="en">workers</span> 想到勞動，看到 <span class="t" lang="en">property rights</span> 想到制度，看到 <span class="t" lang="en">not well informed</span> 想到資訊。</figcaption>
+    </figure>
+
+    <aside class="tag">
+      <p class="tag__label">白話說</p>
+      <p>價格是市場的儀表板。儀表準的時候，照著開就對了。儀表壞了還照著開，就會開到不該去的地方。</p>
+    </aside>
+
+    <h3 id="a2"><i>A2</i><span><span class="nb">多生產的好處，</span><span class="nb">生產者剩餘沒算到</span></span></h3>
+    <p>回到晶片廠。假設這個國家是小國，政府對進口晶片課關稅，國內價格上漲，國內廠商因此多生產。照第 16 關的算法，這只會帶來兩塊損失：多做的晶片比直接進口還貴，叫<strong>生產扭曲</strong>（<span class="t" lang="en">production distortion</span>）；價格變貴，有些本來值得買的人不買了，叫<strong>消費扭曲</strong>（<span class="t" lang="en">consumption distortion</span>）。</p>
+    <p>現在把市場失靈加進來。每多做一單位晶片，除了廠商自己賺到的，社會還多得到一份技術。「多生產一單位，社會額外得到的好處」叫做<strong>邊際社會利益</strong>（<span class="t" lang="en">marginal social benefit</span>）。<mark>這份好處不在廠商的帳上，所以生產者剩餘沒有把它算進去。</mark></p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">With a market failure, marginal social benefit is not accurately measured by the producer surplus of private firms, so that economic efficiency loss calculations are misleading.<span lang="zh-Hant">有市場失靈的時候，私人廠商的生產者剩餘沒辦法準確衡量邊際社會利益，所以經濟效率損失的計算會誤導人。</span></blockquote>
+      <p>注意 <span class="t" lang="en">misleading</span> 這個字。兩個三角形沒有算錯，是旁邊還有一塊好處沒被算進來。</p>
+    </div>
+
+    <p>課本用 Figure 10-3 把這件事畫出來。代號要先對好：第 9 章的圖把兩個三角形叫 <i>b</i> 和 <i>d</i>，這張圖重新編號，生產扭曲叫 <i>a</i>，消費扭曲叫 <i>b</i>，新加進來的那一塊叫 <i>c</i>。</p>
+
+    <figure class="fig wide rv steps" id="fig2">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>2</b></span>
+        <div><h4><span class="nb">課本 Figure 10-3：</span><span class="nb">關稅的代價是 a + b，</span><span class="nb">多出來的好處是 c</span></h4><p>按「下一步」，一次只看一件事</p></div>
+      </header>
+      <div class="split">
+        <div>
+          <div class="plot-host" id="f2-mkt"></div>
+          <div class="plot-host l18-msb is-off" id="f2-msb"></div>
+        </div>
+        <div class="l18-side">
+          <ol class="steps__list">
+            <li><b>自由貿易</b>價格是世界價格 <i>P<sub>W</sub></i>。國內廠商生產 <i>S</i><sup>1</sup>，消費者買 <i>D</i><sup>1</sup>，中間不夠的靠進口。</li>
+            <li><b>課了關稅 t</b>國內價格漲到 <i>P<sub>W</sub></i> + <i>t</i>。廠商多生產，從 <i>S</i><sup>1</sup> 增加到 <i>S</i><sup>2</sup>。消費者少買，從 <i>D</i><sup>1</sup> 減少到 <i>D</i><sup>2</sup>。</li>
+            <li><b>一般的算法：損失 a + b</b>多生產的那一段，國內做的成本比世界價格高，多花的是三角形 <i>a</i>。少買的那一段，消費者願意付的比世界價格高，卻沒買到，少掉的是三角形 <i>b</i>。市場運作良好的話，故事到這裡結束：福利減少 <i>a</i> + <i>b</i>。</li>
+            <li><b>市場失靈：還有一塊 c</b>下面那張圖畫的是邊際社會利益：每多生產一單位，社會額外得到、廠商卻收不到的好處。產量從 <i>S</i><sup>1</sup> 增加到 <i>S</i><sup>2</sup>，社會多得到的就是這條線下面的面積 <i>c</i>。</li>
+            <li><b>比大小</b><i>c</i> 是多出來的好處，<i>a</i> + <i>b</i> 是關稅的代價。這個例子裡 <i>c</i> 是 1.5，<i>a</i> 和 <i>b</i> 各是 0.5，所以 <i>c</i> &gt; <i>a</i> + <i>b</i>，關稅讓整體福利上升 0.5。</li>
+          </ol>
+          <div class="steps__nav"><button type="button" data-dir="-1">上一步</button><span class="steps__count">1 / 5</span><button type="button" data-dir="1">下一步</button></div>
+          <div class="legend"><span><i class="sw-stop"></i>a、b 關稅的效率損失</span><span><i class="sw-go"></i>c 額外的社會利益</span></div>
+        </div>
+      </div>
+      <figcaption>圖的形狀和代號照課本 Figure 10-3。數字是為了說明而舉的例子：供給 P = Q，需求 P = 10 − Q，世界價格 3，關稅 1。</figcaption>
+    </figure>
+
+    <p>投影片在這張圖旁邊寫的結論是 <span class="t" lang="en">c &gt; a + b</span>，舉的原因是邊做邊學（<span class="t" lang="en">learning by doing</span>）：做得越多越熟練，學到的東西還會流到整個社會。不過 <i>c</i> 不是每次都比較大。把關稅和市場失靈的大小都改改看：</p>
+
+    <figure class="fig wide rv" id="fig3">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>3</b></span>
+        <div><h4><span class="nb">c 比 a + b 大，</span><span class="nb">關稅才讓福利上升</span></h4><p>拉關稅的滑桿，再切換市場失靈的大小</p></div>
+      </header>
+      <div class="seg" role="group" aria-label="市場失靈的大小" id="f3-m">
+        <button type="button" data-m="0" aria-pressed="false">沒有失靈</button>
+        <button type="button" data-m="0.8" aria-pressed="false">小失靈</button>
+        <button type="button" data-m="1.6" aria-pressed="true">大失靈</button>
+      </div>
+      <div class="split">
+        <div class="plot-host" id="f3-chart"></div>
+        <div class="l18-side">
+          <div id="f3-bars"></div>
+          <p class="fig__note" id="f3-note" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="legend"><span><i class="sw-l sw-l--go"></i>c 額外的社會利益</span><span><i class="sw-l l18-l-stop"></i>a + b 關稅的效率損失</span></div>
+      <div class="fig__ctrl">
+        <label for="f3-t">每單位關稅</label>
+        <input class="rng" id="f3-t" type="range" min="0" max="2" step="0.25" value="1">
+        <output for="f3-t" id="f3-to">1</output>
+      </div>
+      <figcaption>綠線在紅線上面的地方，關稅讓福利上升。關稅再加高，紅線會追過綠線，之後越高虧越多。市場失靈越小，綠線越低，能用的關稅範圍越窄。沒有市場失靈就沒有 <i>c</i>，回到第 16 關的結論。數字沿用圖 2 的例子。</figcaption>
+    </figure>
+
+    <p>所以投影片講這件事的時候，用的字是 <span class="t" lang="en">it’s possible</span>：有市場失靈時，關稅讓生產增加，社會得到的好處「有可能」增加，不是一定。</p>
+
+    <h3 id="a3"><i>A3</i>次佳理論：修不了源頭，才繞路</h3>
+    <p>家裡水管漏水，最好的辦法是把水管修好。如果今天怎麼樣都修不了，在下面放一個水桶接水，總比讓地板泡水好。水桶沒有解決漏水，還佔位置、要一直倒，但在水管修不了的前提下，它讓情況變好了。</p>
+    <p>關稅在這裡扮演的就是水桶。真正壞掉的是國內的市場：技術的好處，廠商收不到錢。關稅沒有去修它，而是跑到進口品的市場把價格墊高，讓國內多生產一點。<mark>在一個市場製造扭曲，去抵銷另一個地方的失靈</mark>，這個想法叫<strong>次佳理論</strong>（<span class="t" lang="en">theory of the second best</span>）。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">The domestic market failure argument against free trade is an example of a more general argument called the theory of the second best.<span lang="zh-Hant">反對自由貿易的國內市場失靈論點，是一個更一般的論點的例子，那個論點叫做次佳理論。</span></blockquote>
+      <blockquote lang="en">If the best policy, fixing the market failures, is not feasible, then government intervention in another market may be the “second-best” way of fixing the problem.<span lang="zh-Hant">如果最好的政策，也就是直接修正市場失靈，做不到，那麼在另一個市場干預，可能是解決問題的「次佳」方法。</span></blockquote>
+      <p>對回老師圈的這一題。題目寫 <span class="t" lang="en">is a particular case of</span>，投影片寫 <span class="t" lang="en">is an example of a more general argument</span>，意思一樣，後面接的都是 <span class="t" lang="en">the theory of the second best</span>。</p>
+    </div>
+
+    <ol class="chain wide">
+      <li><b>國內市場失靈</b><small lang="en">domestic market failure</small></li>
+      <li><b>生產者剩餘少算了好處</b><small lang="en">marginal social benefit</small></li>
+      <li><b>關稅讓生產增加</b>多出面積 c</li>
+      <li class="is-end"><b>c &gt; a + b 時福利上升</b>但只是次佳<small lang="en">second best</small></li>
+    </ol>
+
+    <div class="key">
+      <p class="key__label">一句話記住</p>
+      <p><span class="t" lang="en">Domestic market failure argument</span> 是 <span class="t" lang="en">theory of the second best</span> 的一個例子。最好的辦法是直接修好市場，修不了，關稅才可能是次佳的辦法。</p>
+    </div>
+  </section>
+
+  <!-- ═════════ B ═════════ -->
+  <section class="part" id="part-b" data-label="B 周圍的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">B</span>
+      <p class="eyebrow">周圍的相關知識</p>
+      <h2><span class="nb">最佳的辦法是什麼，</span><span class="nb">反對的人怎麼說</span></h2>
+    </header>
+    <p>這一題的錯誤選項不是亂寫的。<span class="t" lang="en">the optimum, or first-best</span> 和 <span class="t" lang="en">the efficiency case for free trade</span> 都是這一章真的有的觀念。課本講完這個論點，也馬上列出反駁它的理由。把這些一起弄懂，題目換個方向問就不會被騙。</p>
+
+    <h3 id="b1"><i>B1</i><span><span class="nb">First-best：</span><span class="nb">直接對準問題的源頭</span></span></h3>
+    <p>關稅只是次佳，那最佳的辦法是什麼？投影片的回答是：問題出在哪裡，就在哪裡下手。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Economists supporting free trade counter-argue that domestic market failures should be corrected by a “first-best” policy: a domestic policy aimed directly at the source of the problem.<span lang="zh-Hant">支持自由貿易的經濟學家反駁說，國內市場失靈應該用「最佳」政策來修正，也就是直接對準問題源頭的國內政策。</span></blockquote>
+      <p>投影片舉的例子是勞動市場：如果問題是勞工長期就業不足，政府可以直接補貼勞動成本，或補貼勞力密集產品的生產。老師在這一頁寫的註記是：「市場失靈時，應對症下藥，以國內政策（最佳政策）直接解決市場失靈，而不應以國際貿易政策（次佳政策）解決。」</p>
+    </div>
+
+    <p>直接下手比較好，是因為關稅一次做了兩件事。它讓廠商拿到的價格變高，所以生產增加，這是我們要的。它同時讓消費者付的價格也變高，所以消費減少，這是多出來的副作用。如果政府改成直接補貼生產，廠商每做一單位多拿到一筆補貼，產量一樣增加，消費者付的卻還是世界價格。</p>
+
+    <div class="quick" data-right="b">
+      <p class="quick__label">先猜猜看</p>
+      <p class="quick__q">政府不課關稅，改成每生產一單位就補貼廠商同樣的金額。Figure 10-3 的三塊面積，哪一塊會不見？</p>
+      <div class="quick__opts"><button type="button" data-k="a">a 生產扭曲</button><button type="button" data-k="b">b 消費扭曲</button><button type="button" data-k="c">c 額外的社會利益</button></div>
+      <p class="quick__why" hidden>消費者付的還是世界價格，買的量沒有變，所以沒有消費扭曲 b。產量照樣增加，所以 a 和 c 都還在。</p>
+    </div>
+
+    <figure class="fig wide rv" id="fig4">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>4</b></span>
+        <div><h4><span class="nb">同樣多生產一單位，</span><span class="nb">補貼比關稅少一塊損失</span></h4><p>切換兩種政策，看哪一塊三角形不見了</p></div>
+      </header>
+      <div class="seg" role="group" aria-label="用哪一種政策" id="f4-seg">
+        <button type="button" data-v="tariff" aria-pressed="true">課關稅</button>
+        <button type="button" data-v="subsidy" aria-pressed="false">直接補貼生產</button>
+      </div>
+      <div class="split">
+        <div class="plot-host" id="f4-chart"></div>
+        <div class="l18-side">
+          <div id="f4-bars"></div>
+          <p class="fig__note" id="f4-note" aria-live="polite"></p>
+        </div>
+      </div>
+      <figcaption>兩種政策都讓廠商每單位多拿到 1，產量都從 <i>S</i><sup>1</sup> 增加到 <i>S</i><sup>2</sup>，所以 <i>a</i> 和 <i>c</i> 一樣大。差別只在消費者要不要多付錢。補貼的錢是政府轉給廠商的，全國加總時一進一出抵銷，剩下的代價只有 <i>a</i>。數字沿用圖 2 的例子。</figcaption>
+    </figure>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p><span class="t" lang="en">First-best</span> 指的是直接對準源頭的<strong>國內政策</strong>，不是關稅。題目如果寫「關稅是修正國內市場失靈的 <span class="t" lang="en">first-best policy</span>」，就是把兩個詞對調了。</p>
+    </div>
+
+    <h3 id="b2"><i>B2</i>反駁的另外三個理由</h3>
+    <p>就算先不談最佳政策，投影片還列了三個理由，反對用關稅處理市場失靈：</p>
+
+    <div class="cards cards--3 wide rv">
+      <div class="card"><h5>很難判斷</h5><p lang="en">Unclear when and to what degree</p><p>現實裡哪個產業真的有市場失靈、有多嚴重，並不清楚。圖 3 的綠線到底多高，沒有人能直接看到。</p></div>
+      <div class="card"><h5>容易被操縱</h5><p lang="en">Manipulated by politically powerful groups</p><p>處理市場失靈的政策，很可能被有政治力量的團體操縱。第 19 關會講這種團體的力量從哪裡來。</p></div>
+      <div class="card"><h5>可能越弄越糟</h5><p lang="en">Unintended consequences</p><p>貿易政策扭曲了生產者和消費者的誘因，可能帶來意料之外的後果。老師在這一句旁邊寫的註記是「始料未及」。</p></div>
+    </div>
+
+    <h3 id="b3"><i>B3</i>這個論點站在哪一邊</h3>
+    <p>Ch10 的前半章是一場辯論：先列支持自由貿易的理由，再列反對的理由。選項 E 的 <span class="t" lang="en">the efficiency case for free trade</span> 是支持那一邊的第一個理由，國內市場失靈論點站在對面。</p>
+
+    <div class="cards wide rv">
+      <div class="card">
+        <h5>支持自由貿易的理由</h5>
+        <p lang="en">The cases for free trade</p>
+        <ul>
+          <li>效率：政府不扭曲價格，資源配置最有效率（第 16 關）</li>
+          <li>規模經濟：<span class="t" lang="en">economies of scale</span></li>
+          <li>競爭與創新的機會：<span class="t" lang="en">dynamic benefits</span></li>
+          <li>避免尋租浪費資源：<span class="t" lang="en">rent seeking</span></li>
+          <li>政治論點：偏離自由貿易的政策容易被政治團體操縱，所以自由貿易是做得到的最好政策</li>
+        </ul>
+      </div>
+      <div class="card card--box">
+        <h5>反對自由貿易的理由</h5>
+        <p lang="en">The cases against free trade</p>
+        <ul>
+          <li>大國的貿易條件利得：最適關稅、出口稅（第 17 關）</li>
+          <li>國內市場失靈：關稅可能是次佳的辦法（這一關）</li>
+        </ul>
+      </div>
+    </div>
+
+    <p>2025 期末考第 16 題問的就是這兩張卡：五個選項裡，哪一個<strong>不是</strong>支持自由貿易的理由。四個選項來自左邊，剩下的那一個是 <span class="t" lang="en">The second best theory</span>，它屬於右邊。</p>
+    <p>次佳理論後面還會再出現。第 21、22 關的幼稚產業論用的是同一個句型：金融市場或財產權制度修不好，高關稅就被當成 <span class="t" lang="en">second-best policy</span>。第 26 關講技術外溢，用的也是邊際社會利益。</p>
+  </section>
+
+  <!-- ═════════ C ═════════ -->
+  <section class="part" id="part-c" data-label="C 題目怎麼變">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">C</span>
+      <p class="eyebrow">題目會怎麼變</p>
+      <h2><span class="nb">老師換個問法，</span><span class="nb">你要知道什麼</span></h2>
+    </header>
+    <p>這一題的句子很短，能換的地方有兩個：這個論點站在哪一邊，以及它屬於哪一個理論。先自己換換看，每一種組合下面都會告訴你對不對、錯在哪裡。</p>
+
+    <figure class="fig wide rv morph" id="fig5">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>5</b></span>
+        <div><h4>題目變形器</h4><p>換掉句子裡標出來的兩個地方</p></div>
+      </header>
+      <p class="morph__sent" lang="en">The domestic market failure argument is a case <b data-out="side">against</b> free trade, and it is a particular case of the theory of <b data-out="th">the second best</b>.</p>
+      <div class="morph__rows">
+        <div class="morph__row">
+          <span>站在哪一邊</span>
+          <div class="seg" role="group" aria-label="站在哪一邊" data-slot="side">
+            <button type="button" data-v="against" aria-pressed="true" lang="en">against</button>
+            <button type="button" data-v="for" aria-pressed="false" lang="en">for</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>屬於哪個理論</span>
+          <div class="seg" role="group" aria-label="屬於哪個理論" data-slot="th">
+            <button type="button" data-v="the second best" aria-pressed="true" lang="en">the second best</button>
+            <button type="button" data-v="the optimum, or first-best" aria-pressed="false" lang="en">the optimum, or first-best</button>
+            <button type="button" data-v="the efficiency case for free trade" aria-pressed="false" lang="en">the efficiency case for free trade</button>
+          </div>
+        </div>
+      </div>
+      <div class="verdict is-true" aria-live="polite">
+        <span class="verdict__mark" aria-hidden="true">
+          <svg class="i-yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19.5 7"/></svg>
+          <svg class="i-no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6.5 6.5 17.5 17.5M17.5 6.5 6.5 17.5"/></svg>
+        </span>
+        <h5></h5><p></p>
+      </div>
+    </figure>
+
+    <div class="ways wide">
+      <article class="way rv">
+        <p class="way__no">換法 1</p>
+        <h4>換主角</h4>
+        <p>不問關稅屬於哪個理論，改問最佳政策是什麼。答案是 <span class="t" lang="en">a domestic policy aimed directly at the source of the problem</span>。選項如果說關稅是 <span class="t" lang="en">first-best</span>，就是對調了。</p>
+        <p class="src">投影片的句子改寫（做題的第 3 題）</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 2</p>
+        <h4>換問題</h4>
+        <p>給你一句描述，問它是六種 <span class="t" lang="en">market failure</span> 的哪一種。照圖 1 的方法抓名詞，例如 <span class="t" lang="en">not well informed</span> 就是 <span class="t" lang="en">asymmetric information</span>。</p>
+        <p class="src">2025 期末考第 3 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 3</p>
+        <h4>倒過來問</h4>
+        <p>改問哪一個<strong>不是</strong>支持自由貿易的理由。<span class="t" lang="en">Economies of scale</span>、<span class="t" lang="en">dynamic benefits</span>、<span class="t" lang="en">rent seeking</span>、<span class="t" lang="en">political argument</span> 都是支持的理由，<span class="t" lang="en">the second best theory</span> 站在反對那一邊。</p>
+        <p class="src">2025 期末考第 16 題（題目在第 16 關，這一關做倒回來的版本）</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 4</p>
+        <h4>換說法</h4>
+        <p>不出現 <span class="t" lang="en">second best</span>，改講算法哪裡出問題：有市場失靈時，<span class="t" lang="en">marginal social benefit</span> 沒辦法用 <span class="t" lang="en">producer surplus</span> 準確衡量，所以效率損失的計算是 <span class="t" lang="en">misleading</span>。</p>
+        <p class="src">投影片的句子改寫（做題的第 4 題）</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ D ═════════ -->
+  <section class="part" id="part-d" data-label="D 一頁整理">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">D</span>
+      <p class="eyebrow">一頁整理</p>
+      <h2>考前只看這一頁</h2>
+    </header>
+
+    <div class="sheet rv">
+      <ol>
+        <li><span class="t" lang="en">Domestic market failure argument</span> 是反對自由貿易的理由，也是 <span class="t" lang="en">theory of the second best</span> 的一個例子。</li>
+        <li>有市場失靈時，<span class="t" lang="en">producer surplus</span> 量不準 <span class="t" lang="en">marginal social benefit</span>。關稅讓生產增加，多出好處 <i>c</i>。<span class="t" lang="en">c &gt; a + b</span> 的時候，福利上升。</li>
+        <li><span class="t" lang="en">First-best</span> 是直接對準源頭的國內政策，例如補貼生產。關稅多了一塊消費扭曲，只是 <span class="t" lang="en">second-best</span>。</li>
+        <li>六種 <span class="t" lang="en">market failure</span>：勞動市場、資本市場、制度環境、正的外部性、負的外部性、資訊不對稱（<span class="t" lang="en">asymmetric information</span>）。</li>
+        <li>反駁的理由：應該用最佳政策、市場失靈很難判斷、政策會被有力的團體操縱、可能有始料未及的後果。</li>
+      </ol>
+    </div>
+
+    <p class="subhead wide">名詞解釋可以這樣寫</p>
+    <div class="terms wide">
+      <article class="term rv">
+        <h4 lang="en">Domestic market failure argument</h4>
+        <p class="term__zh">國內市場失靈論點</p>
+        <p>國內某個市場本來就失靈時，照生產者剩餘算出來的關稅損失不準。關稅讓生產增加，可能帶來額外的社會利益，所以自由貿易不一定是最好的政策。</p>
+        <p class="en" lang="en">With a domestic market failure, producer surplus does not accurately measure the marginal social benefit of production, so a tariff that increases production may raise national welfare.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Theory of the second best</h4>
+        <p class="term__zh">次佳理論</p>
+        <p>最好的政策是直接修正市場失靈。如果做不到，政府在另一個市場干預，雖然製造了扭曲，卻可能抵銷市場失靈的後果，讓福利增加。</p>
+        <p class="en" lang="en">If fixing a market failure directly is not feasible, government intervention in another market may increase national welfare by offsetting the consequences of the market failure.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Marginal social benefit</h4>
+        <p class="term__zh">邊際社會利益</p>
+        <p>多生產一單位，社會額外得到的好處。有市場失靈時，它沒辦法用私人廠商的生產者剩餘準確衡量。</p>
+        <p class="en" lang="en">The additional benefit to society from private production. With a market failure, it is not accurately measured by producer surplus.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">First-best policy</h4>
+        <p class="term__zh">最佳政策</p>
+        <p>直接對準市場失靈源頭的國內政策，例如補貼勞動成本或補貼生產。它可以避開關稅造成的效率損失。</p>
+        <p class="en" lang="en">A domestic policy aimed directly at the source of the market failure. It avoids the efficiency losses due to a tariff.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Asymmetric information</h4>
+        <p class="term__zh">資訊不對稱</p>
+        <p>市場失靈的一種。賣方不清楚生產的（機會）成本，或買方不清楚消費能得到多少價值。</p>
+        <p class="en" lang="en">A market failure in which sellers are not well informed about the cost of production, or buyers are not well informed about value from consumption.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ E ═════════ -->
+  <section class="part" id="part-e" data-label="E 做題">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">E</span>
+      <p class="eyebrow">做題</p>
+      <h2><span class="nb">換你了：</span><span class="nb">1 題圈題，</span><span class="nb">4 題變化題</span></h2>
+    </header>
+
+    <div class="gate" id="gate">
+      <h3>都讀完了嗎</h3>
+      <p><span class="nb">題目是考卷上的英文原文，</span><span class="nb">可以隨時打開中文對照。</span><span class="nb">每答一題，會逐一解釋每個選項。</span></p>
+      <div class="gate__list">
+        <span class="src src--circled">老師圈題 1 題</span>
+        <span class="src src--exam">2025 期末考 1 題</span>
+        <span class="src">自編變化題 3 題</span>
+      </div>
+      <button class="btn" id="gate-btn" type="button">開始做題<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+
+    <div class="quiz" id="quiz" hidden></div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  內容依據 Krugman, Obstfeld and Melitz《International Economics: Theory and Policy》第 12 版第 10 章，以及老師的上課投影片與練習題。
+</footer>
+
+<script src="js/stops.js"></script>
+<script src="js/site.js"></script>
+<script src="js/figs.js"></script>
+<script src="js/l18.js"></script>
+</body>
+</html>

@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-ch="8">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 10 關｜垂直與水平對外直接投資：把生產切一段出去｜國貿通關</title>
+<meta name="description" content="國貿期末 29 題，一題一關。第 10 關：老師圈題 Ch8 第 14 題，水平 FDI 與垂直 FDI、greenfield 與 brownfield、外包與內部化。">
+<meta name="theme-color" content="#0E7490">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('gm29.theme'); } catch (e) {}
+  if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t;
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Big+Shoulders+Stencil+Display:wght@900&family=LXGW+WenKai+TC&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<style>
+/* 第 10 關專用 */
+/* 圖 1：持股比例 */
+.l10-own { margin-top: 18px; }
+.l10-own__track { position: relative; height: 30px; border-radius: 6px; background: var(--wash); box-shadow: inset 0 0 0 1px var(--line); }
+.l10-own__fill { position: absolute; left: 0; top: 0; bottom: 0; width: var(--w, 0%); border-radius: 6px; background: color-mix(in srgb, var(--mist) 45%, var(--paper)); transition: width .25s, background .25s; }
+.l10-own.is-fdi .l10-own__fill { background: var(--box); }
+.l10-own__mark { position: absolute; top: -6px; bottom: -6px; left: 10%; width: 0; border-left: 3px solid var(--buoy); }
+.l10-own__mark b { position: absolute; top: -24px; left: -4px; font-family: var(--f-code); font-weight: 800; font-size: 17px; color: var(--hull); white-space: nowrap; }
+.l10-own__scale { display: flex; justify-content: space-between; margin-top: 6px; font-family: var(--f-code); font-weight: 700; font-size: 15px; color: var(--steel); }
+.l10-own .cards { margin-top: 16px; }
+.l10-own .card__big { font-size: 30px; }
+
+/* 圖 2：生產鏈 */
+.l10-map { display: grid; grid-template-columns: minmax(0, 1fr) 92px minmax(0, 1fr); gap: 10px; align-items: stretch; margin-top: 16px; }
+.l10-land { padding: 14px 14px 16px; border-radius: 10px; background: var(--wash); }
+.l10-land h5 { margin: 0; font-size: 17px; font-weight: 900; line-height: 1.4; }
+.l10-land h5 small { display: block; font-size: 13.5px; font-weight: 700; color: var(--steel); }
+.l10-chain { display: grid; gap: 8px; margin-top: 12px; }
+.l10-st { display: flex; align-items: center; gap: 8px; min-height: 42px; padding: 8px 12px; border-radius: 8px; font-size: 15px; font-weight: 700; line-height: 1.35; transition: background .25s, color .25s, opacity .25s; }
+.l10-st small { margin-left: auto; font-size: 12.5px; font-weight: 700; }
+.l10-st.is-on { background: var(--paper); box-shadow: inset 0 0 0 2px var(--box); color: var(--hull); }
+.l10-st.is-new { background: var(--box); color: #fff; }
+[data-theme="dark"] .l10-st.is-new { color: #06122A; }
+.l10-st.is-gone { background: transparent; box-shadow: inset 0 0 0 2px var(--line); color: var(--mist); border: 0; outline: 2px dashed var(--line); outline-offset: -2px; }
+.l10-st.is-none { visibility: hidden; }
+.l10-cust { margin-top: 10px; padding: 8px 12px; border-radius: 8px; background: var(--buoy-tint); font-size: 14.5px; font-weight: 700; line-height: 1.5; }
+.l10-flow { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; text-align: center; font-size: 14px; font-weight: 700; line-height: 1.4; color: var(--steel); }
+.l10-flow svg { width: 70px; height: 22px; color: var(--buoy); }
+.l10-flow b { display: block; color: var(--hull); font-size: 15px; }
+.l10-flow.is-none svg { opacity: .2; }
+@media (max-width: 640px) {
+  .l10-map { grid-template-columns: minmax(0, 1fr); }
+  .l10-flow { flex-direction: row; gap: 10px; }
+  .l10-flow svg { transform: rotate(90deg); width: 40px; }
+  .l10-flow b { display: inline; }
+  .l10-st.is-none { display: none; }
+}
+
+#fig2 .stats dd { font-size: clamp(24px, 6.4vw, 34px); overflow-wrap: anywhere; }
+
+/* 圖 5：長的詞組在窄螢幕要能換行 */
+#fig5 .morph__sent b { white-space: normal; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+
+/* 圖 4：四格 */
+.l10-quad { display: grid; grid-template-columns: auto minmax(0, 1fr) minmax(0, 1fr); gap: 8px; margin-top: 16px; }
+.l10-quad__h { display: flex; align-items: flex-end; justify-content: center; padding: 0 4px 2px; text-align: center; font-size: 14.5px; font-weight: 900; line-height: 1.4; }
+.l10-quad__h small { display: block; font-family: var(--f-en); font-style: italic; font-weight: 400; font-size: 13.5px; color: var(--steel); }
+.l10-quad__r { display: flex; align-items: center; justify-content: center; padding: 0 6px; font-size: 15px; font-weight: 900; writing-mode: horizontal-tb; }
+.l10-quad button { min-height: 86px; padding: 10px 12px; border: 0; border-radius: 10px; background: var(--wash); box-shadow: inset 0 0 0 1px var(--line); color: var(--hull); font: inherit; font-size: 15px; font-weight: 700; line-height: 1.45; text-align: left; cursor: pointer; transition: background .2s, box-shadow .2s; }
+.l10-quad button small { display: block; margin-top: 4px; font-family: var(--f-en); font-style: italic; font-weight: 400; font-size: 14px; color: var(--steel); }
+.l10-quad button[aria-pressed="true"] { background: var(--box-tint); box-shadow: inset 0 0 0 3px var(--box); }
+.l10-quad button[aria-pressed="true"] small { color: var(--box-ink); }
+.l10-quad button:focus-visible { outline: 3px solid var(--buoy); outline-offset: 2px; }
+.l10-quad__out { margin-top: 14px; }
+.l10-quad__out h5 { margin: 0; font-size: 18px; font-weight: 900; line-height: 1.5; }
+.l10-quad__out h5 span { margin-left: 8px; font-family: var(--f-en); font-style: italic; font-weight: 400; font-size: 16px; color: var(--steel); }
+.l10-quad__out p { margin-top: 6px; font-size: 15.5px; line-height: 1.85; }
+.l10-quad__tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.l10-quad__tags span { padding: 2px 10px; border-radius: 99px; background: var(--paper); box-shadow: inset 0 0 0 1px var(--line); font-size: 13.5px; font-weight: 700; }
+@media (max-width: 560px) {
+  .l10-quad button { min-height: 96px; padding: 9px 10px; font-size: 14.5px; }
+  .l10-quad__r { padding: 0 2px; font-size: 14px; }
+}
+</style>
+</head>
+<body data-stop="10">
+
+<div class="bar">
+  <a class="bar__brand" href="index.html"><span class="bar__glyph" aria-hidden="true"></span>國貿通關</a>
+  <div class="bar__where">
+    <span class="bar__stop">10 / 29</span>
+    <span class="bar__part" id="bar-part">垂直與水平對外直接投資</span>
+  </div>
+  <button class="bar__theme" id="theme-btn" type="button" aria-label="切換深色或淺色">
+    <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>
+    <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg>
+  </button>
+  <span class="bar__read" aria-hidden="true"></span>
+</div>
+
+<div class="hero-wrap">
+  <header class="boxhero">
+    <div class="boxhero__rail" aria-hidden="true"></div>
+    <div class="boxhero__body">
+      <div class="boxhero__code" aria-hidden="true">CH08·Q14<small>10 / 29</small></div>
+      <div>
+        <p class="boxhero__chips"><span class="chip chip--solid">第 10 關</span><span class="chip chip--line">老師圈題 Ch8 第 14 題</span></p>
+        <h1 style="--h1n:5">把生產<br>切一段出去</h1>
+        <p class="boxhero__sub">垂直與水平對外直接投資<span lang="en">Vertical and horizontal FDI</span></p>
+        <dl class="plate">
+          <div><dt>閱讀</dt><dd>13<small>分鐘</small></dd></div>
+          <div><dt>互動圖</dt><dd>5<small>張</small></dd></div>
+          <div><dt>題目</dt><dd>5<small>題</small></dd></div>
+        </dl>
+      </div>
+      <svg class="boxhero__curve" viewBox="0 0 440 290" role="img" aria-label="兩種對外直接投資。上排 Horizontal：本國的零件和組裝，在外國整套複製一份。下排 Vertical：本國只留零件，組裝這一段搬到工資低的外國。">
+        <text class="hc-cap" x="123" y="26" text-anchor="middle">本國</text>
+        <text class="hc-cap" x="333" y="26" text-anchor="middle">外國</text>
+        <path class="hc-dash" d="M228 36V262"/>
+        <text class="hc-mid" x="40" y="66">Horizontal</text>
+        <text class="hc-cap" x="408" y="66" text-anchor="end">整套複製</text>
+        <rect class="hc-box" x="48" y="78" width="70" height="42" rx="6"/><text class="hc-cap" x="83" y="104" text-anchor="middle">零件</text>
+        <rect class="hc-box" x="128" y="78" width="70" height="42" rx="6"/><text class="hc-cap" x="163" y="104" text-anchor="middle">組裝</text>
+        <g class="hc-pt">
+          <rect class="hc-box" x="258" y="78" width="70" height="42" rx="6"/><text class="hc-cap" x="293" y="104" text-anchor="middle">零件</text>
+          <rect class="hc-box" x="338" y="78" width="70" height="42" rx="6"/><text class="hc-cap" x="373" y="104" text-anchor="middle">組裝</text>
+        </g>
+        <text class="hc-mid" x="40" y="164">Vertical</text>
+        <text class="hc-cap" x="408" y="164" text-anchor="end">切一段出去</text>
+        <rect class="hc-box" x="48" y="176" width="70" height="42" rx="6"/><text class="hc-cap" x="83" y="202" text-anchor="middle">零件</text>
+        <rect class="hc-dash" x="128" y="176" width="70" height="42" rx="6"/>
+        <g class="hc-pt">
+          <path class="hc-arrow" d="M170 197H248M238 188 250 197 238 206"/>
+          <rect class="hc-box--hot" x="258" y="176" width="70" height="42" rx="6"/><text class="hc-cap hc-ink" x="293" y="202" text-anchor="middle">組裝</text>
+          <text class="hc-cap" x="293" y="244" text-anchor="middle">工資低的國家</text>
+        </g>
+      </svg>
+    </div>
+    <div class="boxhero__rail" aria-hidden="true"></div>
+  </header>
+</div>
+
+<nav class="route" aria-label="這一關的路線">
+  <ol>
+    <li><a href="#part-a" data-part="a"><b>A</b>需要的知識</a></li>
+    <li><a href="#part-b" data-part="b"><b>B</b>周圍的知識</a></li>
+    <li><a href="#part-c" data-part="c"><b>C</b>題目怎麼變</a></li>
+    <li><a href="#part-d" data-part="d"><b>D</b>一頁整理</a></li>
+    <li><a href="#part-e" data-part="e"><b>E</b>做題</a></li>
+  </ol>
+</nav>
+
+<main class="lesson">
+
+  <section class="intro">
+    <p class="lead">上一關的廠商只有兩條路：留在國內賣，或是付一筆貿易成本把東西運出國。這一關多了第三條路：<mark>不運東西過去，直接到國外去生產</mark>。</p>
+    <p>到國外去生產，就是 Ch8 最後一節的<strong>對外直接投資</strong>，簡稱 FDI。老師圈的這一題只有一個空格，問 FDI 的其中一種叫什麼。只要換一兩個字，答案就整個翻過來，所以這一關把 FDI 的幾種分法一次講清楚。</p>
+    <div class="takeaway">
+      <h2>讀完這一關，你會</h2>
+      <ul>
+        <li>說得出 FDI 是什麼，分得出 <span class="t" lang="en">greenfield</span> 和 <span class="t" lang="en">brownfield</span></li>
+        <li>分得出 <span class="t" lang="en">horizontal</span> 和 <span class="t" lang="en">vertical</span> FDI：是整套複製，還是只搬一段，各自為了什麼</li>
+        <li>分得出 FDI 和外包：關鍵是自己做，還是交給別家公司做</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═════════ A ═════════ -->
+  <section class="part" id="part-a" data-label="A 需要的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">A</span>
+      <p class="eyebrow">這題需要的知識</p>
+      <h2><span class="nb">先懂 FDI 是什麼，</span><span class="nb">再問「搬了多少」</span></h2>
+    </header>
+
+    <h3 id="a1"><i>A1</i><span><span class="nb">FDI：</span><span class="nb">在國外擁有一家會做事的公司</span></span></h3>
+    <p>想像一家台灣公司買了一家美國公司 2% 的股票。它只是個股東，等著領股利，管不到那家公司怎麼經營。這種投資，老師在投影片上寫的是<strong>外人資產投資</strong>（<span class="t" lang="en">foreign portfolio investment</span>）。</p>
+    <p>如果買到可以直接控制那家公司，台灣公司就等於在美國擁有一家<strong>子公司</strong>（<span class="t" lang="en">subsidiary</span>），可以決定它做什麼、怎麼做。這就叫<strong>對外直接投資</strong>（<span class="t" lang="en">foreign direct investment</span>，FDI）。重點在「直接」：<mark>不只出錢，還控制</mark>。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Foreign direct investment refers to investment in which a firm in one country directly controls or owns a subsidiary in another country.<span lang="zh-Hant">對外直接投資，是指一國的廠商直接控制或擁有另一國的一家子公司的投資。</span></blockquote>
+    </div>
+
+    <p>多少才算「控制」？課本給了一條很具體的線：持有子公司 <strong>10% 以上</strong>的股份。跨過這條線，母公司和子公司合起來就叫<strong>跨國企業</strong>（<span class="t" lang="en">multinational corporation</span>，MNC；老師在旁邊也寫了 TNC、MNE 這兩個別名）。</p>
+    <p>同一筆 FDI，站在不同國家看，名字也不同。從出錢的台灣看，錢流出去，叫 FDI <strong>流出</strong>（<span class="t" lang="en">outflows</span>）；從被投資的美國看，錢流進來，叫 FDI <strong>流入</strong>（<span class="t" lang="en">inflows</span>）。老師在投影片上寫的中文是「外人直接投資」。下面這張圖可以兩件事一起試。</p>
+
+    <figure class="fig wide rv" id="fig1">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>1</b></span>
+        <div><h4>持股跨過 10%，才算直接投資</h4><p>拉滑桿改持股比例，再切換站在哪一國看</p></div>
+      </header>
+      <div class="seg" role="group" aria-label="站在哪一國看" id="f1-view">
+        <button type="button" data-v="tw" aria-pressed="true">站在台灣看</button>
+        <button type="button" data-v="us" aria-pressed="false">站在美國看</button>
+      </div>
+      <div class="l10-own" id="f1-own">
+        <div class="l10-own__track" aria-hidden="true"><i class="l10-own__fill" id="f1-fill"></i><span class="l10-own__mark"><b>10%</b></span></div>
+        <div class="l10-own__scale" aria-hidden="true"><span>0%</span><span>50%</span><span>100%</span></div>
+        <div class="cards">
+          <div class="card card--box" id="f1-kind-card"><h5>這筆投資叫</h5><p class="card__big" id="f1-kind">FDI</p><p id="f1-kind-p">持股 18%，跨過 10%，台灣公司可以直接控制這家美國公司。</p></div>
+          <div class="card" id="f1-dir-card"><h5 id="f1-dir-h">從台灣看，錢是</h5><p class="card__big" id="f1-dir">流出</p><p id="f1-dir-p" lang="en">FDI outflows</p></div>
+        </div>
+      </div>
+      <div class="fig__ctrl">
+        <label for="f1-p">台灣公司持有的股份</label>
+        <input class="rng" id="f1-p" type="range" min="1" max="100" step="1" value="18">
+        <output for="f1-p" id="f1-po">18%</output>
+      </div>
+      <figcaption>持股低於 10%，只是資產投資；跨過 10%，同一筆錢就變成 FDI。切換國家時投資本身沒變，只是名字變了：投資的一方叫流出，被投資的一方叫流入。18% 是練習題第 12 題的數字。</figcaption>
+    </figure>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p>10% 的門檻很低，不需要過半。練習題第 12 題的美國公司只買了 18%，照課本的標準已經是 FDI，而且是美國的流出。</p>
+    </div>
+
+    <h3 id="a2"><i>A2</i><span><span class="nb">水平還是垂直：</span><span class="nb">整套複製，還是切一段出去</span></span></h3>
+    <p>FDI 的第一種分法，問的是：公司把<strong>多少</strong>生產流程搬到國外。</p>
+    <p>先把生產想成一條鏈。以一家台灣的筆電公司為例（為了說明而舉的例子），它的生產鏈有三段：在總部做研發設計，在工廠做零件，再把零件組裝成筆電。這家公司如果要到國外生產，有兩種很不一樣的做法：</p>
+    <ul class="dots">
+      <li><strong>整套複製</strong>：在美國蓋一座和台灣一樣的工廠，零件和組裝都在美國做，做好直接賣給美國人。這叫<strong>水平 FDI</strong>（<span class="t" lang="en">horizontal FDI</span>）。</li>
+      <li><strong>切一段出去</strong>：把生產鏈切開，只把組裝這一段搬到工資低的越南，零件從台灣運過去，在越南組好再賣到各地。這叫<strong>垂直 FDI</strong>（<span class="t" lang="en">vertical FDI</span>）。</li>
+    </ul>
+
+    <figure class="fig wide rv" id="fig2">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>2</b></span>
+        <div><h4><span class="nb">水平是整套複製，</span><span class="nb">垂直是只搬一段</span></h4><p>切換三種做法，看外國那一邊多了哪幾段</p></div>
+      </header>
+      <div class="seg" role="group" aria-label="到國外的做法" id="f2-mode">
+        <button type="button" data-v="exp" aria-pressed="false">只出口</button>
+        <button type="button" data-v="hor" aria-pressed="false">水平 FDI</button>
+        <button type="button" data-v="ver" aria-pressed="true">垂直 FDI</button>
+      </div>
+      <div class="l10-map" id="f2-map">
+        <div class="l10-land">
+          <h5>台灣<small>母公司</small></h5>
+          <div class="l10-chain">
+            <div class="l10-st is-on" id="f2-h1">研發設計<small>總部</small></div>
+            <div class="l10-st is-on" id="f2-h2">做零件</div>
+            <div class="l10-st is-on" id="f2-h3">組裝成筆電</div>
+          </div>
+          <p class="l10-cust" id="f2-hc">台灣的顧客</p>
+        </div>
+        <div class="l10-flow" id="f2-flow">
+          <svg viewBox="0 0 70 22" aria-hidden="true"><path d="M2 11H62M52 3 64 11 52 19" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>運過邊界的<b id="f2-ship">成品筆電</b></span>
+        </div>
+        <div class="l10-land">
+          <h5 id="f2-fn">美國<small>大市場、工資高</small></h5>
+          <div class="l10-chain">
+            <div class="l10-st is-none" id="f2-f1">研發設計</div>
+            <div class="l10-st is-none" id="f2-f2">做零件</div>
+            <div class="l10-st is-none" id="f2-f3">組裝成筆電</div>
+          </div>
+          <p class="l10-cust" id="f2-fc">美國的顧客</p>
+        </div>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>外國那一邊做幾段</dt><dd id="f2-n">0<small>段</small></dd></div>
+        <div class="stat"><dt>為了什麼</dt><dd id="f2-why">還沒出國</dd></div>
+        <div class="stat stat--hot"><dt>課本叫它</dt><dd id="f2-name" lang="en">Export</dd></div>
+      </dl>
+      <p class="fig__note" id="f2-note">還沒有 FDI。所有生產都在台灣，做好的筆電付運費、關稅運到美國賣。</p>
+      <figcaption>水平 FDI 的外國工廠和台灣工廠做一樣的事，去的是顧客多的美國。垂直 FDI 的外國工廠只做其中一段，和台灣接起來才是一台完整的筆電，去的是生產成本低的越南。這個例子裡，研發設計都留在台灣總部。</figcaption>
+    </figure>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Horizontal FDI when the affiliate replicates the production process (that the parent firm undertakes in its domestic facilities) elsewhere in the world.<span lang="zh-Hant">水平 FDI：子公司在世界其他地方，複製母公司在國內工廠進行的生產流程。</span></blockquote>
+      <blockquote lang="en">Vertical FDI when the production chain is broken up, and parts of the production processes are transferred to the affiliate location.<span lang="zh-Hant">垂直 FDI：生產鏈被切開，一部分的生產流程被移到子公司所在的地方。</span></blockquote>
+      <p>老師在這兩句旁邊各寫了一行字：水平 FDI 是「整廠移出」，例子是康師傅；垂直 FDI 是「部份移出」，例子是 Apple。</p>
+    </div>
+
+    <p>康師傅是台灣的頂新集團到中國做泡麵，在中國做、在中國賣，整套搬過去，是水平的。Apple 把設計留在美國、組裝放在國外，生產鏈被切開，是垂直的。</p>
+
+    <div class="quick" data-right="b">
+      <p class="quick__label">先猜猜看</p>
+      <p class="quick__q">一家德國車廠在美國蓋了一座工廠，從沖壓、焊接到組裝都在美國做，做好的車賣給美國人。這是哪一種 FDI？</p>
+      <div class="quick__opts"><button type="button" data-k="a">垂直 FDI</button><button type="button" data-k="b">水平 FDI</button><button type="button" data-k="c">不算 FDI</button></div>
+      <p class="quick__why" hidden>德國怎麼做車，美國工廠就怎麼做，是把整套生產流程複製一份，所以是水平 FDI。它在美國擁有自己的工廠，當然算 FDI。這是為了說明而舉的例子。</p>
+    </div>
+
+    <p>對回圈題：子公司 <span class="t" lang="en">replicates <em>elements of</em> a production process</span>，只複製生產流程的某些部分，生產鏈被切開，所以是 <span class="t" lang="en">vertical</span>。拿掉 <span class="t" lang="en">elements of</span>，只說 <span class="t" lang="en">replicates production</span>，答案就變成 <span class="t" lang="en">horizontal</span>。</p>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p>很多人一看到 <span class="t" lang="en">replicates</span>（複製）就選 horizontal。要看的是複製了<strong>多少</strong>：整個是 horizontal，只有 <span class="t" lang="en">elements</span>、<span class="t" lang="en">parts</span> 是 vertical。<span class="t" lang="en">transitional</span>、<span class="t" lang="en">bisectional</span> 不是課本的分類，<span class="t" lang="en">direct</span> 是 FDI 名字本來就有的字。</p>
+    </div>
+
+    <h3 id="a3"><i>A3</i><span><span class="nb">另一種分法：</span><span class="nb">蓋新廠，還是買現成的</span></span></h3>
+    <p>水平和垂直問的是「搬了多少」。FDI 還有另一種分法，問的是「怎麼進去」：</p>
+    <div class="cards wide rv">
+      <div class="card card--box">
+        <h5>蓋一座新的</h5>
+        <p lang="en">Greenfield FDI</p>
+        <p>在國外從一片空地開始，蓋一座全新的工廠。老師寫的中文是「新廠 FDI」。</p>
+      </div>
+      <div class="card">
+        <h5>買一家現成的</h5>
+        <p lang="en">Brownfield FDI</p>
+        <p>買下一家外國公司的控制股權，也就是<strong>跨國併購</strong>（<span class="t" lang="en">cross-border mergers and acquisitions</span>）。老師寫的例子是渣打銀行併購新竹商銀。</p>
+      </div>
+    </div>
+    <p>記法：<span class="t" lang="en">green</span> 是一片還沒開發的綠地，要從頭蓋；<span class="t" lang="en">brown</span> 是已經有人用過的地，直接接手現成的。課本還補了一句：<span class="t" lang="en">greenfield</span> 比較穩定，跨國併購則是一陣一陣、集中爆發的。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Greenfield FDI is when a company builds a new production facility abroad.<span lang="zh-Hant">Greenfield FDI 是一家公司在國外蓋一座新的生產設施。</span></blockquote>
+      <blockquote lang="en">Brownfield FDI (or cross-border mergers and acquisitions) is when a domestic firm buys a controlling stake in a foreign firm.<span lang="zh-Hant">Brownfield FDI（也就是跨國併購）是本國廠商買下一家外國廠商的控制股權。</span></blockquote>
+    </div>
+
+    <p>這兩種分法互不衝突，考試卻常把兩組名詞混在選項裡。先看題目在問哪一種：講蓋新的或買現成的，答案是 <span class="t" lang="en">greenfield／brownfield</span>；講複製全部或一部分，答案是 <span class="t" lang="en">horizontal／vertical</span>。</p>
+
+    <div class="key">
+      <p class="key__label">一句話記住</p>
+      <p>複製整個 <span class="t" lang="en">production</span> 是 <span class="t" lang="en">horizontal</span>；只複製 <span class="t" lang="en">elements</span>、生產鏈被切開是 <span class="t" lang="en">vertical</span>。蓋新廠是 <span class="t" lang="en">greenfield</span>，買現成的是 <span class="t" lang="en">brownfield</span>。</p>
+    </div>
+  </section>
+
+  <!-- ═════════ B ═════════ -->
+  <section class="part" id="part-b" data-label="B 周圍的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">B</span>
+      <p class="eyebrow">周圍的相關知識</p>
+      <h2><span class="nb">為什麼要去，</span><span class="nb">要不要自己做</span></h2>
+    </header>
+    <p>這一題的錯誤選項不是亂寫的。老師常把同一節的其他觀念換進來：兩種 FDI 各為了什麼、外包和 FDI 差在哪。把它們也弄懂，題目換個方向問就不會被騙。</p>
+
+    <h3 id="b1"><i>B1</i><span><span class="nb">水平看貿易成本，</span><span class="nb">垂直看生產成本</span></span></h3>
+    <p>兩種 FDI 的動機完全不同，所以去的地方也不同。</p>
+    <ul class="dots">
+      <li><strong>垂直 FDI 是為了省生產成本</strong>。生產鏈裡有些段落，在別的國家做比較便宜，例如組裝很花人力，就搬到工資低的地方。課本說垂直 FDI 成長很快，開發中國家流入的 FDI 大增，背後主要就是它。</li>
+      <li><strong>水平 FDI 是為了靠近顧客</strong>。在大市場旁邊直接生產，就不用付運費和關稅把東西運過去。課本說水平 FDI 主要發生在已開發國家<strong>之間</strong>，母公司和子公司通常都在已開發國家。</li>
+    </ul>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Vertical FDI is mainly driven by production cost differences between countries (for those parts of the production process that can be performed in another location).<span lang="zh-Hant">垂直 FDI 主要由國家之間的生產成本差異驅動（針對生產流程中可以在別的地方做的那些部分）。</span></blockquote>
+      <blockquote lang="en">Hence, trade and transport costs play a much more important role than production cost differences for these FDI decisions.<span lang="zh-Hant">因此，對這類（水平）FDI 的決策來說，貿易和運輸成本比生產成本差異重要得多。</span></blockquote>
+    </div>
+
+    <p>那水平 FDI 什麼時候划算？課本把它寫成一個取捨，叫<strong>接近與集中的取捨</strong>（<span class="t" lang="en">proximity-concentration trade-off</span>，老師在兩個英文字旁邊分別寫了「接近」和「集中」）：</p>
+    <ul class="dots">
+      <li><strong>想接近</strong>：出口的貿易成本越高，越想把工廠蓋在顧客旁邊。</li>
+      <li><strong>想集中</strong>：生產有規模經濟（第 1 關），工廠越少、每座越大，成本越低，所以想集中在少數地方生產。</li>
+    </ul>
+    <p>把它變成算術：出口到國外，每賣一台要多付貿易成本 <i>t</i>，賣 <i>Q</i> 台就多付 <i>t</i> × <i>Q</i>。到國外設廠，不用付這筆，但要多付一筆設廠的固定成本 <i>F</i>。<mark>哪一筆比較小，就選哪一條路</mark>。</p>
+
+    <figure class="fig wide rv" id="fig3">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>3</b></span>
+        <div><h4><span class="nb">國外賣得夠多，</span><span class="nb">設廠就比出口划算</span></h4><p>拉三個滑桿，或直接在圖上左右拖曳改銷量</p></div>
+      </header>
+      <div id="f3-chart"></div>
+      <div class="legend"><span><i class="sw-l"></i>出口：多付 t × Q</span><span><i class="sw-l sw-l--hull"></i>設廠：多付 F</span></div>
+      <div class="fig__ctrl">
+        <label for="f3-q">國外銷量 Q</label>
+        <input class="rng" id="f3-q" type="range" min="5" max="100" step="5" value="30">
+        <output for="f3-q" id="f3-qo">30<small>萬台</small></output>
+      </div>
+      <div class="fig__ctrl">
+        <label for="f3-t">每台的貿易成本 t</label>
+        <input class="rng" id="f3-t" type="range" min="10" max="80" step="10" value="40">
+        <output for="f3-t" id="f3-to">40<small>元</small></output>
+      </div>
+      <div class="fig__ctrl">
+        <label for="f3-f">設廠的固定成本 F</label>
+        <input class="rng" id="f3-f" type="range" min="1000" max="3500" step="500" value="2000">
+        <output for="f3-f" id="f3-fo">2,000<small>萬元</small></output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>出口要多付 t × Q</dt><dd id="f3-tq">1,200<small>萬元</small></dd></div>
+        <div class="stat"><dt>設廠要多付 F</dt><dd id="f3-fv">2,000<small>萬元</small></dd></div>
+        <div class="stat"><dt>門檻 F ÷ t</dt><dd id="f3-th">50<small>萬台</small></dd></div>
+        <div class="stat stat--hot"><dt>比較省的做法</dt><dd id="f3-pick">出口</dd></div>
+      </dl>
+      <figcaption>出口多付的貿易成本隨銷量變高，設廠的固定成本是一條平線。兩線交叉在門檻 Q = F ÷ t；銷量超過門檻，FDI 比出口划算。t 拉高，門檻左移；F 拉高，門檻右移。數字是為了說明而舉的例子。</figcaption>
+    </figure>
+
+    <p>課本因此說：FDI 集中在貿易成本高的產業；規模經濟重要、工廠很大的產業，比較常用出口。成本低的廠商賣得多，比較容易跨過門檻，所以<strong>跨國企業通常比同一國的其他廠商，甚至比出口廠商，規模更大、生產力更高</strong>。這接上了上一關：出口的廠商已經比較強，到國外設廠的更強。</p>
+    <p>垂直 FDI 的算法類似，只是比的東西換了：搬過去每台省下多少生產成本，乘上數量，夠不夠付設廠的固定成本 <i>F</i>。</p>
+
+    <div class="calc">
+      <p class="calc__label">算給你看（為了說明而舉的例子）</p>
+      <ol>
+        <li>組裝一台筆電，在台灣要 300 元人工，在越南要 120 元。每台省下 <code>300 − 120 = <b>180</b> 元</code></li>
+        <li>一年組裝 20 萬台，一年省下 <code>180 × 20 萬 = <b>3,600</b> 萬元</code></li>
+        <li>在越南設廠的固定成本是 2,000 萬元。<code>3,600 &gt; 2,000</code>，把組裝搬到越南划算，這就是垂直 FDI。</li>
+      </ol>
+    </div>
+
+    <h3 id="b2"><i>B2</i><span><span class="nb">自己做是 FDI，</span><span class="nb">交給別人做是外包</span></span></h3>
+    <p>到這裡為止，公司都是在國外<strong>自己</strong>開子公司生產。其實還有一條路：在國外找一家不相干的公司，簽約請它代工。這叫<strong>外包</strong>（<span class="t" lang="en">outsourcing</span>），也叫<strong>離岸生產</strong>（<span class="t" lang="en">offshoring</span>）。老師在這兩個字旁邊寫的中文是「外包、委外生產」和「離岸、境外生產」。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Foreign outsourcing or offshoring occurs when a firm contracts with an independent firm to produce in the foreign location.<span lang="zh-Hant">當一家廠商和一家獨立的廠商簽約，請它在國外生產，就是國外外包，也叫離岸生產。</span></blockquote>
+    </div>
+
+    <p>所以公司要做兩個決定。第一個是<strong>地點</strong>（<span class="t" lang="en">location</span>）：在國內還是國外生產。第二個是<strong>內部化</strong>（<span class="t" lang="en">internalization</span>）：這段生產要留在自己公司裡做（老師寫「In-house：內製」），還是交給另一家獨立的公司做。兩個決定一交叉，就是下面四種情況。</p>
+
+    <figure class="fig wide rv" id="fig4">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>4</b></span>
+        <div><h4><span class="nb">在哪裡做 × 誰來做，</span><span class="nb">FDI 只是其中一格</span></h4><p>點四個格子，看每一格叫什麼</p></div>
+      </header>
+      <div class="l10-quad" id="f4-quad" role="group" aria-label="地點和誰來做的四種組合">
+        <span class="l10-quad__h" aria-hidden="true"></span>
+        <span class="l10-quad__h"><span>自己公司做<small>internalization</small></span></span>
+        <span class="l10-quad__h"><span>交給獨立的別家公司<small>outsourcing</small></span></span>
+        <span class="l10-quad__r">國內</span>
+        <button type="button" data-v="hi" aria-pressed="false">自己的工廠自己做<small>in-house</small></button>
+        <button type="button" data-v="ho" aria-pressed="false">請國內的代工廠做</button>
+        <span class="l10-quad__r">國外</span>
+        <button type="button" data-v="fi" aria-pressed="false">在國外開子公司做<small>FDI</small></button>
+        <button type="button" data-v="fo" aria-pressed="true">和外國的獨立廠商簽約<small>foreign outsourcing</small></button>
+      </div>
+      <div class="l10-quad__out fig__note" id="f4-out" aria-live="polite"></div>
+      <figcaption>FDI 和國外外包都在國外生產，差別只在第二個決定：FDI 是自己擁有、控制國外的子公司，所以屬於內部化；外包是簽約請別人做，公司對那家廠商沒有所有權。</figcaption>
+    </figure>
+
+    <p>什麼時候寧可自己做？課本給了兩個理由：</p>
+    <ul class="dots">
+      <li><strong>技術移轉</strong>（<span class="t" lang="en">technology transfers</span>）：技術在同一家公司裡傳比較容易。專利權保護很弱，或技術很難包裝起來賣時，交給外人做很危險。</li>
+      <li><strong>垂直整合</strong>（<span class="t" lang="en">vertical integration</span>）：把上下游合在同一家公司，可以避免被供應商「敲竹槓」（<span class="t" lang="en">holdup problems</span>，老師寫的中文），也不用寫一份面面俱到的合約。反過來，獨立的供應商替很多家公司做，可以享受規模經濟，這是外包的好處。</li>
+    </ul>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p>外包和內部化是相反的兩件事。考卷寫 <span class="t" lang="en">Foreign outsourcing is an example of internalization</span> 或 <span class="t" lang="en">an example of foreign direct investment</span>，兩個都錯：外包是交給獨立的公司，既沒有留在自己公司裡，也沒有擁有國外的子公司。老師舉的 Apple 也可以這樣想：組裝交給鴻海這種獨立代工廠，嚴格說是外包；自己在國外開子公司組裝，才是垂直 FDI。</p>
+    </div>
+
+  </section>
+
+  <!-- ═════════ C ═════════ -->
+  <section class="part" id="part-c" data-label="C 題目怎麼變">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">C</span>
+      <p class="eyebrow">題目會怎麼變</p>
+      <h2><span class="nb">老師換個問法，</span><span class="nb">你要知道什麼</span></h2>
+    </header>
+    <p>這一節的題目幾乎都是定義題，老師變化的方法是換掉句子裡的一兩個詞：拿掉 <span class="t" lang="en">elements of</span>，答案就從 vertical 變成 horizontal；把問「叫什麼」改成問「受什麼影響」，答案就變成 trade costs 或 production costs。下面這個句子有三個地方可以換，先自己換換看。</p>
+
+    <figure class="fig wide rv morph" id="fig5">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>5</b></span>
+        <div><h4>題目變形器</h4><p>換掉句子裡藍色的三個詞</p></div>
+      </header>
+      <p class="morph__sent" lang="en">When a multinational affiliate replicates <b data-out="what">elements of a production process</b> in a foreign country it is called <b data-out="kind">vertical</b> foreign direct investment, and it is mainly driven by <b data-out="why">production cost differences</b>.</p>
+      <div class="morph__rows">
+        <div class="morph__row">
+          <span>複製了多少</span>
+          <div class="seg" role="group" aria-label="複製了多少" data-slot="what">
+            <button type="button" data-v="elements of a production process" aria-pressed="true" lang="en">elements of a production process</button>
+            <button type="button" data-v="production" aria-pressed="false" lang="en">production</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>哪一種</span>
+          <div class="seg" role="group" aria-label="哪一種 FDI" data-slot="kind">
+            <button type="button" data-v="vertical" aria-pressed="true" lang="en">vertical</button>
+            <button type="button" data-v="horizontal" aria-pressed="false" lang="en">horizontal</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>主要為了</span>
+          <div class="seg" role="group" aria-label="主要為了什麼" data-slot="why">
+            <button type="button" data-v="production cost differences" aria-pressed="true" lang="en">production cost differences</button>
+            <button type="button" data-v="trade costs" aria-pressed="false" lang="en">trade costs</button>
+          </div>
+        </div>
+      </div>
+      <div class="verdict is-true" aria-live="polite">
+        <span class="verdict__mark" aria-hidden="true">
+          <svg class="i-yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19.5 7"/></svg>
+          <svg class="i-no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6.5 6.5 17.5 17.5M17.5 6.5 6.5 17.5"/></svg>
+        </span>
+        <h5></h5><p></p>
+      </div>
+    </figure>
+
+    <div class="ways wide">
+      <article class="way rv">
+        <p class="way__no">換法 1</p>
+        <h4>拿掉兩個字</h4>
+        <p>圈題的前一題，只把 <span class="t" lang="en">elements of a production process</span> 換成 <span class="t" lang="en">production</span>。複製整個生產，答案變成 <span class="t" lang="en">horizontal</span>。</p>
+        <p class="src">老師練習題 Ch8 第 13 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 2</p>
+        <h4>換成問原因</h4>
+        <p>不問名字，問各受什麼影響。horizontal 看 <span class="t" lang="en">trade costs</span>，vertical 看 <span class="t" lang="en">production costs</span>。空格先 horizontal 再 vertical，前後顛倒的選項是陷阱。</p>
+        <p class="src">2025 期末考第 14 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 3</p>
+        <h4>換一種分法</h4>
+        <p>買外國公司 18% 的股份、在外國蓋新廠：都是 FDI，從美國看是 <span class="t" lang="en">outflows</span>；前者 <span class="t" lang="en">brownfield</span>，後者 <span class="t" lang="en">greenfield</span>。期末考版本的選項混進了 horizontal、vertical，那是另一種分法。</p>
+        <p class="src">老師練習題 Ch8 第 12 題、2025 期末考第 6 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 4</p>
+        <h4>換主角</h4>
+        <p>主角換成外包：交給外國的承包商（<span class="t" lang="en">foreign contractors</span>）做。它不是 internalization，也不是 FDI。期末考版本只少了一個選項。</p>
+        <p class="src">老師練習題 Ch8 第 15 題、2025 期末考第 15 題</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ D ═════════ -->
+  <section class="part" id="part-d" data-label="D 一頁整理">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">D</span>
+      <p class="eyebrow">一頁整理</p>
+      <h2>考前只看這一頁</h2>
+    </header>
+
+    <div class="sheet rv">
+      <ol>
+        <li><span class="t" lang="en">FDI</span>：一國的廠商直接控制或擁有另一國的子公司，持股 10% 以上就算。從投資的國家看是 <span class="t" lang="en">outflows</span>，從被投資的國家看是 <span class="t" lang="en">inflows</span>。</li>
+        <li><span class="t" lang="en">Horizontal</span>：子公司 <span class="t" lang="en">replicates the production process</span>，整套複製，為了靠近顧客、省 <span class="t" lang="en">trade costs</span>，多在已開發國家之間。</li>
+        <li><span class="t" lang="en">Vertical</span>：<span class="t" lang="en">production chain is broken up</span>，只搬一段（<span class="t" lang="en">elements</span>、<span class="t" lang="en">parts</span>），為了省 <span class="t" lang="en">production costs</span>，帶動流向開發中國家的 FDI。</li>
+        <li>水平 FDI 的取捨：<i>t</i> × <i>Q</i> &gt; <i>F</i>，也就是國外銷量 <i>Q</i> &gt; <i>F</i> ÷ <i>t</i> 時，設廠比出口划算。</li>
+        <li><span class="t" lang="en">Greenfield</span> 蓋新廠，<span class="t" lang="en">brownfield</span> 買控制股權（跨國併購）。<span class="t" lang="en">Outsourcing</span> 是交給外國的獨立廠商，和 <span class="t" lang="en">internalization</span>、FDI 都不一樣。</li>
+      </ol>
+    </div>
+
+    <p class="subhead wide">名詞解釋可以這樣寫</p>
+    <div class="terms wide">
+      <article class="term rv">
+        <h4 lang="en">Foreign direct investment (FDI)</h4>
+        <p class="term__zh">對外直接投資</p>
+        <p>一國的廠商直接控制或擁有另一國的子公司。持股 10% 以上就算，兩家合起來稱為跨國企業。</p>
+        <p class="en" lang="en">A firm in one country directly controls or owns a subsidiary in another country (at least 10% of the stock).</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Horizontal FDI</h4>
+        <p class="term__zh">水平對外直接投資</p>
+        <p>子公司在國外複製母公司的整套生產流程，為了靠近顧客、省貿易成本，多在已開發國家之間。</p>
+        <p class="en" lang="en">The affiliate replicates the production process abroad, to locate near customers and save trade costs.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Vertical FDI</h4>
+        <p class="term__zh">垂直對外直接投資</p>
+        <p>生產鏈被切開，一部分移到國外的子公司，主要由生產成本差異驅動。</p>
+        <p class="en" lang="en">The production chain is broken up and parts of it move abroad, driven by production cost differences.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Greenfield FDI / Brownfield FDI</h4>
+        <p class="term__zh">新廠投資／跨國併購</p>
+        <p>Greenfield 是在國外蓋一座新的生產設施；brownfield 是買下一家外國公司的控制股權，也就是跨國併購。</p>
+        <p class="en" lang="en">Greenfield FDI builds a new production facility abroad; brownfield FDI buys a controlling stake in a foreign firm.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Foreign outsourcing (offshoring)</h4>
+        <p class="term__zh">國外外包、離岸生產</p>
+        <p>和外國一家獨立的廠商簽約，請它在國外生產。公司不擁有它，所以不是 FDI。</p>
+        <p class="en" lang="en">A firm contracts with an independent firm to produce in a foreign location.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Internalization</h4>
+        <p class="term__zh">內部化</p>
+        <p>把交易和生產留在同一家公司裡做，不交給別家公司。理由包括技術移轉、垂直整合。</p>
+        <p class="en" lang="en">Keeping transactions and production within a single organization.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ E ═════════ -->
+  <section class="part" id="part-e" data-label="E 做題">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">E</span>
+      <p class="eyebrow">做題</p>
+      <h2><span class="nb">換你了：</span><span class="nb">1 題圈題，</span><span class="nb">4 題變化題</span></h2>
+    </header>
+
+    <div class="gate" id="gate">
+      <h3>都讀完了嗎</h3>
+      <p><span class="nb">題目是考卷上的英文原文，</span><span class="nb">可以隨時打開中文對照。</span><span class="nb">每答一題，會逐一解釋每個選項。</span></p>
+      <div class="gate__list">
+        <span class="src src--circled">老師圈題 1 題</span>
+        <span class="src">老師練習題 3 題</span>
+        <span class="src src--exam">2025 期末考 1 題</span>
+      </div>
+      <button class="btn" id="gate-btn" type="button">開始做題<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+
+    <div class="quiz" id="quiz" hidden></div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  內容依據 Krugman, Obstfeld and Melitz《International Economics: Theory and Policy》第 12 版第 8 章，以及老師的上課投影片與練習題。
+</footer>
+
+<script src="js/stops.js"></script>
+<script src="js/site.js"></script>
+<script src="js/figs.js"></script>
+<script src="js/l10.js"></script>
+</body>
+</html>

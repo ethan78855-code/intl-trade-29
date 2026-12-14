@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-ch="7">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2025 期末考｜去年的考卷，整份走一遍｜國貿通關</title>
+<meta name="description" content="2025 年國際貿易期末考整份考卷：20 題選擇題逐選項解析，5 個名詞解釋和 2 題畫圖題的英文作答示範。">
+<meta name="theme-color" content="#1D4ED8">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('gm29.theme'); } catch (e) {}
+  if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t;
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Big+Shoulders+Stencil+Display:wght@900&family=LXGW+WenKai+TC&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<style>
+/* 2025 期末考頁專用（class 一律 x25- 開頭） */
+
+/* 間距和行內 */
+.part > .x25-p { margin-top: 1.1em; }
+.part > .x25-top { margin-top: 30px; }
+.x25-swap[hidden] { display: none; }
+.x25-a { font-weight: 700; color: var(--box-ink); text-underline-offset: 4px; }
+
+/* 考卷原文 */
+.x25-paper {
+  margin-top: 26px;
+  margin-bottom: 26px;
+  padding: 18px 24px 22px;
+  border-left: 6px solid var(--hull);
+  border-radius: 4px 10px 10px 4px;
+  background: var(--paper);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.x25-paper__label { font-size: 13.5px; font-weight: 900; letter-spacing: .14em; color: var(--steel); }
+.x25-paper__list { margin-top: 8px; display: grid; gap: 14px; }
+.x25-paper [lang="en"] { font-family: var(--f-en); font-size: 18.5px; line-height: 1.6; }
+.x25-paper__zh { font-size: 15px; line-height: 1.8; color: var(--steel); }
+.x25-paper__terms { margin-top: 10px; display: grid; gap: 2px; font-family: var(--f-en); font-size: 18.5px; line-height: 1.6; letter-spacing: 0; }
+.x25-paper__sub { margin-top: 12px; display: grid; gap: 12px; padding-left: 18px; }
+
+/* 圖 2：20 題的章別 */
+.x25-chs { display: grid; gap: 8px; margin-top: 16px; }
+.x25-ch {
+  display: grid;
+  grid-template-columns: minmax(0, 236px) 62px minmax(0, 1fr);
+  align-items: center;
+  gap: 6px 16px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: var(--wash);
+}
+.x25-ch__name { display: flex; align-items: baseline; gap: 10px; font-size: 15px; font-weight: 700; line-height: 1.5; }
+.x25-ch__name b { flex: none; font-family: var(--f-code); font-weight: 800; font-size: 23px; letter-spacing: .02em; color: var(--box-ink); }
+.x25-ch__n { text-align: right; font-size: 13px; font-weight: 700; color: var(--steel); white-space: nowrap; }
+.x25-ch__n b { margin-right: 4px; font-family: var(--f-code); font-weight: 800; font-size: 30px; line-height: 1; color: var(--hull); }
+.x25-ch__qs { display: flex; flex-wrap: wrap; gap: 6px; }
+.x25-q {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 4px;
+  background: var(--box);
+  color: #fff;
+  font-family: var(--f-code);
+  font-weight: 800;
+  font-size: 19px;
+  line-height: 1;
+  transition: background .2s, color .2s;
+}
+[data-theme="dark"] .x25-q { color: #06122A; }
+.x25-q.is-off, [data-theme="dark"] .x25-q.is-off { background: transparent; color: var(--mist); box-shadow: inset 0 0 0 1.5px var(--line); }
+
+/* 名詞解釋的示範答案 */
+.more > .x25-lab { margin-top: 20px; font-size: 13.5px; font-weight: 900; letter-spacing: .14em; line-height: 1.6; color: var(--box-ink); }
+.more > summary + .x25-lab { margin-top: 4px; }
+.more > .x25-big { margin-top: 0; font-size: 25px; font-weight: 900; line-height: 1.5; }
+.more > .exam, .more > .x25-model { margin-top: 16px; }
+.x25-model { padding: 16px 20px 20px; border-radius: 10px; background: var(--paper); box-shadow: inset 0 0 0 2px var(--hull); }
+.part > .x25-model { margin-top: 14px; }
+.x25-model__label {
+  display: inline-block;
+  padding: 1px 10px;
+  border-radius: 4px;
+  background: var(--hull);
+  color: var(--fog);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .1em;
+  line-height: 1.7;
+}
+.x25-model p[lang="en"] { margin-top: 10px; font-family: var(--f-en); font-size: 18px; line-height: 1.7; }
+.x25-model p[lang="en"] + p[lang="en"] { margin-top: 8px; }
+.x25-model sub, .x25-model sup, .x25-sym sub, .x25-sym sup { font-size: .72em; line-height: 0; }
+
+/* 圖 6：兩排按鈕 */
+.x25-pick { display: grid; grid-template-columns: 122px minmax(0, 1fr); align-items: center; gap: 4px 12px; }
+.x25-pick + .x25-pick { margin-top: 8px; }
+.x25-pick > span { font-size: 14px; font-weight: 700; color: var(--steel); }
+.x25-pick .seg { justify-self: start; }
+.x25-pick + .split { margin-top: 16px; }
+.x25-pick .seg button[lang="en"] { font-family: var(--f-en); font-size: 16px; font-weight: 600; }
+
+/* 圖 7：練習題和考卷對照 */
+.x25-diff { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 16px; }
+.x25-diff__col { padding: 16px 18px 18px; border-radius: 10px; background: var(--wash); }
+.x25-diff__title { line-height: 1.4; }
+.x25-diff__stem { margin-top: 10px; font-family: var(--f-en); font-size: 17px; line-height: 1.55; overflow-wrap: anywhere; }
+.x25-diff__opts { margin-top: 12px; display: grid; gap: 6px; }
+.x25-diff__opts li {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr);
+  gap: 0 10px;
+  padding: 8px 12px 9px;
+  border-radius: 8px;
+  background: var(--paper);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.x25-diff__opts b { grid-row: 1 / span 2; font-family: var(--f-code); font-weight: 800; font-size: 20px; line-height: 1.25; color: var(--steel); }
+.x25-diff__opts span { font-family: var(--f-en); font-size: 16px; line-height: 1.5; }
+.x25-diff__opts small { grid-column: 2; margin-top: 2px; font-size: 12.5px; font-weight: 700; line-height: 1.6; letter-spacing: .04em; color: var(--steel); }
+.x25-diff__opts li.is-right { background: var(--go-tint); box-shadow: inset 0 0 0 1.5px var(--go); }
+.x25-diff__opts li.is-right b { color: var(--go); }
+.x25-diff__opts li.is-gone { background: transparent; box-shadow: none; outline: 1.5px dashed var(--line); outline-offset: -1.5px; }
+.x25-diff__opts li.is-gone span { color: var(--steel); }
+.x25-diff__opts li.is-new { box-shadow: inset 0 0 0 2px var(--box); }
+.x25-diff__opts li.is-new.is-right { box-shadow: inset 0 0 0 2px var(--go); }
+
+/* 20 題一覽表 */
+.x25-all table { min-width: 720px; }
+.x25-all td:nth-child(2), .x25-all td:nth-child(4) { text-align: left; }
+.x25-all td:last-child { white-space: nowrap; }
+
+/* 回首頁 */
+.x25-home { display: flex; justify-content: center; margin: 0 auto 34px; padding: 0 20px; }
+
+@media (max-width: 760px) {
+  .x25-diff { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 640px) {
+  .x25-paper { padding: 16px 18px 20px; }
+  .x25-paper [lang="en"], .x25-paper__terms { font-size: 17.5px; }
+  .x25-ch { grid-template-columns: minmax(0, 1fr) auto; }
+  .x25-ch__qs { grid-column: 1 / -1; }
+  .x25-pick { grid-template-columns: 1fr; }
+  .x25-pick .seg, .x25-seg { border-radius: 22px; }
+  .x25-pick .seg button { padding: 7px 14px; }
+  .x25-seg button { padding: 7px 12px; }
+  .x25-model { padding: 14px 16px 18px; }
+  .x25-model p[lang="en"] { font-size: 17px; }
+}
+</style>
+</head>
+<body data-page="exam">
+
+<div class="bar">
+  <a class="bar__brand" href="index.html"><span class="bar__glyph" aria-hidden="true"></span>國貿通關</a>
+  <div class="bar__where">
+    <span class="bar__stop">2025</span>
+    <span class="bar__part" id="bar-part">期末考</span>
+  </div>
+  <button class="bar__theme" id="theme-btn" type="button" aria-label="切換深色或淺色">
+    <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>
+    <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg>
+  </button>
+  <span class="bar__read" aria-hidden="true"></span>
+</div>
+
+<div class="hero-wrap">
+  <header class="boxhero">
+    <div class="boxhero__rail" aria-hidden="true"></div>
+    <div class="boxhero__body">
+      <div class="boxhero__code" aria-hidden="true">FINAL·2025<small>CH07 TO CH12</small></div>
+      <div>
+        <p class="boxhero__chips"><span class="chip chip--solid">2025 期末考</span><span class="chip chip--line">整份考卷，全英文</span></p>
+        <h1>去年的考卷，<br>整份走一遍</h1>
+        <p class="boxhero__sub">選擇、名詞解釋、畫圖<span lang="en">Final exam, 2025</span></p>
+        <dl class="plate">
+          <div><dt>選擇</dt><dd>20<small>題</small></dd></div>
+          <div><dt>名詞解釋</dt><dd>5<small>個</small></dd></div>
+          <div><dt>畫圖</dt><dd>2<small>題</small></dd></div>
+        </dl>
+      </div>
+      <svg class="boxhero__curve" viewBox="0 0 440 290" role="img" aria-label="滿分 100 分的分法：選擇題 60 分，名詞解釋 20 分，畫圖題 20 分。">
+        <text class="hc-cap" x="20" y="54">滿分 100 分怎麼分</text>
+        <g class="hc-pt"><rect class="hc-box--hot" x="20" y="72" width="232" height="112" rx="4"/><text class="hc-big hc-ink" x="136" y="148" text-anchor="middle">60</text></g>
+        <g class="hc-pt"><rect class="hc-box" x="260" y="72" width="76" height="112" rx="4"/><text class="hc-big" x="298" y="148" text-anchor="middle">20</text></g>
+        <g class="hc-pt"><rect class="hc-box" x="344" y="72" width="76" height="112" rx="4"/><text class="hc-big" x="382" y="148" text-anchor="middle">20</text></g>
+        <text class="hc-mid" x="136" y="218" text-anchor="middle">選擇題</text>
+        <text class="hc-mid" x="298" y="218" text-anchor="middle">名詞</text>
+        <text class="hc-mid" x="382" y="218" text-anchor="middle">畫圖</text>
+        <text class="hc-cap" x="136" y="244" text-anchor="middle">Multiple-Choice</text>
+        <text class="hc-cap" x="298" y="244" text-anchor="middle">Key Terms</text>
+        <text class="hc-cap" x="382" y="244" text-anchor="middle">Graphing</text>
+      </svg>
+    </div>
+    <div class="boxhero__rail" aria-hidden="true"></div>
+  </header>
+</div>
+
+<main class="lesson">
+
+  <section class="intro">
+    <p class="lead">這一頁是 2025 年期末考的整份考卷。考卷全部用英文出題，分成三大題：20 題選擇題、5 個名詞解釋、2 題畫圖題。<mark>先知道考卷長什麼樣子，再去讀 29 關，你會更清楚每一關要讀到多深。</mark></p>
+    <p>A 段只講配分和題目的來源，不會講到答案，還沒開始讀的時候就可以看。B、C、D 三段是考卷本身，建議等 29 關讀得差不多了再回來做：選擇題每一個選項都有解析，名詞解釋和畫圖題都有可以照著寫的英文示範。每一題都會連回教這個觀念的那一關。</p>
+    <div class="takeaway">
+      <h2>看完這一頁，你會</h2>
+      <ul>
+        <li>知道三大題各佔幾分，題目各自要你交出什麼</li>
+        <li>把 20 題選擇題做過一遍，每個選項對或錯的理由都看過</li>
+        <li>手上有 5 個名詞解釋和 2 題畫圖題的英文作答示範</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═════════ A ═════════ -->
+  <section class="part" id="part-a" data-label="A 考卷的樣子">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">A</span>
+      <p class="eyebrow">這份考卷長什麼樣</p>
+      <h2><span class="nb">三大題各佔幾分，</span><span class="nb">題目從哪裡來</span></h2>
+    </header>
+
+    <h3 id="a1"><i>A1</i>配分和作答方式</h3>
+    <p>考卷最上面有一行作答規定，接著是三大題。每一大題的標題後面都跟著一句說明，原文是這樣寫的：</p>
+
+    <div class="x25-paper">
+      <p class="x25-paper__label">考卷原文</p>
+      <ul class="x25-paper__list">
+        <li><p lang="en">Please use a blue or black ballpoint pen to fill your answers in the answer sheet.</p><p class="x25-paper__zh">請用藍色或黑色原子筆，把答案寫在答案卷上。</p></li>
+        <li><p lang="en">A. Multiple-Choice Questions (60%): Select the response that is most accurate and complete in accordance with the statement provided.</p><p class="x25-paper__zh">選擇題（60%）：依照題目的敘述，選出最正確、最完整的答案。</p></li>
+        <li><p lang="en">B. Key Terms (20%): Please provide a translation of the following terms into Chinese, accompanied by an explanation of their meaning in your own words.</p><p class="x25-paper__zh">名詞解釋（20%）：把下面的名詞翻成中文，再用自己的話解釋它的意思。</p></li>
+        <li><p lang="en">C. Graphing (20%): Please provide graphical representations of your responses.</p><p class="x25-paper__zh">畫圖題（20%）：作答時要畫出圖形。</p></li>
+      </ul>
+    </div>
+
+    <p>這幾句話裡，有三個地方直接決定你要怎麼作答：</p>
+    <ul class="dots">
+      <li>選擇題要選 <span class="t" lang="en">most accurate and complete</span> 的那一個，也就是最正確、最完整的。有的題目會出現只對一半的選項，例如第 12 題就有兩個，這時候要選整句都對的。</li>
+      <li>名詞解釋要交兩樣東西：<strong>中文翻譯</strong>，和 <span class="t" lang="en">in your own words</span>（用自己的話）寫的解釋。解釋要用中文還是英文，題目沒有寫。</li>
+      <li>畫圖題的說明是 <span class="t" lang="en">graphical representations</span>，答案裡要有圖。兩題的題號後面都標了 10%。</li>
+    </ul>
+
+    <figure class="fig wide rv" id="fig1">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>1</b></span>
+        <div><h4><span class="nb">選擇題佔 60 分，</span><span class="nb">但一題畫圖題就有 10 分</span></h4><p>按三個按鈕，分別看配分、題數、每一題的分數</p></div>
+      </header>
+      <div class="seg" role="group" aria-label="看哪一種數字" id="f1-view">
+        <button type="button" data-v="pts" aria-pressed="true">配分</button>
+        <button type="button" data-v="n" aria-pressed="false">題數</button>
+        <button type="button" data-v="each" aria-pressed="false">每題幾分</button>
+      </div>
+      <div id="f1-bars"></div>
+      <p class="fig__note" id="f1-note"></p>
+      <figcaption>配分和題數是考卷上寫的。「每題幾分」裡，畫圖題的 10 分是考卷上寫的；選擇題 3 分和名詞解釋 4 分，是假設同一大題裡每題一樣重算出來的，考卷沒有寫。</figcaption>
+    </figure>
+
+    <h3 id="a2"><i>A2</i>20 題選擇題出自哪幾章</h3>
+    <p>考卷上沒有標每一題出自哪一章。下面的章別，是拿每一題的內容去對投影片判斷出來的。</p>
+
+    <figure class="fig wide rv" id="fig2">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>2</b></span>
+        <div><h4><span class="nb">六章都有出題，</span><span class="nb">Ch8 和 Ch10 最多</span></h4><p>按按鈕切換，看練習題原題集中在哪幾章</p></div>
+      </header>
+      <div class="seg x25-seg" role="group" aria-label="看哪些題目" id="f2-src">
+        <button type="button" data-v="all" aria-pressed="true">全部 20 題</button>
+        <button type="button" data-v="ex" aria-pressed="false">練習題原題 7 題</button>
+        <button type="button" data-v="new" aria-pressed="false">其他 13 題</button>
+      </div>
+      <div class="x25-chs" id="f2-chs"></div>
+      <p class="fig__note" id="f2-note"></p>
+      <figcaption>一個方塊是一題，方塊裡的數字是考卷上的題號。章別是依題目內容判斷的，不是考卷上寫的。</figcaption>
+    </figure>
+
+    <h3 id="a3"><i>A3</i>和老師圈的 29 題是什麼關係</h3>
+    <p>20 題選擇題裡，有 7 題是老師練習題的原題。對照如下，最右邊一欄是今年老師有沒有圈這一題。</p>
+
+    <div class="tbl wide rv">
+      <table>
+        <thead>
+          <tr><th scope="col">考卷</th><th scope="col">老師練習題</th><th scope="col">今年有沒有圈</th><th scope="col">教這個觀念的關卡</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">第 5 題</th><td>Ch10 第 7 題</td><td class="flat">沒有</td><td><a class="x25-a" href="17.html">第 17 關</a></td></tr>
+          <tr><th scope="row">第 6 題</th><td>Ch8 第 12 題</td><td class="flat">沒有</td><td><a class="x25-a" href="10.html">第 10 關</a></td></tr>
+          <tr class="is-hot"><th scope="row">第 8 題</th><td>Ch7 第 10 題</td><td class="amb">有圈</td><td><a class="x25-a" href="05.html">第 5 關</a></td></tr>
+          <tr class="is-hot"><th scope="row">第 9 題</th><td>Ch9 第 7 題</td><td class="amb">有圈</td><td><a class="x25-a" href="11.html">第 11 關</a></td></tr>
+          <tr class="is-hot"><th scope="row">第 11 題</th><td>Ch10 第 10 題</td><td class="amb">有圈</td><td><a class="x25-a" href="19.html">第 19 關</a></td></tr>
+          <tr><th scope="row">第 13 題</th><td>Ch8 第 3 題</td><td class="flat">沒有</td><td><a class="x25-a" href="07.html">第 7 關</a></td></tr>
+          <tr><th scope="row">第 15 題</th><td>Ch8 第 15 題</td><td class="flat">沒有</td><td><a class="x25-a" href="10.html">第 10 關</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="x25-p">去年考出來的這 7 題練習題裡，有 3 題今年又被圈了，就是第 5、11、19 關的圈題。另外 4 題今年沒有圈，教它們的是第 7、10、17 關。</p>
+    <p>這 7 題沒有一題是一字不改照搬的：有的少了一個選項，有的選項換了位置。E 段會把練習題和考卷放在一起逐題對照。</p>
+    <p>剩下的 13 題不是練習題的原題。第 1 題是把一題練習題倒過來問，其他 12 題都對得到投影片上的句子或清單。</p>
+
+    <div class="key">
+      <p class="key__label">一句話記住</p>
+      <p>選擇 60 分，名詞解釋 20 分，畫圖 20 分。20 題選擇題裡，7 題是練習題原題，另外 13 題幾乎都從投影片來。</p>
+    </div>
+  </section>
+
+  <!-- ═════════ B ═════════ -->
+  <section class="part" id="part-b" data-label="B 選擇題">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">B</span>
+      <p class="eyebrow">選擇題 20 題</p>
+      <h2><span class="nb">照考卷的順序，</span><span class="nb">20 題做一遍</span></h2>
+    </header>
+    <p>下面是考卷上的 20 題選擇題。題幹和選項都是考卷的英文原文，選項的順序也和考卷一樣。每答一題，會逐一解釋每個選項為什麼對、為什麼錯，並告訴你可以回哪一關複習。</p>
+    <p>20 題做完會看到結果。有答錯的題目，可以只重做那幾題，那時候選項的順序會換過。</p>
+    <p>這 20 題的答案是自己解出來的，不是老師公布的版本。和老師講的不一樣的時候，以老師為準。</p>
+
+    <div class="gate x25-top" id="gate">
+      <h3>準備好就開始</h3>
+      <p><span class="nb">題目是考卷上的英文原文，</span><span class="nb">可以隨時打開中文對照。</span><span class="nb">每答一題，會逐一解釋每個選項。</span></p>
+      <div class="gate__list">
+        <span class="src src--exam">2025 期末考 20 題</span>
+      </div>
+      <button class="btn" id="gate-btn" type="button">開始做題<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+
+    <div class="quiz" id="quiz" hidden></div>
+  </section>
+
+  <!-- ═════════ C ═════════ -->
+  <section class="part" id="part-c" data-label="C 名詞解釋">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">C</span>
+      <p class="eyebrow">名詞解釋 5 個</p>
+      <h2><span class="nb">先自己寫，</span><span class="nb">再打開示範答案</span></h2>
+    </header>
+    <p>第二大題給了 5 個名詞，一共 20%。</p>
+
+    <div class="x25-paper">
+      <p class="x25-paper__label">考卷原文</p>
+      <p lang="en">B. Key Terms (20%): Please provide a translation of the following terms into Chinese, accompanied by an explanation of their meaning in your own words.</p>
+      <ol class="x25-paper__terms" lang="en">
+        <li>1. VER</li>
+        <li>2. Optimum Tariff</li>
+        <li>3. Environmental Kuznets Curve</li>
+        <li>4. Dumping</li>
+        <li>5. External economies of scale</li>
+      </ol>
+    </div>
+
+    <p>題目的要求是：翻成中文，再用自己的話解釋。所以每個名詞要寫兩樣，中文翻譯和解釋。下面每個名詞都先留一個問題讓你自己寫，寫完再打開示範答案。示範答案有四個部分：</p>
+    <ul class="dots">
+      <li><strong>中文翻譯</strong>：以老師在投影片上寫的譯名為準。</li>
+      <li><strong>用中文解釋</strong>：兩三句話，讓你先確定自己懂了。</li>
+      <li><strong>投影片原句和英文示範</strong>：題目要你用自己的話寫，所以示範的句子是把投影片的原句重新組過，關鍵字不換。</li>
+      <li><strong>要包含的要點</strong>：不管你用哪一種語言、怎麼組句子，這幾點都要寫到。</li>
+    </ul>
+
+    <h3 id="c1"><i>C1</i><span lang="en">VER</span></h3>
+    <p>考卷上只有三個字母。先拿紙筆寫寫看：VER 是哪三個字的縮寫，中文叫什麼，是誰在限制誰，多出來的利潤最後被誰拿走。</p>
+    <details class="more">
+      <summary>打開示範答案：VER</summary>
+      <p class="x25-lab">中文翻譯</p>
+      <p class="x25-big">自動出口設限</p>
+      <p>全名是 <span class="t" lang="en">voluntary export restraint</span>。「自動出口設限」是老師在投影片上寫的譯名；這個網站的第 15 關用的是另一個常見的譯名「自願出口設限」，指的是同一件事。</p>
+      <p class="x25-lab">用中文解釋</p>
+      <p>出口國自己限制賣到進口國的數量。它的效果和進口配額一樣：進口國買得到的量變少，價格上漲。不同的地方是，這個配額是出口國設的，而且通常是進口國要求的。價格上漲多出來的利潤（配額租），由外國的政府或廠商拿走，進口國的政府沒有收入。</p>
+      <div class="exam">
+        <p class="exam__label">課本投影片原句</p>
+        <blockquote lang="en">A voluntary export restraint works like an import quota, except that the quota is imposed by the exporting country rather than the importing country.<span lang="zh-Hant">自動出口設限的運作方式和進口配額一樣，只是配額由出口國設定，而不是進口國。</span></blockquote>
+        <blockquote lang="en">The profits or rents from this policy are earned by foreign governments or foreign producers.<span lang="zh-Hant">這個政策產生的利潤或租，由外國政府或外國生產者賺走。</span></blockquote>
+      </div>
+      <div class="x25-model">
+        <p class="x25-model__label">可以直接寫在考卷上</p>
+        <p lang="en">VER means voluntary export restraint (<span lang="zh-Hant">自動出口設限</span>). It works like an import quota, but the quota is imposed by the exporting country, usually at the request of the importing country. Foreigners sell a restricted quantity at an increased price, so the rents are earned by foreign governments or foreign producers, not by the importing country.</p>
+      </div>
+      <p class="x25-lab">寫的時候要包含</p>
+      <ul class="dots">
+        <li>全名 <span class="t" lang="en">voluntary export restraint</span> 和中文翻譯</li>
+        <li>效果像 <span class="t" lang="en">import quota</span>（進口配額）</li>
+        <li>配額是 <span class="t" lang="en">exporting country</span> 設的，通常是 <span class="t" lang="en">importing country</span> 要求的</li>
+        <li><span class="t" lang="en">rents</span> 歸外國，所以進口國的整體福利下降（課本 Table 9-1）</li>
+      </ul>
+      <p>老師在這張投影片上寫的例子是「1984 美日半導體自動出口設限協定」。</p>
+    </details>
+    <p class="x25-p">還寫不出來的話，回 <a class="x25-a" href="15.html">第 15 關 自願出口設限</a> 從頭讀一次。</p>
+
+    <h3 id="c2"><i>C2</i><span lang="en">Optimum Tariff</span></h3>
+    <p>先寫寫看：中文叫什麼，哪一種國家才談得上最適的關稅，關稅為什麼不是越高越好。</p>
+    <details class="more">
+      <summary>打開示範答案：Optimum Tariff</summary>
+      <p class="x25-lab">中文翻譯</p>
+      <p class="x25-big">最適關稅</p>
+      <p class="x25-lab">用中文解釋</p>
+      <p>讓一個國家的福利達到最大的那個關稅稅率。大國課關稅會壓低進口品在世界市場上的價格，得到<strong>貿易條件利得</strong>（<span class="t" lang="en">terms of trade gain</span>）；同時也扭曲了生產和消費，造成<strong>效率損失</strong>（<span class="t" lang="en">efficiency loss</span>）。關稅很低的時候，利得比損失大，福利比自由貿易時高。關稅繼續提高，效率損失增加得比較快，福利開始下降；高到完全沒有進口的時候，福利比自由貿易還低。最適關稅就在這兩頭之間。</p>
+      <p>小國壓不動世界價格，沒有貿易條件利得，課關稅只有損失，所以這個名詞講的是大國。</p>
+      <div class="exam">
+        <p class="exam__label">課本投影片原句</p>
+        <blockquote lang="en">For a “large” country, a tariff lowers the price of imports in world markets and generates a terms of trade gain.<span lang="zh-Hant">對「大」國來說，關稅會壓低進口品在世界市場上的價格，產生貿易條件利得。</span></blockquote>
+        <blockquote lang="en">A tariff rate that completely prohibits imports leaves a country worse off, but tariff rate t<sub>O</sub> may exist that maximizes national welfare: an optimum tariff.<span lang="zh-Hant">完全禁絕進口的關稅稅率會讓一國變差，但可能存在一個讓國家福利最大的稅率 t<sub>O</sub>，那就是最適關稅。</span></blockquote>
+      </div>
+      <div class="x25-model">
+        <p class="x25-model__label">可以直接寫在考卷上</p>
+        <p lang="en">The optimum tariff (<span lang="zh-Hant">最適關稅</span>) is the tariff rate that maximizes national welfare. For a large country, a tariff lowers the price of imports in world markets and generates a terms of trade gain. When the tariff is small, this gain exceeds the efficiency loss from distortions in production and consumption, so national welfare increases. When the tariff is too high, the efficiency loss exceeds the terms of trade gain, and a tariff that completely prohibits imports leaves the country worse off. The optimum tariff is the rate in between at which national welfare is highest.</p>
+      </div>
+      <p class="x25-lab">寫的時候要包含</p>
+      <ul class="dots">
+        <li>定義：讓 <span class="t" lang="en">national welfare</span> 最大的關稅稅率</li>
+        <li>主角是 <span class="t" lang="en">large country</span>，因為大國才有 <span class="t" lang="en">terms of trade gain</span></li>
+        <li>兩股力量：<span class="t" lang="en">terms of trade gain</span> 和 <span class="t" lang="en">efficiency loss</span></li>
+        <li>關稅太高，高到 <span class="t" lang="en">prohibits imports</span>，反而比自由貿易差</li>
+        <li>有時間的話，把下面圖 3 的形狀畫出來，標出最適關稅和禁止性關稅</li>
+      </ul>
+    </details>
+
+    <figure class="fig wide rv" id="fig3">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>3</b></span>
+        <div><h4><span class="nb">關稅從 0 往上加，</span><span class="nb">大國的福利先升後降</span></h4><p>拉滑桿，或直接在圖上左右拖曳</p></div>
+      </header>
+      <div id="f3-chart"></div>
+      <div class="fig__ctrl">
+        <label for="f3-t">每單位關稅</label>
+        <input class="rng" id="f3-t" type="range" min="0" max="7" step="1" value="1">
+        <output for="f3-t" id="f3-to">1</output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>貿易條件利得</dt><dd id="f3-e">+2.5</dd></div>
+        <div class="stat"><dt>效率損失</dt><dd id="f3-bd">−0.25</dd></div>
+        <div class="stat stat--hot"><dt>福利的變化</dt><dd id="f3-w">+2.25</dd></div>
+      </dl>
+      <p class="fig__note" id="f3-note"></p>
+      <figcaption>縱軸是和自由貿易相比，福利多了或少了多少。形狀和課本 Figure 10-2 一樣：先升，過了最適關稅之後下降，到禁止性關稅之後變成水平線。課本的圖沒有數字；這裡的數字是為了說明而舉的例子，和 D 段圖 6 是同一個例子，所以最適關稅剛好是 2，禁止性關稅是 6。</figcaption>
+    </figure>
+    <p>這個名詞在 <a class="x25-a" href="17.html">第 17 關 最適關稅</a> 從頭教。</p>
+
+    <h3 id="c3"><i>C3</i><span lang="en">Environmental Kuznets Curve</span></h3>
+    <p>先寫寫看：中文叫什麼，這條曲線的兩個軸各是什麼，形狀長什麼樣，為什麼會是這個形狀。</p>
+    <details class="more">
+      <summary>打開示範答案：Environmental Kuznets Curve</summary>
+      <p class="x25-lab">中文翻譯</p>
+      <p class="x25-big">環境顧志耐曲線</p>
+      <p>「顧志耐」是老師在投影片上寫的譯名。<span lang="en">Kuznets</span> 是人名，也有人音譯成「庫茲涅茨」。</p>
+      <p class="x25-lab">用中文解釋</p>
+      <p>一條倒 U 型的曲線，橫軸是每人所得，縱軸是環境破壞。窮國開始變富的時候，生產得更多，消費得更多，環境破壞跟著增加。所得高到一個程度之後，人們願意花錢換更嚴格的環境保護，環境破壞開始減少。兩段接起來，就是先上升、後下降的倒 U 型。</p>
+      <div class="exam">
+        <p class="exam__label">課本投影片原句</p>
+        <blockquote lang="en">As poor countries grow richer, possibly partly due to trade, they produce more and can consume more, leading to more environmental degradation.<span lang="zh-Hant">窮國變富的時候（可能有一部分是因為貿易），生產得更多，也能消費得更多，造成更多的環境破壞。</span></blockquote>
+        <blockquote lang="en">But as countries grow richer, they want to pay for more stringent environment protection.<span lang="zh-Hant">但是國家變得更富有之後，會願意花錢換更嚴格的環境保護。</span></blockquote>
+      </div>
+      <div class="x25-model">
+        <p class="x25-model__label">可以直接寫在考卷上</p>
+        <p lang="en">The environmental Kuznets curve (<span lang="zh-Hant">環境顧志耐曲線</span>) is an inverted U-shaped relationship between environmental degradation and income per person. As poor countries grow richer, they produce more and consume more, which leads to more environmental degradation. But as countries grow even richer, they want to pay for more stringent environmental protection, so environmental degradation falls.</p>
+      </div>
+      <p class="x25-lab">寫的時候要包含</p>
+      <ul class="dots">
+        <li>形狀：<span class="t" lang="en">inverted U-shaped</span>（倒 U 型）</li>
+        <li>兩個軸：<span class="t" lang="en">environmental degradation</span> 和 <span class="t" lang="en">income per person</span></li>
+        <li>上升的原因：<span class="t" lang="en">produce more, consume more</span></li>
+        <li>下降的原因：願意花錢換 <span class="t" lang="en">more stringent</span> 的環境保護</li>
+        <li>有時間的話，把下面圖 4 的形狀畫出來，兩個軸和倒 U 一次就交代清楚</li>
+      </ul>
+    </details>
+
+    <figure class="fig wide rv" id="fig4">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>4</b></span>
+        <div><h4><span class="nb">所得越來越高，</span><span class="nb">環境破壞先增加、後減少</span></h4><p>拉滑桿，或直接在圖上左右拖曳，讓黃點沿著曲線走</p></div>
+      </header>
+      <div id="f4-chart"></div>
+      <div class="fig__ctrl">
+        <label for="f4-x">每人所得</label>
+        <input class="rng" id="f4-x" type="range" min="0.6" max="9.4" step="0.2" value="2">
+        <output for="f4-x" id="f4-xo">偏低</output>
+      </div>
+      <p class="fig__note" id="f4-note"></p>
+      <figcaption>形狀照課本 Figure 12-3 畫，圖上沒有數字，A、B、C、D 也是課本圖上的四個點。老師在這張圖旁邊寫了：A、B 是以前的台灣，C、D 是現在的台灣。</figcaption>
+    </figure>
+    <p>這條曲線在 <a class="x25-a" href="29.html">第 29 關 貿易與勞動標準</a> 會和環境議題一起教。</p>
+
+    <h3 id="c4"><i>C4</i><span lang="en">Dumping</span></h3>
+    <p>先寫寫看：中文叫什麼，是哪兩個價格在比，要有哪兩個條件才做得到。</p>
+    <details class="more">
+      <summary>打開示範答案：Dumping</summary>
+      <p class="x25-lab">中文翻譯</p>
+      <p class="x25-big">傾銷</p>
+      <p class="x25-lab">用中文解釋</p>
+      <p>廠商把出口品的價格訂得比同樣的東西在國內賣的價格低。它是<strong>價格歧視</strong>（<span class="t" lang="en">price discrimination</span>）的一種，也就是同樣的商品向不同的顧客收不同的價格。要做得到有兩個條件：市場是不完全競爭，廠商有能力影響價格；國內外的市場是分開的，買的人沒辦法在便宜的市場買了，再拿到貴的市場去賣。</p>
+      <p>大多數國家把傾銷看成「不公平」的貿易行為，進口國的政府可以課<strong>反傾銷稅</strong>（<span class="t" lang="en">anti-dumping duty</span>）。</p>
+      <div class="exam">
+        <p class="exam__label">課本投影片原句</p>
+        <blockquote lang="en">Dumping is the practice of charging a lower price for exported goods than for goods sold domestically.<span lang="zh-Hant">傾銷是指出口品的訂價比在國內販售的商品低。</span></blockquote>
+        <blockquote lang="en">Dumping is an example of price discrimination: the practice of charging different customers different prices.<span lang="zh-Hant">傾銷是價格歧視的一個例子：向不同的顧客收取不同的價格。</span></blockquote>
+      </div>
+      <div class="x25-model">
+        <p class="x25-model__label">可以直接寫在考卷上</p>
+        <p lang="en">Dumping (<span lang="zh-Hant">傾銷</span>) is the practice of charging a lower price for exported goods than for the same goods sold domestically. It is an example of price discrimination: charging different customers different prices. Dumping can occur only if there is imperfect competition, so that firms are able to influence market prices, and if markets are segmented, so that goods cannot easily be bought in one market and resold in another. Most countries regard dumping as an “unfair” trade practice and may impose an anti-dumping duty.</p>
+      </div>
+      <p class="x25-lab">寫的時候要包含</p>
+      <ul class="dots">
+        <li>比的是兩個價格：出口的價格比國內的價格低</li>
+        <li>它是 <span class="t" lang="en">price discrimination</span> 的一種</li>
+        <li>兩個條件：<span class="t" lang="en">imperfect competition</span>，以及 <span class="t" lang="en">markets are segmented</span>（市場被區隔開）</li>
+        <li>多寫一句更完整：各國把它看成 <span class="t" lang="en">“unfair” trade practice</span>，對策是 <span class="t" lang="en">anti-dumping duty</span></li>
+      </ul>
+      <p>老師在這張投影片上寫的例子，是教科書的美國版和國際版（<span lang="en">U.S. vs. International Edition textbook</span>）。</p>
+    </details>
+    <p class="x25-p">這個名詞在 <a class="x25-a" href="09.html">第 9 關 貿易成本與出口決策</a> 從頭教。</p>
+
+    <h3 id="c5"><i>C5</i><span lang="en">External economies of scale</span></h3>
+    <p>先寫寫看：中文叫什麼，成本看的是誰的規模，這種產業裡的廠商通常是大還是小。</p>
+    <details class="more">
+      <summary>打開示範答案：External economies of scale</summary>
+      <p class="x25-lab">中文翻譯</p>
+      <p class="x25-big">外部規模經濟</p>
+      <p class="x25-lab">用中文解釋</p>
+      <p>每單位產出的成本取決於整個產業的規模，不是個別廠商的規模。同一個產業的廠商集中在一起，產業越大，每一家的成本都越低，就算每一家自己都很小。所以這種產業通常由很多小廠商組成，而且是完全競爭。成本下降的來源有三個：專業化的設備或服務、勞動的匯集、知識外溢。</p>
+      <div class="exam">
+        <p class="exam__label">課本投影片原句</p>
+        <blockquote lang="en">External economies of scale occur when cost per unit of output depends on the size of the industry.<span lang="zh-Hant">每單位產出的成本取決於產業的規模時，就有外部規模經濟。</span></blockquote>
+        <blockquote lang="en">An industry where economies of scale are purely external will typically consist of many small firms and be perfectly competitive.<span lang="zh-Hant">規模經濟純粹來自外部的產業，通常由許多小廠商組成，而且是完全競爭。</span></blockquote>
+      </div>
+      <div class="x25-model">
+        <p class="x25-model__label">可以直接寫在考卷上</p>
+        <p lang="en">External economies of scale (<span lang="zh-Hant">外部規模經濟</span>) occur when the cost per unit of output depends on the size of the industry, not on the size of any one firm. When an industry is large and concentrated in one location, costs fall for every firm, even if each firm remains small. So the industry typically consists of many small firms and is perfectly competitive. The sources are specialized equipment or services, labor pooling, and knowledge spillovers. An example is the semiconductor industry in Silicon Valley.</p>
+      </div>
+      <p class="x25-lab">寫的時候要包含</p>
+      <ul class="dots">
+        <li><span class="t" lang="en">cost per unit</span> 看的是 <span class="t" lang="en">size of the industry</span>。對照：<span class="t" lang="en">internal</span> 看的是 <span class="t" lang="en">size of a firm</span></li>
+        <li>產業的樣子：<span class="t" lang="en">many small firms</span>，<span class="t" lang="en">perfectly competitive</span></li>
+        <li>三個來源：<span class="t" lang="en">specialized equipment or services</span>、<span class="t" lang="en">labor pooling</span>、<span class="t" lang="en">knowledge spillovers</span></li>
+        <li>舉一個例子：課本舉的是 <span class="t" lang="en">Silicon Valley</span> 的半導體產業；老師在投影片上寫的例子是台灣的竹科、中科、南科</li>
+      </ul>
+    </details>
+    <p class="x25-p">定義在 <a class="x25-a" href="01.html">第 1 關 規模經濟</a>，它和完全競爭的關係在 <a class="x25-a" href="02.html">第 2 關 外部規模經濟與完全競爭</a>，三個來源在 <a class="x25-a" href="03.html">第 3 關 產業聚集的三個來源</a>。</p>
+  </section>
+
+  <!-- ═════════ D ═════════ -->
+  <section class="part" id="part-d" data-label="D 畫圖題">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">D</span>
+      <p class="eyebrow">畫圖題 2 題</p>
+      <h2><span class="nb">一題算數字，</span><span class="nb">一題認面積</span></h2>
+    </header>
+    <p>第三大題的說明只有一句：<span class="t" lang="en">Please provide graphical representations of your responses.</span> 兩題各 10%。第 1 題給了供給和需求的式子，要你算；第 2 題附了一張沒有數字的圖，要你用圖上的面積說明。</p>
+
+    <h3 id="d1"><i>D1</i>第 1 題：小國的出口補貼</h3>
+
+    <div class="x25-paper">
+      <p class="x25-paper__label">考卷原文</p>
+      <p lang="en">1. (10%) Consider a perfectly competitive market of steel in a small country. The inverse supply function is P = Q, and the inverse demand function is P = 10 - Q. The world price of steel is P = 7.</p>
+      <p class="x25-paper__zh">考慮一個小國的鋼鐵市場，市場是完全競爭。反供給函數是 P = Q，反需求函數是 P = 10 − Q。鋼鐵的世界價格是 P = 7。</p>
+      <ul class="x25-paper__sub">
+        <li><p lang="en">A) Please calculate the social welfare.</p><p class="x25-paper__zh">請計算社會福利。</p></li>
+        <li><p lang="en">B) Now, when the government of this small country imposes an export subsidy of 1 (S = 1). What is the quantity of export (with the export subsidy)?</p><p class="x25-paper__zh">現在這個小國的政府實施每單位 1 的出口補貼（S = 1）。有出口補貼的時候，出口量是多少？</p></li>
+        <li><p lang="en">C) Based on the part B), please calculate the consumer surplus, producer surplus, subsidy expenditure, and social welfare.</p><p class="x25-paper__zh">根據 B)，請計算消費者剩餘、生產者剩餘、補貼支出和社會福利。</p></li>
+        <li><p lang="en">D) Does this policy increase or decrease the country's total welfare? Why?</p><p class="x25-paper__zh">這個政策讓這個國家的總福利增加還是減少？為什麼？</p></li>
+      </ul>
+    </div>
+
+    <p>動筆之前，先把題目裡的四個詞看懂：</p>
+    <ul class="dots">
+      <li><span class="t" lang="en">inverse supply function</span>（反供給函數）是把價格寫成數量的函數。P = Q 的意思是價格多少，廠商就願意賣多少。<span class="t" lang="en">inverse demand function</span>（反需求函數）P = 10 − Q，倒過來寫就是 Q = 10 − P。</li>
+      <li>先確認這個國家是出口國。不貿易的時候，供給等於需求：Q = 10 − Q，得到 Q = 5，P = 5。世界價格 7 比 5 高，廠商想賣到國外，所以是出口國。</li>
+      <li><span class="t" lang="en">small country</span>（小國）：這個國家賣多賣少，都不會改變世界價格。補貼前後，世界價格都是 7。</li>
+      <li><strong>社會福利</strong>（<span class="t" lang="en">social welfare</span>）＝ 消費者剩餘 ＋ 生產者剩餘。有補貼的時候，還要減掉政府付出去的補貼。</li>
+    </ul>
+
+    <figure class="fig wide rv steps" id="fig5">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>5</b></span>
+        <div><h4><span class="nb">補貼 1 之後，</span><span class="nb">社會福利從 29 降到 28</span></h4><p>按「下一步」，照 A、B、C、D 四個小題的順序看</p></div>
+      </header>
+      <div class="plot-host x25-swap" id="f5-chart"></div>
+      <div class="split x25-swap" id="f5-zoom" hidden>
+        <div class="plot-host" id="f5-zoom-chart"></div>
+        <div id="f5-bars"></div>
+      </div>
+      <div class="legend x25-swap" id="f5-leg-a"><span><i class="sw-box"></i>消費者剩餘 CS</span><span><i class="sw-mist"></i>生產者剩餘 PS</span><span><i class="sw-buoy"></i>補貼支出</span></div>
+      <div class="legend x25-swap" id="f5-leg-z" hidden><span><i class="sw-box"></i>a 從消費者轉給生產者</span><span><i class="sw-stop"></i>b、d 沒有人拿到</span><span><i class="sw-buoy"></i>c 從政府轉給生產者</span></div>
+      <ol class="steps__list">
+        <li><b>A）沒有補貼：社會福利是 29</b>價格就是世界價格 7。國內廠商生產 7，國內的人只買 3，多出來的 4 出口。消費者剩餘是需求線下面、價格上面的三角形，4.5；生產者剩餘是價格下面、供給線上面的三角形，24.5。兩個加起來是 29。</li>
+        <li><b>B）補貼 1：出口量變成 6</b>每出口 1 單位，政府多給 1，廠商出口一單位實際收到 7 + 1 = 8。國內的買家出不到 8，廠商就寧可出口，所以國內價格也漲到 8。價格 8 的時候生產 8，國內只買 2，出口 8 − 2 = 6。</li>
+        <li><b>C）補貼之後：CS 是 2，PS 是 32，補貼支出 6</b>消費者剩餘縮成 2，生產者剩餘變成 32。黃色的長方形是政府付的補貼：每單位 1，乘上出口量 6，一共 6。社會福利 = 2 + 32 − 6 = 28。</li>
+        <li><b>D）少掉的 1，就是 b 和 d 兩個三角形</b>把價格 7 到 8 這一段放大。消費者少了 a + b，生產者多了 a + b + c，政府付了 b + c + d。全部加起來，a 和 c 只是從一方轉到另一方，b 和 d 沒有任何人拿到：b 是消費扭曲 0.5，d 是生產扭曲 0.5。</li>
+      </ol>
+      <div class="steps__nav"><button type="button" data-dir="-1">上一步</button><span class="steps__count">1 / 4</span><button type="button" data-dir="1">下一步</button></div>
+      <figcaption>前三步是從 0 開始的完整圖。最後一步把價格 7 到 8 附近放大，縱軸從 5.5 開始，a、b、c、d 四塊才看得清楚。面積的代號照課本 Figure 9-11；課本那張圖畫的是大國，多了 e、f、g 三塊，小國沒有。</figcaption>
+    </figure>
+
+    <p>下面把四個小題的算式和英文作答各寫一次。算式裡的 ½ × 底 × 高，就是三角形的面積。</p>
+
+    <div class="calc">
+      <p class="calc__label">A）沒有補貼時的社會福利</p>
+      <ol>
+        <li>沒有補貼，國內價格就是世界價格。<code>P = <b>7</b></code></li>
+        <li>把 7 代進供給和需求。<code>Q<sub>S</sub> = 7，Q<sub>D</sub> = 10 − 7 = 3，出口 = 7 − 3 = <b>4</b></code></li>
+        <li>消費者剩餘：底是買的量 3，高是 10 − 7。<code>CS = ½ × 3 × (10 − 7) = <b>4.5</b></code></li>
+        <li>生產者剩餘：底是賣的量 7，高是 7 − 0。<code>PS = ½ × 7 × 7 = <b>24.5</b></code></li>
+        <li>兩個加起來。<code>W = CS + PS = 4.5 + 24.5 = <b>29</b></code></li>
+      </ol>
+    </div>
+    <div class="x25-model">
+      <p class="x25-model__label">A）英文作答示範</p>
+      <p lang="en">Under free trade the domestic price equals the world price, P = 7. Quantity supplied is 7 and quantity demanded is 3, so the country exports 4.</p>
+      <p lang="en">CS = ½ × 3 × (10 − 7) = 4.5. PS = ½ × 7 × 7 = 24.5. Social welfare = CS + PS = 29.</p>
+    </div>
+
+    <div class="calc">
+      <p class="calc__label">B）有補貼時的出口量</p>
+      <ol>
+        <li>出口一單位，廠商收到世界價格加補貼。<code>7 + 1 = <b>8</b></code></li>
+        <li>國內價格跟著漲到 8，把 8 代進供給和需求。<code>Q<sub>S</sub> = 8，Q<sub>D</sub> = 10 − 8 = 2</code></li>
+        <li>生產的減掉國內買的，就是出口。<code>出口 = 8 − 2 = <b>6</b></code></li>
+      </ol>
+    </div>
+    <div class="x25-model">
+      <p class="x25-model__label">B）英文作答示範</p>
+      <p lang="en">With an export subsidy of 1, producers receive 7 + 1 = 8 for each unit exported, so the domestic price rises to 8. The world price stays at 7 because the country is small.</p>
+      <p lang="en">Quantity supplied is 8 and quantity demanded is 2. The quantity of exports is 8 − 2 = 6.</p>
+    </div>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p>補貼之後，國內的價格是 8，不是 7。消費者剩餘和生產者剩餘都要用 8 去算。世界價格 7 只用來算補貼前的情況。</p>
+    </div>
+
+    <div class="calc">
+      <p class="calc__label">C）補貼之後的四個數字</p>
+      <ol>
+        <li>消費者剩餘：底是 2，高是 10 − 8。<code>CS = ½ × 2 × (10 − 8) = <b>2</b></code></li>
+        <li>生產者剩餘：底是 8，高是 8。<code>PS = ½ × 8 × 8 = <b>32</b></code></li>
+        <li>補貼支出：每單位補貼乘上出口量。<code>1 × 6 = <b>6</b></code></li>
+        <li>社會福利要減掉政府付的補貼。<code>W = 2 + 32 − 6 = <b>28</b></code></li>
+      </ol>
+    </div>
+    <div class="x25-model">
+      <p class="x25-model__label">C）英文作答示範</p>
+      <p lang="en">At the domestic price of 8: CS = ½ × 2 × (10 − 8) = 2. PS = ½ × 8 × 8 = 32. Subsidy expenditure = 1 × 6 = 6.</p>
+      <p lang="en">Social welfare = CS + PS − subsidy expenditure = 2 + 32 − 6 = 28.</p>
+    </div>
+
+    <div class="calc">
+      <p class="calc__label">D）福利增加還是減少</p>
+      <ol>
+        <li>比較補貼前後。<code>28 − 29 = <b>−1</b></code></li>
+        <li>拆成三方來看：消費者 2 − 4.5，生產者 32 − 24.5，政府付 6。<code>−2.5 + 7.5 − 6 = <b>−1</b></code></li>
+        <li>這個 1 是兩個三角形，底和高都是 1。<code>消費扭曲 b = ½ × 1 × 1 = 0.5，生產扭曲 d = ½ × 1 × 1 = 0.5</code></li>
+      </ol>
+    </div>
+    <div class="x25-model">
+      <p class="x25-model__label">D）英文作答示範</p>
+      <p lang="en">The export subsidy decreases the country's total welfare from 29 to 28, a loss of 1.</p>
+      <p lang="en">Consumers lose 2.5 because the domestic price rises from 7 to 8. Producers gain 7.5. The government pays 6 for the subsidy. The producers' gain is smaller than the consumers' loss plus the subsidy expenditure.</p>
+      <p lang="en">The net loss of 1 is the efficiency loss: a consumption distortion of 0.5, because consumers consume too little, and a production distortion of 0.5, because producers produce too much. Since the country is small, the world price does not change.</p>
+    </div>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">An export subsidy raises the price in the exporting country, decreasing its consumer surplus (consumers worse off) and increasing its producer surplus (producers better off).<span lang="zh-Hant">出口補貼會提高出口國的國內價格，使消費者剩餘減少（消費者變差），生產者剩餘增加（生產者變好）。</span></blockquote>
+      <blockquote lang="en">An export subsidy damages national welfare.<span lang="zh-Hant">出口補貼會損害國家福利。</span></blockquote>
+      <p>你算出來的數字，剛好就是這兩句話：消費者少 2.5，生產者多 7.5，全國少 1。</p>
+    </div>
+
+    <p>題目要的是有圖的答案。畫的時候，圖上至少要有這些東西：</p>
+    <ul class="dots">
+      <li>兩條線：往右上的 S（P = Q）和往右下的 D（P = 10 − Q），交點在 Q = 5、P = 5</li>
+      <li>兩條水平的價格線：世界價格 7，和補貼後的國內價格 8</li>
+      <li>橫軸上的四個數量：2、3、7、8</li>
+      <li>把消費者剩餘、生產者剩餘、補貼支出的範圍標出來，再標出 b 和 d 兩個三角形</li>
+    </ul>
+    <p class="x25-p">這一題在 <a class="x25-a" href="14.html">第 14 關 出口補貼</a> 會從頭教一次。</p>
+
+    <h3 id="d2"><i>D2</i>第 2 題：大國的關稅</h3>
+
+    <div class="x25-paper">
+      <p class="x25-paper__label">考卷原文</p>
+      <p lang="en">2. (10%) Please use the following graph to explain how the import tariff may affect consumer surplus, producer surplus, and total surplus in a large country. Also, point out the areas representing consumption distortion, production distortion, and TOT gain.</p>
+      <p class="x25-paper__zh">請用下面這張圖，說明進口關稅在大國可能怎麼影響消費者剩餘、生產者剩餘和總剩餘。另外，指出代表消費扭曲、生產扭曲和貿易條件利得（TOT gain）的面積。</p>
+    </div>
+
+    <p>題目附的圖就是課本的 Figure 9-9，圖上沒有任何數字，只有符號。所以這一題不用算，要做兩件事：用面積說明三個「剩餘」怎麼變，再指出三塊有名字的面積。先把圖上的符號認清楚：</p>
+    <ul class="dots x25-sym">
+      <li>P<sub>W</sub>：自由貿易時的世界價格。</li>
+      <li>P<sub>T</sub>：課關稅之後，本國國內的價格，比 P<sub>W</sub> 高。</li>
+      <li>P<sub>T</sub>*：課關稅之後，外國出口商收到的價格，比 P<sub>W</sub> 低。P<sub>T</sub> 和 P<sub>T</sub>* 的差就是關稅。</li>
+      <li>S<sup>1</sup> 到 S<sup>2</sup>：本國的產量增加。D<sup>1</sup> 到 D<sup>2</sup>：本國的消費量減少。</li>
+      <li>Q<sub>T</sub> = D<sup>2</sup> − S<sup>2</sup>：課關稅之後的進口量。</li>
+    </ul>
+
+    <figure class="fig wide rv" id="fig6">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>6</b></span>
+        <div><h4><span class="nb">大國課關稅，</span><span class="nb">總剩餘的變化是 e − (b + d)</span></h4><p>按上面兩排按鈕，一次只看一方或一塊面積；拉滑桿改變關稅的高低</p></div>
+      </header>
+      <div class="x25-pick">
+        <span>看哪一方</span>
+        <div class="seg" role="group" aria-label="看哪一方" id="f6-who">
+          <button type="button" data-v="" aria-pressed="true">全部</button>
+          <button type="button" data-v="abcd" aria-pressed="false">消費者剩餘</button>
+          <button type="button" data-v="a" aria-pressed="false">生產者剩餘</button>
+          <button type="button" data-v="ce" aria-pressed="false">政府收入</button>
+          <button type="button" data-v="bde" aria-pressed="false">總剩餘</button>
+        </div>
+      </div>
+      <div class="x25-pick">
+        <span>題目點名的三塊</span>
+        <div class="seg" role="group" aria-label="題目點名的三塊面積" id="f6-three">
+          <button type="button" data-v="d" aria-pressed="false" lang="en">Consumption distortion</button>
+          <button type="button" data-v="b" aria-pressed="false" lang="en">Production distortion</button>
+          <button type="button" data-v="e" aria-pressed="false" lang="en">TOT gain</button>
+        </div>
+      </div>
+      <div class="split">
+        <div class="plot-host" id="f6-chart"></div>
+        <div id="f6-bars"></div>
+      </div>
+      <div class="legend"><span><i class="sw-box"></i>a 轉給生產者</span><span><i class="sw-stop"></i>b、d 效率損失</span><span><i class="sw-buoy"></i>c 關稅收入，本國消費者付的</span><span><i class="sw-go"></i>e 關稅收入，外國吸收的</span></div>
+      <div class="fig__ctrl">
+        <label for="f6-t">每單位關稅</label>
+        <input class="rng" id="f6-t" type="range" min="3" max="5" step="1" value="3">
+        <output for="f6-t" id="f6-to">3</output>
+      </div>
+      <p class="fig__note" id="f6-note"></p>
+      <figcaption>圖上的符號和五塊面積，和考卷附的圖（課本 Figure 9-9）一樣。右邊橫條的數字是為了說明而舉的例子：需求 P = 12 − Q，供給 P = 2 + Q，自由貿易的世界價格是 4，關稅有一半由外國降價吸收。考卷的圖沒有數字，作答時只寫代號。</figcaption>
+    </figure>
+
+    <p>把圖 6 的結果整理成一張表。前四列是題目問的三個剩餘，加上中間少不了的政府收入；後三列是題目點名的三塊面積。</p>
+
+    <div class="tbl wide rv">
+      <table>
+        <thead>
+          <tr><th scope="col"><span class="sr">項目</span></th><th scope="col">怎麼變</th><th scope="col">面積</th><th scope="col">原因</th></tr>
+        </thead>
+        <tbody class="x25-sym">
+          <tr><th scope="row">消費者剩餘<span lang="en">Consumer surplus</span></th><td class="down">減少</td><td>a + b + c + d</td><td>價格漲到 P<sub>T</sub>，買的量減到 D<sup>2</sup></td></tr>
+          <tr><th scope="row">生產者剩餘<span lang="en">Producer surplus</span></th><td class="up">增加</td><td>a</td><td>價格漲到 P<sub>T</sub>，產量增加到 S<sup>2</sup></td></tr>
+          <tr><th scope="row">政府收入<span lang="en">Government revenue</span></th><td class="up">增加</td><td>c + e</td><td>關稅 × 進口量 Q<sub>T</sub></td></tr>
+          <tr class="is-hot"><th scope="row">總剩餘<span lang="en">Total surplus</span></th><td class="amb">不一定</td><td>e − (b + d)</td><td>三方加起來，a 和 c 抵銷</td></tr>
+          <tr><th scope="row">消費扭曲<span lang="en">Consumption distortion</span></th><td class="down">損失</td><td>d</td><td>價格變高，消費者買得太少</td></tr>
+          <tr><th scope="row">生產扭曲<span lang="en">Production distortion</span></th><td class="down">損失</td><td>b</td><td>價格變高，國內廠商生產得太多</td></tr>
+          <tr><th scope="row">貿易條件利得<span lang="en">TOT gain</span></th><td class="up">利得</td><td>e</td><td>外國價格被壓到 P<sub>T</sub>*，進口變便宜</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">The triangles b and d represent the efficiency loss.<span lang="zh-Hant">b 和 d 兩個三角形代表效率損失。</span></blockquote>
+      <blockquote lang="en">The rectangle e represents the terms of trade gain.<span lang="zh-Hant">長方形 e 代表貿易條件利得。</span></blockquote>
+      <blockquote lang="en">For a “large” country, whose imports and exports affect world prices, the welfare effect of a tariff is ambiguous.<span lang="zh-Hant">「大」國的進出口會影響世界價格，對大國來說，關稅的福利效果不確定。</span></blockquote>
+      <p>題目寫的 TOT 是 <span class="t" lang="en">terms of trade</span>（貿易條件）的縮寫。題目問關稅 <span class="t" lang="en">may affect</span> 總剩餘，對應的就是第三句的 <span class="t" lang="en">ambiguous</span>：可能增加，也可能減少。</p>
+    </div>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p>b 和 d 不要記反。b 貼著供給線 S，是生產扭曲；d 貼著需求線 D，是消費扭曲。e 在 P<sub>W</sub> 這條線的下面，只有大國才有。</p>
+    </div>
+
+    <div class="x25-model">
+      <p class="x25-model__label">完整的英文作答示範</p>
+      <p lang="en">In a large country, the tariff raises the domestic price from P<sub>W</sub> to P<sub>T</sub> and lowers the foreign price from P<sub>W</sub> to P<sub>T</sub>*.</p>
+      <p lang="en">Consumer surplus decreases by a + b + c + d, because consumers pay a higher price and buy less (D<sup>1</sup> to D<sup>2</sup>). Producer surplus increases by a, because producers receive a higher price and produce more (S<sup>1</sup> to S<sup>2</sup>). The government collects tariff revenue of c + e, which equals the tariff times the quantity of imports Q<sub>T</sub>.</p>
+      <p lang="en">Total surplus changes by −(a + b + c + d) + a + (c + e) = e − (b + d).</p>
+      <p lang="en">Area d is the consumption distortion: consumers consume too little. Area b is the production distortion: producers produce too much. Together, b and d are the efficiency loss. Area e is the terms of trade (TOT) gain: the tariff lowers the foreign price, so the country buys its imports more cheaply.</p>
+      <p lang="en">If e is larger than b + d, total surplus increases. If e is smaller than b + d, it decreases. So the welfare effect of a tariff in a large country is ambiguous.</p>
+    </div>
+
+    <p class="x25-p">作答時，在考卷的圖上把 d、b、e 三塊圈出來並寫上名稱，再把上面這幾句寫在旁邊。這一題在 <a class="x25-a" href="12.html">第 12 關 大國關稅的福利</a> 會從頭教一次。</p>
+  </section>
+
+  <!-- ═════════ E ═════════ -->
+  <section class="part" id="part-e" data-label="E 怎麼準備">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">E</span>
+      <p class="eyebrow">從這份考卷看怎麼準備</p>
+      <h2><span class="nb">知道題目怎麼改，</span><span class="nb">就知道要讀到多細</span></h2>
+    </header>
+    <p>這一段只整理這份考卷本身看得出來的事實：題目從哪裡來，原來的句子被改了哪些地方。今年的考卷會怎麼出，這裡不猜。</p>
+    <p>下面會直接講到選擇題的答案。還沒做 B 段的話，先回去做完再看。</p>
+
+    <h3 id="e1"><i>E1</i><span><span class="nb">7 題練習題原題，</span><span class="nb">每一題都被動過</span></span></h3>
+    <p>把練習題和考卷放在一起比，7 題沒有一題是完全照搬的。改法有四種：</p>
+    <ul class="dots">
+      <li><strong>拿掉一個選項</strong>：第 5 題和第 15 題。5 個選項變成 4 個，正解的字母沒變。</li>
+      <li><strong>換掉干擾選項</strong>：第 6 題的選項幾乎全部重寫；第 11 題換上同一章的另一個理論，同時也從 5 個選項減成 4 個。正解的字母沒變。</li>
+      <li><strong>重排錯誤選項</strong>：第 8 題。正解還在 A，錯的三個互換了位置。</li>
+      <li><strong>正解換位置</strong>：第 9 題從 E 變成 B，第 13 題從 D 變成 A。</li>
+    </ul>
+
+    <figure class="fig wide rv" id="fig7">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>7</b></span>
+        <div><h4><span class="nb">同一題，</span><span class="nb">選項的內容和位置都可能換過</span></h4><p>按題號，左邊是老師的練習題，右邊是考卷</p></div>
+      </header>
+      <div class="seg x25-seg" role="group" aria-label="看哪一題" id="f7-pick">
+        <button type="button" data-v="5" aria-pressed="false">第 5 題</button>
+        <button type="button" data-v="6" aria-pressed="false">第 6 題</button>
+        <button type="button" data-v="8" aria-pressed="false">第 8 題</button>
+        <button type="button" data-v="9" aria-pressed="true">第 9 題</button>
+        <button type="button" data-v="11" aria-pressed="false">第 11 題</button>
+        <button type="button" data-v="13" aria-pressed="false">第 13 題</button>
+        <button type="button" data-v="15" aria-pressed="false">第 15 題</button>
+      </div>
+      <div class="x25-diff" id="f7-diff"></div>
+      <p class="fig__note" id="f7-note"></p>
+      <figcaption>綠色是正解。右邊每個選項下面的小字，寫的是它在練習題裡原本的字母；藍框是考卷新寫的選項，左邊的虛線框是考卷沒有用的選項。</figcaption>
+    </figure>
+
+    <p>7 題裡有 2 題，照練習題的字母作答會答錯。<mark>要記的是選項的內容，不是字母。</mark></p>
+
+    <h3 id="e2"><i>E2</i>另外 13 題：投影片的句子怎麼變成題目</h3>
+    <p>其他 13 題的句子，幾乎都對得到投影片的某一頁。從投影片變成考題，這份考卷用了下面六種手法。</p>
+
+    <div class="ways wide">
+      <article class="way rv">
+        <p class="way__no">手法 1</p>
+        <h4>定義整句當題幹</h4>
+        <p>投影片上的定義幾乎整句搬進題幹，把名詞挖掉讓你選。第 3 題是市場失靈清單的第 (f) 項，第 7 題是 <span class="t" lang="en">trade creation</span> 的定義，第 20 題是 <span class="t" lang="en">pollution haven</span> 的定義。</p>
+        <p class="src">2025 期末考第 3、7、20 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">手法 2</p>
+        <h4>把句子倒過來</h4>
+        <p>練習題 Ch7 第 2 題問的是產出增加得比投入多，答案是 <span class="t" lang="en">increasing returns to scale</span>。考卷第 1 題改成投入增加得比產出多，五個選項沒換，答案變成 <span class="t" lang="en">decreasing</span>。</p>
+        <p class="src">2025 期末考第 1 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">手法 3</p>
+        <h4>問哪一個「不是」</h4>
+        <p>把投影片上的一張清單照抄三四項，再混進一項不屬於這張清單的。第 10 題是聚集的三個來源，第 16 題是支持自由貿易的理由，第 17 題是幼稚產業論的問題，第 18 題是貿易自由化的證據。</p>
+        <p class="src">2025 期末考第 10、16、17、18 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">手法 4</p>
+        <h4>只動一兩個字</h4>
+        <p>第 17 題的 D 把投影片的 <span class="t" lang="en">may never</span> 換成 <span class="t" lang="en">guarantee</span>；第 18 題的 D 把 <span class="t" lang="en">inequality</span> 換成 <span class="t" lang="en">equality</span>。整句看起來都很眼熟，意思卻反了。</p>
+        <p class="src">2025 期末考第 17、18 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">手法 5</p>
+        <h4>兩個選項只差順序</h4>
+        <p>第 14 題的 A 和 E 用的是同樣兩個詞，只是順序相反；第 6 題的 C 和 D 也是。題目先問哪一個，答案就要先寫哪一個。</p>
+        <p class="src">2025 期末考第 6、14 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">手法 6</p>
+        <h4>把定義換成例子</h4>
+        <p>投影片說 <span class="t" lang="en">specific tariff</span> 是每單位課固定的金額，舉的例子是每桶石油 3 美元。考卷第 4 題把例子換成每支進口手機 15 美分，問這是哪一種關稅。</p>
+        <p class="src">2025 期末考第 4 題</p>
+      </article>
+    </div>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">A pollution haven is a place where an economic activity that is subject to strict environmental controls in some countries is moved to (sold to) other countries with less strict regulation.<span lang="zh-Hant">污染避難所是指這樣的地方：某種在一些國家受到嚴格環境管制的經濟活動，被移到（賣到）管制比較寬鬆的其他國家。</span></blockquote>
+      <p>這是手法 1 的例子。考卷第 20 題的題幹，就是把這一句開頭的 <span class="t" lang="en">A pollution haven is a place</span> 改成 <span class="t" lang="en">A place</span>，句尾接上空格。</p>
+    </div>
+
+    <h3 id="e3"><i>E3</i>20 題一覽</h3>
+    <p>下面把 20 題排在一起：每一題考什麼，出自哪一章，題目怎麼來的，對得到投影片的哪一頁，可以回哪一關複習。黃色底的 7 列是練習題原題。章別和投影片頁碼是對照題目內容找出來的，不是考卷上寫的。</p>
+
+    <div class="tbl wide rv x25-all">
+      <table>
+        <thead>
+          <tr><th scope="col">題號</th><th scope="col">考什麼</th><th scope="col">章</th><th scope="col">題目怎麼來的</th><th scope="col">投影片</th><th scope="col">回哪一關</th></tr>
+        </thead>
+        <tbody id="e-rows"></tbody>
+      </table>
+    </div>
+
+    <h3 id="e4"><i>E4</i>所以讀 29 關的時候</h3>
+    <p>下面幾點，是照去年這份考卷的出法整理出來的讀法。今年會不會照同樣的方式出，這裡不猜。</p>
+    <ul class="dots">
+      <li><strong>練習題記內容，不記字母。</strong>去年 7 題原題裡，2 題的正解換了位置，3 題從 5 個選項減成 4 個。</li>
+      <li><strong>投影片的定義句要認得。</strong>去年有 3 題把定義整句搬進題幹。每一關的「課本投影片原句」方塊，放的就是這種句子。</li>
+      <li><strong>清單要整張記。</strong>去年有 4 題問「哪一個不是」，考的是一張清單裡有哪幾項。</li>
+      <li><strong>選項要讀到最後一個字。</strong>去年有兩個錯誤選項，和投影片只差一兩個字。</li>
+      <li><strong>名詞解釋和畫圖題合起來 40 分。</strong>名詞要寫得出中文翻譯和解釋；畫圖題一題要會算三角形和長方形的面積，一題要說得出每一塊面積的名字。</li>
+    </ul>
+
+    <div class="sheet rv x25-top">
+      <ol>
+        <li>三大題：選擇題 20 題 60%，名詞解釋 5 個 20%，畫圖題 2 題 20%，全部用英文出題。</li>
+        <li>選擇題六章都有：Ch8、Ch10 各 5 題，Ch7、Ch9 各 3 題，Ch11、Ch12 各 2 題。</li>
+        <li>7 題是練習題原題，每一題都被動過，其中 2 題的正解換了位置。其餘 13 題幾乎都對得到投影片。</li>
+        <li>名詞解釋要交中文翻譯和解釋。畫圖題一題算數字（小國的出口補貼），一題認面積（大國的關稅）。</li>
+      </ol>
+    </div>
+  </section>
+
+</main>
+
+<nav class="x25-home" aria-label="回首頁">
+  <a class="stopnav__home" href="index.html">回首頁：全部 29 關</a>
+</nav>
+
+<footer class="foot">
+  內容依據 2025 年期末考卷，Krugman, Obstfeld and Melitz《International Economics: Theory and Policy》第 12 版第 7 到 12 章，以及老師的上課投影片與練習題。題目的答案是自己解出來的，不是老師公布的版本；和老師講的不一樣的時候，以老師為準。
+</footer>
+
+<script src="js/stops.js"></script>
+<script src="js/site.js"></script>
+<script src="js/figs.js"></script>
+<script src="js/exam2025.js"></script>
+</body>
+</html>

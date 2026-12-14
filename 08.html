@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-ch="8">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 8 關｜產業內貿易：你賣我車，我也賣你車｜國貿通關</title>
+<meta name="description" content="國貿期末 29 題，一題一關。第 8 關：老師圈題 Ch8 第 6 題，產業內貿易。">
+<meta name="theme-color" content="#0E7490">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('gm29.theme'); } catch (e) {}
+  if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t;
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Big+Shoulders+Stencil+Display:wght@900&family=LXGW+WenKai+TC&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<style>
+/* 第 8 關專用：兩國之間的貿易流向、車廠分布 */
+.l08-flow { display: grid; grid-template-columns: minmax(0, 1fr) minmax(104px, 1.3fr) minmax(0, 1fr); gap: 10px; align-items: stretch; margin-top: 16px; }
+.l08-land { display: grid; align-content: center; gap: 2px; padding: 18px 6px; border-radius: 10px; background: var(--wash); box-shadow: inset 0 0 0 1px var(--line); text-align: center; }
+.l08-land h5 { margin: 0; font-size: 19px; font-weight: 900; line-height: 1.4; }
+.l08-land p { font-size: 13px; font-weight: 700; line-height: 1.5; color: var(--steel); }
+.l08-lanes { display: grid; gap: 12px; align-content: center; }
+.l08-lane { display: grid; padding: 7px 26px 8px 12px; background: var(--box); color: #fff; font-size: 17px; font-weight: 900; line-height: 1.4; text-align: center; clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 50%, calc(100% - 18px) 100%, 0 100%); transition: background .3s, color .3s; }
+.l08-lane small { font-size: 12.5px; font-weight: 700; letter-spacing: .04em; opacity: .88; }
+.l08-lane--in { padding: 7px 12px 8px 26px; clip-path: polygon(18px 0, 100% 0, 100% 100%, 18px 100%, 0 50%); }
+.l08-flow[data-mode="inter"] .l08-lane--in { background: var(--hull); color: var(--fog); }
+[data-theme="dark"] .l08-lane { color: #06122A; }
+.l08-world { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.l08-yard { padding: 14px 14px 12px; border-radius: 10px; background: var(--wash); box-shadow: inset 0 0 0 1px var(--line); }
+.l08-yard h5 { margin: 0; font-size: 18px; font-weight: 900; line-height: 1.4; }
+.l08-yard h5 small { display: block; font-size: 13px; font-weight: 700; line-height: 1.5; color: var(--steel); }
+.l08-firms { display: flex; flex-wrap: wrap; align-content: flex-start; gap: 6px; min-height: 24px; margin-top: 10px; }
+.l08-firms i { width: 24px; height: 24px; border-radius: 5px; background: var(--box); }
+.l08-firms i.is-for { background: var(--hull); }
+.l08-yard p { margin-top: 8px; font-size: 14px; font-weight: 700; line-height: 1.5; color: var(--steel); }
+.l08-yard p b { margin-right: 3px; font-family: var(--f-code); font-weight: 800; font-size: 24px; line-height: 1; color: var(--hull); }
+.l08-gap { margin-top: 16px; }
+.l08-gap .bars__val { min-width: 72px; }
+.l08-ix { gap: 8px 22px; }
+.l08-ix .bars__val { min-width: 54px; }
+.l08-ix .bars__lab small { overflow-wrap: anywhere; hyphens: auto; }
+.l08-even .bars__val { min-width: 44px; }
+.l08-sub { margin-top: 22px; margin-bottom: 12px; padding-top: 16px; border-top: 1px dashed var(--line); font-size: 15px; font-weight: 900; line-height: 1.6; }
+@media (max-width: 640px) {
+  .l08-firms { min-height: 78px; }
+  .l08-firms i { width: 22px; height: 22px; }
+  .l08-yard { padding: 12px 12px 10px; }
+}
+</style>
+</head>
+<body data-stop="08">
+
+<div class="bar">
+  <a class="bar__brand" href="index.html"><span class="bar__glyph" aria-hidden="true"></span>國貿通關</a>
+  <div class="bar__where">
+    <span class="bar__stop">08 / 29</span>
+    <span class="bar__part" id="bar-part">產業內貿易</span>
+  </div>
+  <button class="bar__theme" id="theme-btn" type="button" aria-label="切換深色或淺色">
+    <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>
+    <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg>
+  </button>
+  <span class="bar__read" aria-hidden="true"></span>
+</div>
+
+<div class="hero-wrap">
+  <header class="boxhero">
+    <div class="boxhero__rail" aria-hidden="true"></div>
+    <div class="boxhero__body">
+      <div class="boxhero__code" aria-hidden="true">CH08·Q06<small>08 / 29</small></div>
+      <div>
+        <p class="boxhero__chips"><span class="chip chip--solid">第 8 關</span><span class="chip chip--line">老師圈題 Ch8 第 6 題</span></p>
+        <h1 style="--h1n:5">你賣我車，<br>我也賣你車</h1>
+        <p class="boxhero__sub">產業內貿易<span lang="en">Intra-industry trade</span></p>
+        <dl class="plate">
+          <div><dt>閱讀</dt><dd>14<small>分鐘</small></dd></div>
+          <div><dt>互動圖</dt><dd>5<small>張</small></dd></div>
+          <div><dt>題目</dt><dd>5<small>題</small></dd></div>
+        </dl>
+      </div>
+      <svg class="boxhero__curve" viewBox="0 0 440 290" role="img" aria-label="本國和外國兩個方塊，中間有兩個方向相反的箭頭，兩個箭頭上都寫著汽車：本國把汽車賣給外國，外國也把汽車賣給本國。世界貿易大約有 25% 到 50% 是這種產業內貿易。">
+        <rect class="hc-box" x="14" y="20" width="118" height="128" rx="6"/>
+        <text class="hc-mid" x="73" y="82" text-anchor="middle">HOME</text>
+        <text class="hc-cap" x="73" y="108" text-anchor="middle">本國</text>
+        <rect class="hc-box" x="308" y="20" width="118" height="128" rx="6"/>
+        <text class="hc-mid" x="367" y="82" text-anchor="middle">FOREIGN</text>
+        <text class="hc-cap" x="367" y="108" text-anchor="middle">外國</text>
+        <g class="hc-pt"><path class="hc-arrow" d="M146 62H290M274 48 292 62 274 76"/><text class="hc-cap" x="216" y="46" text-anchor="middle">汽車 CARS</text></g>
+        <g class="hc-pt"><path class="hc-arrow" d="M294 112H150M166 98 148 112 166 126"/><text class="hc-cap" x="224" y="142" text-anchor="middle">汽車 CARS</text></g>
+        <text class="hc-big" x="14" y="230">25–50%</text>
+        <text class="hc-cap" x="14" y="264">的世界貿易是 intra-industry trade</text>
+      </svg>
+    </div>
+    <div class="boxhero__rail" aria-hidden="true"></div>
+  </header>
+</div>
+
+<nav class="route" aria-label="這一關的路線">
+  <ol>
+    <li><a href="#part-a" data-part="a"><b>A</b>需要的知識</a></li>
+    <li><a href="#part-b" data-part="b"><b>B</b>周圍的知識</a></li>
+    <li><a href="#part-c" data-part="c"><b>C</b>題目怎麼變</a></li>
+    <li><a href="#part-d" data-part="d"><b>D</b>一頁整理</a></li>
+    <li><a href="#part-e" data-part="e"><b>E</b>做題</a></li>
+  </ol>
+</nav>
+
+<main class="lesson">
+
+  <section class="intro">
+    <p class="lead">上一關把兩個國家的汽車市場合在一起，結果是買得到的車款變多、每家車廠做得更大、車價更便宜。這一關接著問一個很具體的問題：市場合起來以後，<mark>誰賣車給誰</mark>？答案是互相賣。本國賣車給外國，外國也賣車給本國。</p>
+    <p>同一個產業的東西往兩個方向流，叫<strong>產業內貿易</strong>（<span class="t" lang="en">intra-industry trade</span>）。老師圈的這一題只有一句話，問的是：有規模經濟、又在壟斷性競爭下生產的產品，兩國做的是哪一種貿易。先讀懂這兩個條件為什麼會帶來雙向的貿易，最後再做題。</p>
+    <div class="takeaway">
+      <h2>讀完這一關，你會</h2>
+      <ul>
+        <li>分得出 <span class="t" lang="en">inter-industry trade</span> 和 <span class="t" lang="en">intra-industry trade</span>：看出口和進口是不是同一個產業</li>
+        <li>說得出為什麼 <span class="t" lang="en">scale economies</span> 加上產品差異化，會讓兩個很像的國家互相賣車</li>
+        <li>知道產業內貿易什麼時候占多數、帶來什麼好處，以及選項裡其他名詞各是什麼</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═════════ A ═════════ -->
+  <section class="part" id="part-a" data-label="A 需要的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">A</span>
+      <p class="eyebrow">這題需要的知識</p>
+      <h2><span class="nb">先分清兩種貿易，</span><span class="nb">再看車為什麼雙向流動</span></h2>
+    </header>
+
+    <h3 id="a1"><i>A1</i>兩種貿易，差在換的是什麼</h3>
+    <p>期中考之前學的貿易，理由都是國家之間不一樣。假設本國的資本比較多，適合做汽車；外國的土地比較多，適合種糧食。開放貿易以後，本國出口汽車、進口糧食，外國反過來。出口和進口是<strong>不同產業</strong>的東西，這叫<strong>產業間貿易</strong>（<span class="t" lang="en">inter-industry trade</span>）。</p>
+    <p>現實裡還有另一種。很多國家既出口汽車，也進口汽車。一個國家<mark>同時出口也進口同一個產業的東西</mark>，這叫<strong>產業內貿易</strong>（<span class="t" lang="en">intra-industry trade</span>）。</p>
+    <p>下面這張圖有兩種情況，各按一次，看本國的出口和進口換成了什麼。</p>
+
+    <figure class="fig wide rv" id="fig1">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>1</b></span>
+        <div><h4><span class="nb">兩種貿易，</span><span class="nb">差在出口和進口是不是同一個產業</span></h4><p>切換兩種情況，看兩個箭頭上的商品</p></div>
+      </header>
+      <div class="seg" role="group" aria-label="兩國的情況">
+        <button type="button" data-m="inter" aria-pressed="true">兩國不一樣</button>
+        <button type="button" data-m="intra" aria-pressed="false">兩國很像</button>
+      </div>
+      <div class="l08-flow" id="f1-flow" data-mode="inter">
+        <div class="l08-land"><h5>本國</h5><p id="f1-home">資本多</p></div>
+        <div class="l08-lanes">
+          <div class="l08-lane"><small>本國出口</small><span id="f1-out">汽車</span></div>
+          <div class="l08-lane l08-lane--in"><small>本國進口</small><span id="f1-in">糧食</span></div>
+        </div>
+        <div class="l08-land"><h5>外國</h5><p id="f1-for">土地多</p></div>
+      </div>
+      <p class="fig__note" id="f1-note" aria-live="polite">出口和進口是<b>不同產業</b>的東西。本國資本多，外國土地多，各自出口自己比較會做的。這是<b>產業間貿易</b>，原因是比較利益。</p>
+      <figcaption>往右的箭頭是本國的出口，往左的箭頭是本國的進口。兩個箭頭上的商品不一樣，是產業間貿易；商品一樣，是產業內貿易。</figcaption>
+    </figure>
+
+    <aside class="tag">
+      <p class="tag__label">白話說</p>
+      <p>產業間貿易是「我賣你車，你賣我米」。產業內貿易是「我賣你車，你也賣我車」。</p>
+    </aside>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p>這兩個英文字長得很像，考卷上又常常同時出現在選項裡。記字首就好：<span class="t" lang="en">inter</span> 是「之間」，像 <span class="t" lang="en">international</span> 是國與國之間；<span class="t" lang="en">intra</span> 是「之內」，同一個產業之內。</p>
+    </div>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Intra-industry trade refers to two-way exchanges of similar goods.<span lang="zh-Hant">產業內貿易指的是相似商品的雙向交換。</span></blockquote>
+      <p>定義裡有兩個關鍵詞：<span class="t" lang="en">two-way</span>（雙向）和 <span class="t" lang="en">similar goods</span>（相似的商品）。2025 期末考第 2 題的說法是 <span class="t" lang="en">both exports and imports a similar type of commodity</span>，意思完全一樣。</p>
+    </div>
+
+    <h3 id="a2"><i>A2</i><span><span class="nb">為什麼很像的國家</span><span class="nb">也會互相賣車</span></span></h3>
+
+    <div class="quick" data-right="b">
+      <p class="quick__label">先猜猜看</p>
+      <p class="quick__q">兩個國家的技術和資源都差不多，兩邊都有車廠。開放貿易以後，汽車會怎麼流動？</p>
+      <div class="quick__opts"><button type="button" data-k="a">不會有汽車貿易</button><button type="button" data-k="b">兩邊互相賣車</button><button type="button" data-k="c">只有一邊賣給另一邊</button></div>
+      <p class="quick__why" hidden>兩邊會互相賣車。兩國沒有比較利益的差別，貿易還是會發生，原因是下面要講的兩個條件。</p>
+    </div>
+
+    <p>產業間貿易靠的是比較利益。可是兩個國家如果很像，誰也沒有明顯比較會做車，為什麼還要互相賣？答案就在題目給的兩個條件裡。上一關的<strong>壟斷性競爭</strong>（<span class="t" lang="en">monopolistic competition</span>）模型，同時有這兩樣東西：</p>
+    <ul class="dots">
+      <li><strong>產品差異化</strong>（<span class="t" lang="en">product differentiation</span>）：每家車廠做的車款都不一樣，消費者各有各的喜好，想要有得選。</li>
+      <li><strong>內部規模經濟</strong>（<span class="t" lang="en">internal economies of scale</span>）：每一款車都要先付一大筆固定成本，做得越多，每輛越便宜。所以一款車會集中在一個地方生產，不會兩國各蓋一座廠、各做一半。題目裡的 <span class="t" lang="en">scale economies</span> 指的就是這個。</li>
+    </ul>
+    <p>把兩個條件放在一起：每一款車只在一個國家生產，可是兩國的消費者都想買到每一款。設在本國的車廠要把車賣給外國的買家，設在外國的車廠也要把車賣給本國的買家。汽車就<mark>同時往兩個方向流</mark>。</p>
+    <p>用課本 Table 8-1 的數字來看。貿易前，本國的汽車市場一年 900,000 輛（90 萬輛），有 6 家車廠，車價 10,000 美元；外國的市場一年 1,600,000 輛（160 萬輛），有 8 家車廠，車價 8,750 美元。兩個市場合起來一年 250 萬輛，最後剩下 10 家車廠，每家一年賣 25 萬輛，車價降到 8,000 美元。</p>
+    <p>10 家的車價一樣，兩國的買家都把每一款平均買一些。本國買家的 90 萬輛分給 10 家，每家 9 萬輛；外國買家的 160 萬輛分給 10 家，每家 16 萬輛。所以不管車廠設在哪一國，每家都是賣 9 萬輛給本國買家、16 萬輛給外國買家，合計正好 25 萬輛。</p>
+
+    <figure class="fig wide rv" id="fig2">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>2</b></span>
+        <div><h4><span class="nb">車廠不管怎麼分布，</span><span class="nb">汽車都往兩個方向流</span></h4><p>拉滑桿，決定 10 家車廠裡有幾家設在本國</p></div>
+      </header>
+      <div class="l08-world">
+        <div class="l08-yard"><h5>本國<small>買家一年買 90 萬輛</small></h5><div class="l08-firms" id="f2-home" aria-hidden="true"></div><p><b id="f2-hn">4</b>家車廠設在這裡</p></div>
+        <div class="l08-yard"><h5>外國<small>買家一年買 160 萬輛</small></h5><div class="l08-firms" id="f2-for" aria-hidden="true"></div><p><b id="f2-fn">6</b>家車廠設在這裡</p></div>
+      </div>
+      <div class="l08-gap" id="f2-bars"></div>
+      <div class="fig__ctrl">
+        <label for="f2-k">設在本國的車廠</label>
+        <input class="rng" id="f2-k" type="range" min="1" max="9" step="1" value="4">
+        <output for="f2-k" id="f2-ko">4<small>家</small></output>
+      </div>
+      <p class="fig__note" id="f2-note" aria-live="polite">本國的 <b>4</b> 家車廠，各賣 16 萬輛給外國買家，本國出口 4 × 16 ＝ <b>64</b> 萬輛。外國的 <b>6</b> 家車廠，各賣 9 萬輛給本國買家，本國進口 6 × 9 ＝ <b>54</b> 萬輛。</p>
+      <figcaption>每個方塊是一家車廠，各做一款不一樣的車。本國車廠賣給外國買家的是本國的出口，外國車廠賣給本國買家的是本國的進口。只要兩國都有車廠，兩個數字就都大於零。每家賣給兩國各幾輛是照模型推算的，課本的表只列到每家一共賣 25 萬輛。</figcaption>
+    </figure>
+
+    <p>為什麼要讓你自己決定幾家設在本國？因為模型只算得出整合後一共剩 10 家，算不出哪幾家會設在哪一國。投影片也特別寫了這一點：<span class="t" lang="en">it is unclear if firms will locate in the domestic country or foreign countries</span>。不過從圖上看得出來，不管怎麼分布，貿易都是雙向的。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">(1) Product differentiation and (2) internal economies of scale lead to trade between similar countries with no comparative advantage differences between them.<span lang="zh-Hant">產品差異化加上內部規模經濟，會讓彼此相似、沒有比較利益差別的國家之間也發生貿易。</span></blockquote>
+      <blockquote lang="en">This is a very different kind of trade than the one based on comparative advantage, where each country exports its comparative advantage good.<span lang="zh-Hant">這和以比較利益為基礎的貿易很不一樣。在那種貿易裡，每個國家出口自己有比較利益的商品。</span></blockquote>
+      <p>老師在第二句後面加了註記 <span class="t" lang="en">e.g. Ricardian or H-O</span>，也就是期中前學的兩個模型。</p>
+    </div>
+
+    <h3 id="a3"><i>A3</i>對回題目的兩個條件</h3>
+    <p>現在回頭看老師圈的這一題。句子很長，其實只給了兩個條件，再問兩國做的是哪一種貿易：</p>
+    <ul class="dots">
+      <li><span class="t" lang="en">products with scale economies</span>：產品有規模經濟，所以每一款集中在一個地方生產。</li>
+      <li><span class="t" lang="en">produced under conditions of monopolistic competition</span>：在壟斷性競爭下生產，所以廠商很多，每家的產品都有差異。</li>
+    </ul>
+    <p>兩個條件都成立，結果就是 A2 的雙向貿易，<span class="t" lang="en">intra-industry trade</span>。把兩種貿易並排整理一次：</p>
+
+    <div class="cmp wide rv">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col"><span class="sr">比較項目</span></th>
+            <th scope="col"><span lang="en">Inter-industry</span>產業間貿易</th>
+            <th scope="col"><span lang="en">Intra-industry</span>產業內貿易</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">換的是什麼</th><td>不同產業的商品<br>汽車換糧食</td><td>同一個產業的相似商品<br>汽車換汽車</td></tr>
+          <tr><th scope="row">貿易的原因</th><td>兩國不一樣，各有比較利益<br><span class="t" lang="en">comparative advantage</span></td><td>產品差異化加上內部規模經濟<br><span class="t" lang="en">product differentiation, scale economies</span></td></tr>
+          <tr><th scope="row">模型的假設</th><td>固定規模報酬、完全競爭<br><span class="t" lang="en">constant returns to scale, perfect competition</span></td><td>規模經濟、壟斷性競爭<br><span class="t" lang="en">monopolistic competition</span></td></tr>
+          <tr><th scope="row">常見於</th><td>要素比例差很多的國家</td><td>要素比例接近的國家</td></tr>
+          <tr><th scope="row">哪個模型</th><td>Ricardian、Heckscher-Ohlin</td><td>Ch8 的壟斷性競爭模型</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="key">
+      <p class="key__label">一句話記住</p>
+      <p><span class="t" lang="en">Scale economies</span> 加上 <span class="t" lang="en">monopolistic competition</span>，得到 <span class="t" lang="en">intra-industry trade</span>：很像的國家，互相買賣同一個產業裡不同款式的商品。</p>
+    </div>
+  </section>
+
+  <!-- ═════════ B ═════════ -->
+  <section class="part" id="part-b" data-label="B 周圍的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">B</span>
+      <p class="eyebrow">周圍的相關知識</p>
+      <h2><span class="nb">其他選項是什麼，</span><span class="nb">產業內貿易有多重要</span></h2>
+    </header>
+    <p>這一題的錯誤選項不是亂寫的，每一個都對應到一個真的名詞。把它們弄懂，再看產業內貿易什麼時候占多數、有什麼好處，題目換個方向問就不會被騙。</p>
+
+    <h3 id="b1"><i>B1</i>另外四個選項各是什麼</h3>
+    <ul class="dots">
+      <li><strong lang="en">Inter-industry trade</strong>：A1 講的另一種貿易，用一個產業的商品換另一個產業的商品，原因是比較利益。它和正解只差一個字首，是最容易選錯的選項。</li>
+      <li><strong lang="en">Heckscher-Ohlinean trade</strong>：照 Heckscher-Ohlin 模型進行的貿易。各國出口的是密集使用自己豐富要素的商品，例如資本多的國家出口資本密集的商品。它靠的是兩國的要素稟賦不一樣，是產業間貿易的代表，不需要規模經濟。</li>
+      <li><strong lang="en">Price competition</strong>：價格競爭，是廠商之間搶生意的方式，不是一種貿易型態。題目問的是兩國從事哪一種貿易，它答非所問。</li>
+      <li><strong lang="en">Immiserizing trade</strong>：<span class="t" lang="en">immiserize</span> 是「使變窮」的意思。課本第 6 章有 <span class="t" lang="en">immiserizing growth</span>，講的是成長讓貿易條件惡化，國家反而變差。它和規模經濟、壟斷性競爭都沒有關係。</li>
+    </ul>
+
+    <h3 id="b2"><i>B2</i><span><span class="nb">兩國越像，</span><span class="nb">產業內貿易的比重越高</span></span></h3>
+    <p>現實世界裡兩種貿易同時存在。哪一種比較多，要看兩個國家有多像。這裡的「像」，指的是資本、勞力、土地這些生產要素的比例接近，練習題的說法是 <span class="t" lang="en">small differences between relative country factor availabilities</span>。</p>
+    <ul class="dots">
+      <li><strong>兩國的要素比例差很多</strong>：比較利益很明顯，各自專做自己擅長的產業，貿易以汽車換糧食這種產業間貿易為主。</li>
+      <li><strong>兩國的要素比例很接近</strong>：比較利益的差別小，沒有什麼理由拿一個產業去換另一個產業。可是規模經濟和產品差異化還在，汽車換汽車照樣發生，<mark>產業內貿易就成了主角</mark>。</li>
+    </ul>
+
+    <figure class="fig wide rv" id="fig3">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>3</b></span>
+        <div><h4><span class="nb">兩國越像，</span><span class="nb">汽車換汽車的比重越高</span></h4><p>拉滑桿，改變兩國要素比例的差距</p></div>
+      </header>
+      <div class="l08-even" id="f3-bars"></div>
+      <div class="legend"><span><i></i>汽車</span><span><i class="sw-mist"></i>糧食</span></div>
+      <div class="fig__ctrl">
+        <label for="f3-d">兩國要素比例的差距</label>
+        <input class="rng" id="f3-d" type="range" min="0" max="10" step="1" value="2">
+        <output for="f3-d" id="f3-do">2</output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>產業內：汽車換汽車</dt><dd id="f3-intra">80</dd></div>
+        <div class="stat"><dt>產業間：汽車換糧食</dt><dd id="f3-inter">40</dd></div>
+        <div class="stat stat--hot"><dt>產業內貿易的比重</dt><dd id="f3-share">67<small>%</small></dd></div>
+      </dl>
+      <p class="fig__note" id="f3-note" aria-live="polite">兩國的汽車出口裡，互相抵得掉的部分是產業內貿易：2 × 40 ＝ <b>80</b>。本國多出口的汽車 20，換外國的糧食 20，是產業間貿易：<b>40</b>。</p>
+      <figcaption>這是示意圖，數字是為了說明而舉的例子，不是課本的資料。差距是 0 的時候，兩國互相出口一樣多的汽車，沒有糧食貿易。差距拉大，外國把資源轉去種糧食，出口的汽車變少、糧食變多。差距到 10，就只剩本國出口汽車、外國出口糧食。</figcaption>
+    </figure>
+
+    <p>反過來，下面三種情況會讓產業內貿易變少，它們也都是練習題第 7 題的干擾項：</p>
+    <ul class="dots">
+      <li>兩國的要素比例差很多，或資源分布很不平均（<span class="t" lang="en">large differences</span>、<span class="t" lang="en">uneven distribution</span>）：貿易回到比較利益。</li>
+      <li>產品是同質的，做不出差異（<span class="t" lang="en">homogeneous products</span>）：買哪一國的都一樣，沒有理由雙向買賣。</li>
+      <li>產業沒有規模經濟（<span class="t" lang="en">constant cost industries</span>）：每一款在哪一國都可以小量生產，不需要集中生產再出口。</li>
+    </ul>
+    <p>實際的資料也是這樣。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">About 25–50% of world trade is intra-industry.<span lang="zh-Hant">世界貿易大約有 25% 到 50% 是產業內貿易。</span></blockquote>
+      <blockquote lang="en">Most prominent is the trade of manufactured goods among advanced industrial nations, which accounts for the majority of world trade.<span lang="zh-Hant">最明顯的是先進工業國家之間的製造品貿易，這種貿易占了世界貿易的大部分。</span></blockquote>
+      <p>先進工業國家彼此的要素比例接近，賣的又是可以做出差異的製造品，兩個條件都符合。投影片還提到，美國產業內貿易最多的產業，像醫藥、化學品和專用機械，需要比較多的技術勞工、技術和實體資本。</p>
+    </div>
+
+    <h3 id="b3"><i>B3</i>怎麼量，好處是什麼</h3>
+    <p>一個產業的貿易有多少是雙向的，可以用一個指數來量。課本的算法是：</p>
+    <div class="formula">
+      <b>產業內貿易指數 ＝ <em>出口和進口裡比較小的那個</em> ÷ <em>出口和進口的平均</em></b>
+      <span lang="en">I = min{exports, imports} ÷ [(exports + imports) ÷ 2]</span>
+    </div>
+    <p>只出口、不進口的產業，比較小的那個是 0，指數就是 0，代表貿易完全單向。出口和進口一樣多，指數是 1，代表貿易完全雙向。指數越接近 1，這個產業的產業內貿易越多。</p>
+
+    <figure class="fig wide rv" id="fig4">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>4</b></span>
+        <div><h4><span class="nb">出口和進口越接近，</span><span class="nb">指數越靠近 1</span></h4><p>拉兩個滑桿算出指數，再和美國的各個產業比一比</p></div>
+      </header>
+      <div class="fig__ctrl">
+        <label for="f4-x">這個產業的出口</label>
+        <input class="rng" id="f4-x" type="range" min="10" max="100" step="5" value="80">
+        <output for="f4-x" id="f4-xo">80</output>
+      </div>
+      <div class="fig__ctrl">
+        <label for="f4-m">這個產業的進口</label>
+        <input class="rng" id="f4-m" type="range" min="0" max="100" step="5" value="40">
+        <output for="f4-m" id="f4-mo">40</output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>比較小的那個</dt><dd id="f4-lo">40</dd></div>
+        <div class="stat"><dt>兩者的平均</dt><dd id="f4-avg">60</dd></div>
+        <div class="stat stat--hot"><dt>產業內貿易指數</dt><dd id="f4-i">0.67</dd></div>
+      </dl>
+      <p class="fig__note" id="f4-note" aria-live="polite">指數 40 ÷ 60 ＝ <b>0.67</b>。Table 8-2 裡最接近的是道路車輛（0.70）。</p>
+      <p class="l08-sub">課本 Table 8-2：美國各產業的產業內貿易指數（2009 年）</p>
+      <div class="split split--even l08-ix">
+        <div id="f4-bars1"></div>
+        <div id="f4-bars2"></div>
+      </div>
+      <figcaption>上半部是讓你自己試的數字。下半部是課本 Table 8-2 的資料，黃色那一條是和你算出來的指數最接近的產業。機械、化學品、醫藥的指數接近 1；成衣和鞋類只有 0.1 左右，貿易幾乎是單向的，比較接近產業間貿易。</figcaption>
+    </figure>
+
+    <p>最後看好處。期中前的貿易利益來自各國專做自己擅長的東西。產業內貿易的好處不一樣，投影片說它帶來兩個新的管道：</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Benefit from a greater variety at a lower price.<span lang="zh-Hant">用更低的價格，買到更多樣的商品。</span></blockquote>
+      <blockquote lang="en">Firms consolidate their production and take advantage of economies of scale.<span lang="zh-Hant">廠商把生產合併起來，享受規模經濟。</span></blockquote>
+      <blockquote lang="en">A smaller country stands to gain more from integration than a larger country.<span lang="zh-Hant">小國從整合得到的好處，比大國多。</span></blockquote>
+      <p>老師在前兩句後面分別註記了 CS 和 PS：第一個好處落在消費者身上，第二個落在生產者身上。第三句老師舉的例子是 ECFA 的台灣和中國。</p>
+    </div>
+
+    <p>第三句用 Table 8-1 的數字對一下就懂。本國的市場比較小，原本車廠少、車價高，整合以後<mark>多出來的選擇和降下來的價格都比較多</mark>。</p>
+    <div class="cards">
+      <div class="card card--box">
+        <h5>本國：市場比較小</h5>
+        <p lang="en">Smaller country</p>
+        <ul>
+          <li>買得到的車款從 6 款變成 10 款，多 4 款</li>
+          <li>車價從 10,000 降到 8,000 美元，便宜 2,000 美元</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h5>外國：市場比較大</h5>
+        <p lang="en">Larger country</p>
+        <ul>
+          <li>買得到的車款從 8 款變成 10 款，多 2 款</li>
+          <li>車價從 8,750 降到 8,000 美元，便宜 750 美元</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═════════ C ═════════ -->
+  <section class="part" id="part-c" data-label="C 題目怎麼變">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">C</span>
+      <p class="eyebrow">題目會怎麼變</p>
+      <h2><span class="nb">老師換個問法，</span><span class="nb">你要知道什麼</span></h2>
+    </header>
+    <p>這一題的句子可以拆成三塊：成本的條件、市場結構、貿易的種類。老師可以只換其中一塊，也可以把整句倒過來問。先自己換換看，每一種組合，下面都會告訴你這句話對不對，錯的話它其實在講什麼。</p>
+
+    <figure class="fig wide rv morph" id="fig5">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>5</b></span>
+        <div><h4>題目變形器</h4><p>換掉句子裡的三個詞</p></div>
+      </header>
+      <p class="morph__sent" lang="en">Two countries engaged in trade in products with <b data-out="cost">scale economies</b>, produced under conditions of <b data-out="mkt">monopolistic competition</b>, are likely to be engaged in <b data-out="type">intra-industry trade</b>.</p>
+      <div class="morph__rows">
+        <div class="morph__row">
+          <span>成本的條件</span>
+          <div class="seg" role="group" aria-label="成本的條件" data-slot="cost">
+            <button type="button" data-v="scale economies" aria-pressed="true" lang="en">scale economies</button>
+            <button type="button" data-v="constant returns to scale" aria-pressed="false" lang="en">constant returns to scale</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>市場結構</span>
+          <div class="seg" role="group" aria-label="市場結構" data-slot="mkt">
+            <button type="button" data-v="monopolistic competition" aria-pressed="true" lang="en">monopolistic competition</button>
+            <button type="button" data-v="perfect competition" aria-pressed="false" lang="en">perfect competition</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>貿易的種類</span>
+          <div class="seg" role="group" aria-label="貿易的種類" data-slot="type">
+            <button type="button" data-v="intra-industry trade" aria-pressed="true" lang="en">intra-industry trade</button>
+            <button type="button" data-v="inter-industry trade" aria-pressed="false" lang="en">inter-industry trade</button>
+          </div>
+        </div>
+      </div>
+      <div class="verdict is-true" aria-live="polite">
+        <span class="verdict__mark" aria-hidden="true">
+          <svg class="i-yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19.5 7"/></svg>
+          <svg class="i-no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6.5 6.5 17.5 17.5M17.5 6.5 6.5 17.5"/></svg>
+        </span>
+        <h5></h5><p></p>
+      </div>
+    </figure>
+
+    <div class="ways wide">
+      <article class="way rv">
+        <p class="way__no">換法 1</p>
+        <h4>換說法</h4>
+        <p>不講模型的條件，直接描述現象：一個國家 <span class="t" lang="en">both exports and imports a similar type of commodity</span>。看到「又出口又進口」加上「相似的商品」，就是 <span class="t" lang="en">intra-industry trade</span>。</p>
+        <p class="src">2025 期末考第 2 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 2</p>
+        <h4>換問題</h4>
+        <p>不問它是哪一種貿易，改問它什麼時候占多數。答案是兩國的相對要素稟賦差異小。其他選項不是讓比較利益變強，就是把產品差異化或規模經濟拿掉。</p>
+        <p class="src">老師練習題 Ch8 第 7 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 3</p>
+        <h4>倒過來問</h4>
+        <p>圈題給條件、問結果。倒過來就是給結果、問條件：很像的國家之間為什麼會有貿易？答案是成對的兩個詞，<span class="t" lang="en">product differentiation</span> 和 <span class="t" lang="en">internal economies of scale</span>。</p>
+        <p class="src">自編變化題，依據投影片 8-28</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 4</p>
+        <h4>換干擾項</h4>
+        <p>選項裡放 <span class="t" lang="en">Heckscher-Ohlin</span>、<span class="t" lang="en">constant returns to scale</span>、<span class="t" lang="en">perfect competition</span>、<span class="t" lang="en">different factor endowment</span>。這些全部屬於比較利益那一邊，看到就知道它講的是產業間貿易。</p>
+        <p class="src">圈題的選項 C、D，2025 期末考第 2 題的選項 B、D、E</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ D ═════════ -->
+  <section class="part" id="part-d" data-label="D 一頁整理">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">D</span>
+      <p class="eyebrow">一頁整理</p>
+      <h2>考前只看這一頁</h2>
+    </header>
+
+    <div class="sheet rv">
+      <ol>
+        <li><span class="t" lang="en">Inter-industry trade</span>：不同產業互換，像汽車換糧食。原因是 <span class="t" lang="en">comparative advantage</span>，模型是 Ricardian 和 Heckscher-Ohlin。</li>
+        <li><span class="t" lang="en">Intra-industry trade</span>：<span class="t" lang="en">two-way exchanges of similar goods</span>，像汽車換汽車。原因是 <span class="t" lang="en">product differentiation</span> 加上 <span class="t" lang="en">internal economies of scale</span>，市場結構是 <span class="t" lang="en">monopolistic competition</span>。</li>
+        <li>兩國越像，也就是相對要素稟賦的差異越小，<span class="t" lang="en">intra-industry trade</span> 的比重越高。它大約占世界貿易的 25–50%，最明顯的是先進工業國家之間的製造品貿易。</li>
+        <li>好處有兩個：<span class="t" lang="en">a greater variety at a lower price</span>，以及廠商合併生產、享受規模經濟。小國得到的好處比大國多。</li>
+        <li>產業內貿易指數 ＝ 出口和進口裡比較小的那個 ÷ 兩者的平均。0 是完全單向，1 是出口等於進口。</li>
+      </ol>
+    </div>
+
+    <p class="subhead wide">名詞解釋可以這樣寫</p>
+    <div class="terms wide">
+      <article class="term rv">
+        <h4 lang="en">Intra-industry trade</h4>
+        <p class="term__zh">產業內貿易</p>
+        <p>同一個產業裡，相似商品的雙向貿易：一個國家同時出口也進口同一類商品。原因是產品差異化加上內部規模經濟，常見於彼此相似的先進工業國家之間。</p>
+        <p class="en" lang="en">Two-way exchanges of similar goods: a country both exports and imports goods of the same industry. It arises from product differentiation and internal economies of scale.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Inter-industry trade</h4>
+        <p class="term__zh">產業間貿易</p>
+        <p>用一個產業的商品換另一個產業的商品，例如出口汽車、進口糧食。原因是比較利益，每個國家出口自己有比較利益的商品。</p>
+        <p class="en" lang="en">The exchange of the goods of one industry for the goods of another, such as cars for food. It is based on comparative advantage.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Product differentiation</h4>
+        <p class="term__zh">產品差異化</p>
+        <p>每家廠商的產品都和對手的不完全一樣，消費者各有偏好。它是壟斷性競爭模型的假設之一，和內部規模經濟合起來，就會產生產業內貿易。</p>
+        <p class="en" lang="en">Each firm can differentiate its product from the product of competitors. Together with internal economies of scale, it leads to intra-industry trade.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Index of intra-industry trade</h4>
+        <p class="term__zh">產業內貿易指數</p>
+        <p>一個產業的出口和進口裡，比較小的那個除以兩者的平均。只有單向貿易時是 0，出口等於進口時是 1，越接近 1 代表產業內貿易越多。</p>
+        <p class="en" lang="en">I = min{exports, imports} / [(exports + imports) / 2]. It equals 0 when trade flows in only one direction and 1 when exports equal imports.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ E ═════════ -->
+  <section class="part" id="part-e" data-label="E 做題">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">E</span>
+      <p class="eyebrow">做題</p>
+      <h2><span class="nb">換你了：</span><span class="nb">1 題圈題，</span><span class="nb">4 題變化題</span></h2>
+    </header>
+
+    <div class="gate" id="gate">
+      <h3>都讀完了嗎</h3>
+      <p><span class="nb">題目是考卷上的英文原文，</span><span class="nb">可以隨時打開中文對照。</span><span class="nb">每答一題，會逐一解釋每個選項。</span></p>
+      <div class="gate__list">
+        <span class="src src--circled">老師圈題 1 題</span>
+        <span class="src">老師練習題 1 題</span>
+        <span class="src src--exam">2025 期末考 1 題</span>
+        <span class="src">自編變化題 2 題</span>
+      </div>
+      <button class="btn" id="gate-btn" type="button">開始做題<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+
+    <div class="quiz" id="quiz" hidden></div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  內容依據 Krugman, Obstfeld and Melitz《International Economics: Theory and Policy》第 12 版第 8 章，以及老師的上課投影片與練習題。
+</footer>
+
+<script src="js/stops.js"></script>
+<script src="js/site.js"></script>
+<script src="js/figs.js"></script>
+<script src="js/l08.js"></script>
+</body>
+</html>

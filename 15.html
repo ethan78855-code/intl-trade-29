@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-ch="9">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 15 關｜自願出口設限：自願少賣，好處送給外國｜國貿通關</title>
+<meta name="description" content="國貿期末 29 題，一題一關。第 15 關：老師圈題 Ch9 第 14 題，進口配額、配額租與自願出口設限（VER）。">
+<meta name="theme-color" content="#6D28D9">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('gm29.theme'); } catch (e) {}
+  if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t;
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Big+Shoulders+Stencil+Display:wght@900&family=LXGW+WenKai+TC&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<style>
+/* 第 15 關專用：Table 9-1 的差異格、英文作答示範 */
+/* 大標第二行有 6 個字，寬螢幕時縮一點，避免最後一個字自己掉到第三行 */
+.tbl td.l15-diff { outline: 3px solid var(--buoy); outline-offset: -3px; }
+.l15-mob { display: none; }
+@media (max-width: 640px) {
+  /* 手機上只留不一樣的兩欄：前兩欄四種政策都一樣 */
+  #f4-tbl th:nth-child(2), #f4-tbl th:nth-child(3), #f4-tbl td:nth-child(2), #f4-tbl td:nth-child(3) { display: none; }
+  #f4-tbl th { white-space: normal; }
+  .l15-mob { display: block; margin-top: 10px; font-size: 14.5px; line-height: 1.7; color: var(--steel); }
+}
+.l15-ans { margin-top: 22px; padding: 18px 22px; border-radius: 12px; background: var(--wash); border-left: 5px solid var(--box); }
+.l15-ans__label { margin: 0 0 8px; font-size: 14px; font-weight: 900; letter-spacing: .06em; color: var(--box-ink); }
+.l15-ans ol { margin: 0; padding-left: 1.3em; }
+.l15-ans li { margin: 10px 0; line-height: 1.75; }
+.l15-ans li p { margin: 0; }
+.l15-ans li p[lang="en"] { font-family: var(--f-en); font-size: 17px; }
+.l15-ans li p.l15-zh { margin-top: 4px; font-size: 14.5px; color: var(--steel); }
+</style>
+</head>
+<body data-stop="15">
+
+<div class="bar">
+  <a class="bar__brand" href="index.html"><span class="bar__glyph" aria-hidden="true"></span>國貿通關</a>
+  <div class="bar__where">
+    <span class="bar__stop">15 / 29</span>
+    <span class="bar__part" id="bar-part">自願出口設限</span>
+  </div>
+  <button class="bar__theme" id="theme-btn" type="button" aria-label="切換深色或淺色">
+    <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>
+    <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg>
+  </button>
+  <span class="bar__read" aria-hidden="true"></span>
+</div>
+
+<div class="hero-wrap">
+  <header class="boxhero">
+    <div class="boxhero__rail" aria-hidden="true"></div>
+    <div class="boxhero__body">
+      <div class="boxhero__code" aria-hidden="true">CH09·Q14<small>15 / 29</small></div>
+      <div>
+        <p class="boxhero__chips"><span class="chip chip--solid">第 15 關</span><span class="chip chip--line">老師圈題 Ch9 第 14 題</span></p>
+        <h1 style="--h1n:6">自願少賣，<br>好處送給外國</h1>
+        <p class="boxhero__sub">自願出口設限<span lang="en">Voluntary export restraint</span></p>
+        <dl class="plate">
+          <div><dt>閱讀</dt><dd>13<small>分鐘</small></dd></div>
+          <div><dt>互動圖</dt><dd>6<small>張</small></dd></div>
+          <div><dt>題目</dt><dd>5<small>題</small></dd></div>
+        </dl>
+      </div>
+      <svg class="boxhero__curve" viewBox="0 0 440 290" role="img" aria-label="供需圖：世界價格 2，限制進口後國內價格變成 4。中間那一塊價差 c 是配額租，在 VER 之下被箭頭送到外國，本國福利一定下降。">
+        <path class="hc-axis" d="M60 14V250H300"/>
+        <text class="hc-cap" x="68" y="24">價格</text>
+        <path class="hc-line2" d="M158 22.5 298 197.5"/>
+        <path class="hc-line2" d="M74 232.5 242 22.5"/>
+        <path class="hc-dash" d="M60 180H284"/>
+        <path class="hc-dash" d="M60 110H228"/>
+        <text class="hc-mid" x="52" y="188" text-anchor="end">2</text>
+        <g class="hc-pt"><circle class="hc-dot" cx="60" cy="110" r="7"/><text class="hc-mid" x="46" y="118" text-anchor="end">4</text></g>
+        <g class="hc-pt"><rect class="hc-box--hot" x="172" y="110" width="56" height="70"/><text class="hc-mid hc-ink" x="200" y="153" text-anchor="middle">c</text><text class="hc-cap" x="200" y="210" text-anchor="middle">rents</text></g>
+        <g class="hc-pt"><path class="hc-arrow" d="M236 145H314"/><rect class="hc-box" x="322" y="104" width="108" height="82" rx="6"/><text class="hc-mid" x="376" y="142" text-anchor="middle">外國</text><text class="hc-cap" x="376" y="168" text-anchor="middle">foreigners</text></g>
+        <g class="hc-pt"><text class="hc-cap" x="322" y="226">本國福利</text><text class="hc-mid" x="322" y="256">Falls</text></g>
+        <text class="hc-cap" x="180" y="276" text-anchor="middle">VER：配額由出口國執行</text>
+      </svg>
+    </div>
+    <div class="boxhero__rail" aria-hidden="true"></div>
+  </header>
+</div>
+
+<nav class="route" aria-label="這一關的路線">
+  <ol>
+    <li><a href="#part-a" data-part="a"><b>A</b>需要的知識</a></li>
+    <li><a href="#part-b" data-part="b"><b>B</b>周圍的知識</a></li>
+    <li><a href="#part-c" data-part="c"><b>C</b>題目怎麼變</a></li>
+    <li><a href="#part-d" data-part="d"><b>D</b>一頁整理</a></li>
+    <li><a href="#part-e" data-part="e"><b>E</b>做題</a></li>
+  </ol>
+</nav>
+
+<main class="lesson">
+
+  <section class="intro">
+    <p class="lead">前面幾關的政策都跟「錢」有關：關稅是對進口品收稅，出口補貼是政府發錢。這一關換成兩種<mark>直接限制數量</mark>的政策：進口配額，和它的近親自願出口設限。</p>
+    <p>老師圈的這一題是四格填空：自願出口設限對生產者、消費者、政府收入、整體福利各有什麼影響。前兩格和關稅一樣，真正在考的是後兩格。關鍵只有一個問題：價格被推高以後，中間多出來的那一塊錢最後落到誰的口袋。先把下面讀懂，最後再做題。</p>
+    <div class="takeaway">
+      <h2>讀完這一關，你會</h2>
+      <ul>
+        <li>說得出 <span class="t" lang="en">import quota</span> 怎麼推高國內價格，以及 <span class="t" lang="en">quota rents</span> 是誰的</li>
+        <li>知道 <span class="t" lang="en">VER</span> 和配額只差在誰執行，而這一點讓本國福利一定下降</li>
+        <li>背得出 Table 9-1 的四欄，並用英文寫出 VER 的名詞解釋</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═════════ A ═════════ -->
+  <section class="part" id="part-a" data-label="A 需要的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">A</span>
+      <p class="eyebrow">這題需要的知識</p>
+      <h2><span class="nb">價格一樣被推高，</span><span class="nb">差在那塊錢給誰</span></h2>
+    </header>
+
+    <h3 id="a1"><i>A1</i><span><span class="nb">進口配額：</span><span class="nb">不收稅，直接限量</span></span></h3>
+    <p>先用一個為了說明而舉的小市場。某個國家的國內需求是 <i>P</i> = 10 − <i>Q</i>，國內供給是 <i>P</i> = <i>Q</i>，世界價格是 2。自由貿易時，國內價格就是 2：國內廠商只願意生產 2 單位，消費者想買 8 單位，中間差的 6 單位靠進口。</p>
+    <p>現在政府說：「這個東西一年最多只能進口 2 單位。」這就是<strong>進口配額</strong>（<span class="t" lang="en">import quota</span>）。政府通常會發<strong>進口許可證</strong>（<span class="t" lang="en">licenses</span>，也叫 <span class="t" lang="en">quota rights</span>），手上有許可證的人才能進口。</p>
+
+    <div class="quick" data-right="c">
+      <p class="quick__label">先猜猜看</p>
+      <p class="quick__q">進口從 6 單位被壓到 2 單位，國內價格會怎樣？</p>
+      <div class="quick__opts"><button type="button" data-k="a">還是 2，世界價格沒變</button><button type="button" data-k="b">下跌</button><button type="button" data-k="c">上漲</button></div>
+      <p class="quick__why" hidden>價格 2 的時候大家想買 8 單位，國內只做 2 單位，再加上 2 單位的進口也只有 4 單位，東西不夠賣。買不到的人願意出更高的價，價格就被推上去，一直漲到買的量剛好等於賣的量為止。</p>
+    </div>
+
+    <p>東西不夠賣，價格就會往上漲。漲價有兩個效果：國內廠商願意多生產，消費者願意少買一點。漲到「國內需求 − 國內供給 = 配額」的那個價格就停下來。在這個例子裡，價格漲到 4：國內生產 4 單位，消費者買 6 單位，差的 2 單位剛好就是配額。</p>
+
+    <figure class="fig wide rv" id="fig1">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>1</b></span>
+        <div><h4>配額越緊，國內價格越高</h4><p>拉滑桿，改變一年最多能進口幾單位</p></div>
+      </header>
+      <div id="f1-chart"></div>
+      <div class="fig__ctrl">
+        <label for="f1-q">配額（最多進口幾單位）</label>
+        <input class="rng" id="f1-q" type="range" min="0" max="6" step="1" value="2">
+        <output for="f1-q" id="f1-qo">2</output>
+      </div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>國內生產</dt><dd id="f1-s">4</dd></div>
+        <div class="stat"><dt>國內消費</dt><dd id="f1-d">6</dd></div>
+        <div class="stat stat--hot"><dt>國內價格</dt><dd id="f1-p">4</dd></div>
+        <div class="stat"><dt>效果一樣的關稅</dt><dd id="f1-t">2</dd></div>
+      </dl>
+      <p class="fig__note" id="f1-note"></p>
+      <figcaption>配額是 6 的時候，等於沒有限制，價格停在世界價格 2。配額每少 1 單位，國內價格就漲 0.5。配額是 0，等於完全不貿易，價格回到國內自己供需相等的 5。最右邊那一格是「要讓進口剛好變成這麼多，需要課多少關稅」。</figcaption>
+    </figure>
+
+    <p>最右邊那一格很重要：配額 2 單位，和每單位課 2 的關稅，最後的國內價格、生產、消費、進口全部一樣。配額只是換一個方式，達到和關稅一樣的價格。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">An import quota is a restriction on the quantity of a good that may be imported.<span lang="zh-Hant">進口配額是對某種商品可以進口的數量所設的限制。</span></blockquote>
+      <blockquote lang="en">A binding import quota will push up the price of the import because the quantity demanded will exceed the quantity supplied by Home producers and from imports.<span lang="zh-Hant">有約束力的進口配額會推高進口品的價格，因為需求量會超過本國生產者加上進口所能供應的量。</span></blockquote>
+      <p>老師在投影片上把 <span class="t" lang="en">licenses</span> 註記為「進口許可證」，<span class="t" lang="en">quota rights</span> 註記為「配額權」。<span class="t" lang="en">Binding</span> 的意思是配額真的有綁住人，比自由貿易時的進口量還少。如果配額比 6 還大，大家照樣進口 6 單位，配額就沒有作用。</p>
+    </div>
+
+    <h3 id="a2"><i>A2</i><span><span class="nb">配額租：</span><span class="nb">本來是稅收的那一塊</span></span></h3>
+    <p>價格從 2 漲到 4，誰得到、誰失去，和第 12 關的關稅一模一樣，可以用同樣的 a、b、c、d 四塊來算：</p>
+    <ul class="dots">
+      <li><strong>消費者</strong>每單位多付 2，損失 a + b + c + d。</li>
+      <li><strong>國內生產者</strong>每單位多收 2，多得到 a。</li>
+      <li>b 和 d 兩個三角形是<strong>生產扭曲</strong>和<strong>消費扭曲</strong>（<span class="t" lang="en">production and consumption distortions</span>）：多做了比世界價格貴的東西、少買了本來願意買的東西。這兩塊沒有人得到。</li>
+    </ul>
+    <p>只剩中間那一塊 c 不一樣。如果是關稅，c 是政府收的稅：每單位稅 2，乘上進口 2 單位，等於 4。換成配額，政府一毛錢都沒收。可是進口品一樣在國外用 2 買進、在國內用 4 賣出，每單位多賺的 2 跑去哪裡了。</p>
+    <p>答案是<mark>拿到許可證的人</mark>。他們在國外用世界價格買進，回國用比較高的國內價格賣出，賺走中間的價差。這塊錢叫做<strong>配額租</strong>（<span class="t" lang="en">quota rents</span>）。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">When a quota instead of a tariff is used to restrict imports, the government receives no revenue.<span lang="zh-Hant">用配額而不是關稅來限制進口時，政府收不到任何收入。</span></blockquote>
+      <blockquote lang="en">Instead, the revenue from selling imports at high prices goes to quota license holders.<span lang="zh-Hant">用高價賣出進口品的收入，反而流到配額許可證的持有人手上。</span></blockquote>
+      <blockquote lang="en">These extra revenues are called quota rents.<span lang="zh-Hant">這些多出來的收入叫做配額租。</span></blockquote>
+      <p>老師在 <span class="t" lang="en">quota rents</span> 下面註記的中文就是「配額租」。</p>
+    </div>
+
+    <p>課本用美國的糖配額當例子（Figure 9-13）。下面把它一步一步畫出來，數字都是課本圖上的。</p>
+
+    <figure class="fig wide rv steps" id="fig2">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>2</b></span>
+        <div><h4><span class="nb">美國糖配額：</span><span class="nb">價差那一塊給了許可證持有人</span></h4><p>按「下一步」，一步一步看</p></div>
+      </header>
+      <div id="f2-chart"></div>
+      <ol class="steps__list">
+        <li><b>自由貿易</b>世界價格每噸 275 美元。美國自己生產 1.8 百萬噸，消費 6.9 百萬噸，進口 5.1 百萬噸。</li>
+        <li><b>配額把進口壓到 3 百萬噸</b>糖不夠賣，美國國內價格漲到每噸 426 美元。國內生產增加到 2.7，消費減少到 5.7，兩者相差 3，剛好是配額。</li>
+        <li><b>四塊面積</b>消費者損失 a + b + c + d，生產者得到 a，b 和 d 是扭曲造成的損失。</li>
+        <li><b>c 是配額租</b>每噸價差 426 − 275 = 151 美元，乘上 3 百萬噸，c 大約是 4.5 億美元。政府沒收到，歸許可證持有人。</li>
+      </ol>
+      <div class="steps__nav"><button type="button" data-dir="-1">上一步</button><span class="steps__count">1 / 4</span><button type="button" data-dir="1">下一步</button></div>
+      <figcaption>價格和數量照課本 Figure 9-13。課本圖上的曲線只是示意，這裡用直線連過圖上的四個點。c 是長方形，算法和曲線形狀無關：151 × 3 = 453 百萬美元。</figcaption>
+    </figure>
+
+    <aside class="tag">
+      <p class="tag__label">白話說</p>
+      <p>配額就像一張「低價進貨、高價賣出」的門票。關稅是政府自己收這筆錢，配額是把這筆錢送給拿到門票的人。</p>
+    </aside>
+
+    <h3 id="a3"><i>A3</i><span><span class="nb">自願出口設限：</span><span class="nb">換外國來發門票</span></span></h3>
+    <p>如果這張門票不是本國政府發的，而是由<strong>出口國</strong>自己限制「每年最多賣多少到你家」，就叫<strong>自願出口設限</strong>（<span class="t" lang="en">voluntary export restraint</span>，簡稱 <span class="t" lang="en">VER</span>）。效果和進口配額一樣：進口量被限制，國內價格上漲。差別只在誰執行。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">A voluntary export restraint works like an import quota, except that the quota is imposed by the exporting country rather than the importing country.<span lang="zh-Hant">自願出口設限的作用就像進口配額，只是配額是由出口國而不是進口國來實施。</span></blockquote>
+      <blockquote lang="en">The profits or rents from this policy are earned by foreign governments or foreign producers.<span lang="zh-Hant">這個政策產生的利潤或租，由外國政府或外國生產者賺走。</span></blockquote>
+      <blockquote lang="en">Foreigners sell a restricted quantity at an increased price.<span lang="zh-Hant">外國人用提高後的價格，賣出受限制的數量。</span></blockquote>
+    </div>
+
+    <p>誰執行，門票就在誰手上。VER 是出口國分配出口的額度，所以用 4 賣進你家、每單位多賺 2 的，是外國的出口商或外國政府。<mark>c 這一塊從本國的口袋，搬到了外國的口袋。</mark>下面這張圖把三種政策放在一起比：價格完全一樣，只有 c 的顏色和歸屬在變。</p>
+
+    <figure class="fig wide rv" id="fig3">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>3</b></span>
+        <div><h4>同樣的價格，c 歸誰決定本國賺賠</h4><p>切換三種政策，再拉滑桿改變限制得多緊</p></div>
+      </header>
+      <div class="seg" role="group" aria-label="政策" id="f3-pol">
+        <button type="button" data-v="tariff" aria-pressed="false">關稅</button>
+        <button type="button" data-v="quota" aria-pressed="false">進口配額</button>
+        <button type="button" data-v="ver" aria-pressed="true">VER</button>
+      </div>
+      <div class="split">
+        <div class="plot-host" id="f3-chart"></div>
+        <div id="f3-bars"></div>
+      </div>
+      <div class="legend"><span><i class="sw-box"></i>a 生產者多得到</span><span><i class="sw-stop"></i>b、d 扭曲損失</span><span><i class="sw-buoy"></i>c 留在本國</span><span><i class="sw-stop2"></i>c 流到外國</span></div>
+      <div class="fig__ctrl">
+        <label for="f3-m">允許進口幾單位</label>
+        <input class="rng" id="f3-m" type="range" min="1" max="5" step="1" value="2">
+        <output for="f3-m" id="f3-mo">2</output>
+      </div>
+      <p class="fig__note" id="f3-note"></p>
+      <figcaption>三種政策的價格、生產、消費都一樣，所以 a、b、d 三塊完全一樣。關稅時 c 是政府的稅收，配額時 c 是本國許可證持有人的配額租，這兩種的本國福利都只少了 b + d。VER 時 c 變成紅色，因為它被外國賺走，本國福利少了 b + c + d。</figcaption>
+    </figure>
+
+    <p>現在可以把圈題的四個空格逐一填起來：</p>
+    <div class="tbl wide rv"><table>
+      <thead><tr><th scope="col">空格</th><th scope="col">VER 的效果</th><th scope="col">理由</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">生產者剩餘<span lang="en">Producer surplus</span></th><td class="up">increase</td><td>國內價格上漲，國內廠商多賣、每單位多收，得到 a。</td></tr>
+        <tr><th scope="row">消費者剩餘<span lang="en">Consumer surplus</span></th><td class="down">decrease</td><td>國內價格上漲，消費者少買、每單位多付，損失 a + b + c + d。</td></tr>
+        <tr><th scope="row">政府收入<span lang="en">Government revenue</span></th><td class="flat">have no effect on</td><td>VER 不是稅，本國政府沒收錢，也沒花錢。</td></tr>
+        <tr class="is-hot"><th scope="row">整體福利<span lang="en">National welfare</span></th><td class="down">decrease</td><td>a 只是從消費者轉給生產者；b、d 損失掉；c 被外國拿走。淨效果 −(b + c + d)，一定是負的。</td></tr>
+      </tbody>
+    </table></div>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p>政府收入那一格是「沒有影響」，不是「減少」。VER 讓本國少賺了本來可以收的稅，但政府的收入本身沒有變，題目問的是收入有沒有變。減少是出口補貼的答案，因為補貼要政府花錢。</p>
+    </div>
+
+    <div class="key">
+      <p class="key__label">一句話記住</p>
+      <p>配額和 VER 都讓價格上漲、生產者得到、消費者損失、政府收不到錢。VER 的 <span class="t" lang="en">rents</span> 歸 <span class="t" lang="en">foreigners</span>，所以 <span class="t" lang="en">national welfare</span> 一定 <span class="t" lang="en">falls</span>。</p>
+    </div>
+  </section>
+
+  <!-- ═════════ B ═════════ -->
+  <section class="part" id="part-b" data-label="B 周圍的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">B</span>
+      <p class="eyebrow">周圍的相關知識</p>
+      <h2><span class="nb">四種政策放在一起，</span><span class="nb">只差最後兩格</span></h2>
+    </header>
+    <p>這一題的錯誤選項不是亂寫的。五個選項裡，有三個剛好是 Table 9-1 其他政策的答案。把整張表弄懂，題目換成別的政策也不會被騙。</p>
+
+    <h3 id="b1"><i>B1</i><span><span class="nb">Table 9-1：</span><span class="nb">四種政策的總表</span></span></h3>
+    <p>課本把這一章的四種政策整理成一張表。前兩列四種政策都一樣，因為它們都讓本國價格上漲。差別全部在後兩列。</p>
+
+    <figure class="fig wide rv" id="fig4">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>4</b></span>
+        <div><h4><span class="nb">課本 Table 9-1：</span><span class="nb">配額和 VER 只差一格</span></h4><p>按一種政策看它那一列，或按「比較配額和 VER」</p></div>
+      </header>
+      <div class="seg" role="group" aria-label="看哪一種政策" id="f4-seg">
+        <button type="button" data-v="tariff" aria-pressed="false">關稅</button>
+        <button type="button" data-v="subsidy" aria-pressed="false">出口補貼</button>
+        <button type="button" data-v="quota" aria-pressed="false">進口配額</button>
+        <button type="button" data-v="ver" aria-pressed="true">VER</button>
+        <button type="button" data-v="qv" aria-pressed="false">比較配額和 VER</button>
+      </div>
+      <div class="tbl" id="f4-tbl" style="margin-top:16px"><table>
+        <thead><tr><th scope="col"><span class="sr">政策</span></th><th scope="col">生產者剩餘<span lang="en">Producer surplus</span></th><th scope="col">消費者剩餘<span lang="en">Consumer surplus</span></th><th scope="col">政府收入<span lang="en">Government revenue</span></th><th scope="col">整體福利<span lang="en">Overall national welfare</span></th></tr></thead>
+        <tbody>
+          <tr data-r="tariff"><th scope="row">關稅<span lang="en">Tariff</span></th><td class="up">增加<small>Increases</small></td><td class="down">減少<small>Falls</small></td><td class="up">增加<small>Increases</small></td><td class="amb">不一定<small>Ambiguous (falls for small country)</small></td></tr>
+          <tr data-r="subsidy"><th scope="row">出口補貼<span lang="en">Export subsidy</span></th><td class="up">增加<small>Increases</small></td><td class="down">減少<small>Falls</small></td><td class="down">減少<small>Falls (government spending rises)</small></td><td class="down">減少<small>Falls</small></td></tr>
+          <tr data-r="quota"><th scope="row">進口配額<span lang="en">Import quota</span></th><td class="up">增加<small>Increases</small></td><td class="down">減少<small>Falls</small></td><td class="flat">不變<small>No change (rents to license holders)</small></td><td class="amb">不一定<small>Ambiguous (falls for small country)</small></td></tr>
+          <tr data-r="ver" class="is-hot"><th scope="row">自願出口設限<span lang="en">Voluntary export restraint</span></th><td class="up">增加<small>Increases</small></td><td class="down">減少<small>Falls</small></td><td class="flat">不變<small>No change (rents to foreigners)</small></td><td class="down">減少<small>Falls</small></td></tr>
+        </tbody>
+      </table></div>
+      <p class="l15-mob">手機上省略了生產者剩餘和消費者剩餘兩欄：四種政策都是生產者剩餘增加（Increases）、消費者剩餘減少（Falls）。</p>
+      <p class="fig__note" id="f4-note"></p>
+      <figcaption>表格內容照課本 Table 9-1（投影片 9-47），中文是翻譯。每一列下面的小字是課本的英文原文。</figcaption>
+    </figure>
+
+    <p>為什麼配額的整體福利是「不一定」，VER 卻是「減少」。回到第 12 關的大國關稅：大國限制進口，會把外國的出口價格壓低，多出一塊<strong>貿易條件利得</strong>（<span class="t" lang="en">terms of trade gain</span>），也就是面積 e。</p>
+    <ul class="dots">
+      <li><strong>進口配額</strong>：許可證在本國人手上。他們在國外用被壓低的價格買、在國內用高價賣，c 和 e 都留在本國。所以配額和關稅一樣，大國時 e 有可能大過 b + d，福利不一定下降；小國沒有 e，福利一定下降。</li>
+      <li><strong>VER</strong>：門票在外國人手上，賣進來的是外國人，價格是高的國內價格。c 被拿走，也沒有 e 可以抵銷，不管大國小國，本國福利都下降。</li>
+    </ul>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Tariffs generate government revenue; export subsidies drain it; import quotas do not affect government revenue.<span lang="zh-Hant">關稅帶來政府收入，出口補貼消耗政府收入，進口配額不影響政府收入。</span></blockquote>
+      <blockquote lang="en">All these trade policies create production and consumption distortions.<span lang="zh-Hant">這些貿易政策全部都會造成生產扭曲和消費扭曲。</span></blockquote>
+    </div>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p>題目沒說是小國時，配額的整體福利選 <span class="t" lang="en">have an ambiguous effect on</span>，跟課本的表一致。VER 就算沒說大國小國，也是 <span class="t" lang="en">decrease</span>。這兩題的選項幾乎一樣，只差最後一格。</p>
+    </div>
+
+    <h3 id="b2"><i>B2</i><span><span class="nb">出口國為什麼願意</span><span class="nb">「自願」少賣</span></span></h3>
+    <p>名字叫「自願」，其實通常不是出口國自己想做的。投影片說得很直接：這種限制通常是進口國要求的。</p>
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">These restraints are usually requested by the importing country.<span lang="zh-Hant">這種限制通常是進口國要求的。</span></blockquote>
+    </div>
+    <p>那出口國為什麼會答應。從 A3 的圖就看得出來：VER 之下，外國出口商雖然賣得比較少，但每一單位都用比較高的國內價格賣，c 這塊配額租歸他們。課本也提到，出口國答應自我設限，常是為了避免進口國祭出其他更嚴格的貿易限制。對出口國來說，與其被課關稅（那塊錢歸對方政府），不如自己限量（那塊錢歸自己）。</p>
+    <p>老師在投影片上註記的例子是「1984 美日半導體自動出口設限協定」：日本限制自己的半導體出口到美國。注意老師寫的是「自動出口設限」，和「自願出口設限」是同一個東西，都是 VER。名詞解釋要翻成中文時，照老師的寫法最保險。</p>
+
+    <div class="cards wide">
+      <div class="card card--box"><h5>進口國</h5><p lang="en">Importing country</p><p>要求對方設限，保護自己的產業。生產者得到 a，消費者損失 a + b + c + d。</p><ul><li>政府收入不變</li><li>整體福利一定下降</li></ul></div>
+      <div class="card card--stop"><h5>出口國</h5><p lang="en">Exporting country</p><p>自己執行限量，賣得少但賣得貴。</p><ul><li>賺走配額租 c</li><li>避免對方採取更嚴格的限制</li></ul></div>
+    </div>
+
+    <h3 id="b3"><i>B3</i><span><span class="nb">價差那一塊，</span><span class="nb">各種政策下歸誰</span></span></h3>
+    <p>把這一章所有限制進口的政策放在一起，判斷的問題都一樣：國內價格被推高之後，中間那一塊價差給了誰。投影片最後還提到<strong>本地自製率要求</strong>（<span class="t" lang="en">local content requirement</span>）：規定最終產品有一定比例要在國內生產。它既不給政府收入，也不產生配額租，較貴的國產零件成本會攤進最終產品的價格，轉嫁給消費者。</p>
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Local content requirement provides neither (a) government revenue (as a tariff would) nor (b) quota rents.<span lang="zh-Hant">本地自製率要求既不會帶來 (a) 政府收入（關稅才會），也不會產生 (b) 配額租。</span></blockquote>
+    </div>
+
+    <figure class="fig wide rv" id="fig5">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>5</b></span>
+        <div><h4>判斷錢流向誰，就判斷得出福利</h4><p>每一句選一個：這塊錢歸誰</p></div>
+      </header>
+      <div id="f5"></div>
+      <figcaption>同一個問題問七次：價格被推高之後，價差那一塊給了誰。給本國（政府或許可證持有人），本國福利只損失 b + d；給外國，就再多損失 c。</figcaption>
+    </figure>
+  </section>
+
+  <!-- ═════════ C ═════════ -->
+  <section class="part" id="part-c" data-label="C 題目怎麼變">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">C</span>
+      <p class="eyebrow">題目會怎麼變</p>
+      <h2><span class="nb">換一種政策，</span><span class="nb">後兩格就跟著換</span></h2>
+    </header>
+    <p>這一題是 Ch9 練習題裡的一整組：第 12、13、14 題的題幹完全一樣，只把政策換成出口補貼、進口配額、VER。老師最可能的變法就是換政策。下面先自己換換看，每一種組合都會告訴你這句話對不對、錯的話它其實是哪一種政策的答案。</p>
+
+    <figure class="fig wide rv morph" id="fig6">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>6</b></span>
+        <div><h4>題目變形器</h4><p>換掉句子裡紫色的三個詞</p></div>
+      </header>
+      <p class="morph__sent" lang="en">A(n) <b data-out="pol">voluntary export restraint</b> will increase producer surplus, decrease consumer surplus, <b data-out="gov">have no effect on</b> government revenue, and <b data-out="w">decrease</b> overall domestic national welfare.</p>
+      <div class="morph__rows">
+        <div class="morph__row">
+          <span>哪一種政策</span>
+          <div class="seg" role="group" aria-label="哪一種政策" data-slot="pol">
+            <button type="button" data-v="voluntary export restraint" aria-pressed="true" lang="en">voluntary export restraint</button>
+            <button type="button" data-v="import quota" aria-pressed="false" lang="en">import quota</button>
+            <button type="button" data-v="tariff" aria-pressed="false" lang="en">tariff</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>政府收入</span>
+          <div class="seg" role="group" aria-label="政府收入" data-slot="gov">
+            <button type="button" data-v="have no effect on" aria-pressed="true" lang="en">have no effect on</button>
+            <button type="button" data-v="increase" aria-pressed="false" lang="en">increase</button>
+            <button type="button" data-v="decrease" aria-pressed="false" lang="en">decrease</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>整體福利</span>
+          <div class="seg" role="group" aria-label="整體福利" data-slot="w">
+            <button type="button" data-v="decrease" aria-pressed="true" lang="en">decrease</button>
+            <button type="button" data-v="have an ambiguous effect on" aria-pressed="false" lang="en">have an ambiguous effect on</button>
+          </div>
+        </div>
+      </div>
+      <div class="verdict is-true" aria-live="polite">
+        <span class="verdict__mark" aria-hidden="true">
+          <svg class="i-yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19.5 7"/></svg>
+          <svg class="i-no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6.5 6.5 17.5 17.5M17.5 6.5 6.5 17.5"/></svg>
+        </span>
+        <h5></h5><p></p>
+      </div>
+    </figure>
+
+    <div class="ways wide">
+      <article class="way rv">
+        <p class="way__no">換法 1</p>
+        <h4>換成進口配額</h4>
+        <p>題幹一字不改，只把 VER 換成 <span class="t" lang="en">import quota</span>。前三格完全一樣，最後一格從 <span class="t" lang="en">decrease</span> 變成 <span class="t" lang="en">have an ambiguous effect on</span>，因為配額租留在本國，大國還可能有貿易條件利得。</p>
+        <p class="src">老師練習題 Ch9 第 13 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 2</p>
+        <h4>換成出口補貼或關稅</h4>
+        <p>第三格是最好的分辨點：關稅讓政府收入 <span class="t" lang="en">increase</span>，出口補貼讓它 <span class="t" lang="en">decrease</span>，配額和 VER 是 <span class="t" lang="en">have no effect on</span>。圈題的選項 A 是關稅的組合，選項 B 是出口補貼的組合。</p>
+        <p class="src">老師練習題 Ch9 第 12 題、第 11 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 3</p>
+        <h4>不填表，問誰執行、租歸誰</h4>
+        <p>直接考投影片的句子：VER 由 <span class="t" lang="en">exporting country</span> 執行、通常由 <span class="t" lang="en">importing country</span> 要求、<span class="t" lang="en">rents</span> 由 <span class="t" lang="en">foreign governments or foreign producers</span> 賺走。老師常把 exporting 和 importing 對調來出錯誤選項。</p>
+        <p class="src">投影片 9-41，本關自編題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 4</p>
+        <h4>名詞解釋</h4>
+        <p>2025 期末考的名詞解釋第 1 題就是 VER：要翻成中文，再用自己的話解釋意思。下面有一份可以直接照著寫的英文答案。</p>
+        <p class="src">2025 期末考名詞解釋第 1 題</p>
+      </article>
+    </div>
+
+    <h3 id="c1"><i>C1</i><span><span class="nb">名詞解釋：</span><span class="nb">VER 怎麼用英文寫</span></span></h3>
+    <p>名詞解釋要先寫出全名和中文翻譯，再用三、四句英文講清楚。順序照「是什麼、誰執行、誰要求、錢歸誰、福利怎樣」寫，每一句都對到投影片上的一個重點。</p>
+
+    <div class="l15-ans">
+      <p class="l15-ans__label">作答示範</p>
+      <ol>
+        <li><p lang="en">VER (voluntary export restraint), 自願出口設限.</p><p class="l15-zh">先寫全名和中文。考卷只寫縮寫 VER，所以一定要把全名拼出來。</p></li>
+        <li><p lang="en">A VER works like an import quota, except that the quota is imposed by the exporting country rather than the importing country.</p><p class="l15-zh">是什麼、誰執行。這句就是投影片的原句，最安全。</p></li>
+        <li><p lang="en">It is usually requested by the importing country.</p><p class="l15-zh">誰要求。點出「自願」其實是被要求的。</p></li>
+        <li><p lang="en">It raises the price in the importing country, so domestic producers gain and consumers lose, but the government gets no revenue. The quota rents are earned by foreign governments or foreign producers.</p><p class="l15-zh">效果和錢歸誰，對到 Table 9-1 的前三格。</p></li>
+        <li><p lang="en">Therefore, a VER always lowers the importing country's national welfare, and it is more costly than a tariff that restricts imports by the same amount.</p><p class="l15-zh">福利的結論。最後半句是加分用的比較，對應 A3 的圖：同樣的價格，關稅只損失 b + d，VER 損失 b + c + d。</p></li>
+      </ol>
+    </div>
+    <p>時間不夠時，只寫第 1、2、4 句也能把重點講完：全名、出口國執行、租歸外國。</p>
+  </section>
+
+  <!-- ═════════ D ═════════ -->
+  <section class="part" id="part-d" data-label="D 一頁整理">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">D</span>
+      <p class="eyebrow">一頁整理</p>
+      <h2>考前只看這一頁</h2>
+    </header>
+
+    <div class="sheet rv">
+      <ol>
+        <li><span class="t" lang="en">Import quota</span> 直接限制進口量。進口變少，東西不夠賣，國內價格上漲，效果和一個等額的關稅一樣。</li>
+        <li>價差乘上進口量那一塊 c，關稅時是政府的稅收，配額時是許可證持有人的 <span class="t" lang="en">quota rents</span>，政府收入 <span class="t" lang="en">no change</span>。</li>
+        <li><span class="t" lang="en">VER</span> 是由 <span class="t" lang="en">exporting country</span> 執行的配額，通常是 <span class="t" lang="en">importing country</span> 要求的。<span class="t" lang="en">Rents</span> 歸外國政府或外國生產者。</li>
+        <li>Table 9-1 的前兩列四種政策都是 PS 增加、CS 減少。政府收入：關稅增加、補貼減少、配額和 VER 不變。整體福利：關稅和配額不一定（小國下降），補貼和 VER 一定下降。</li>
+        <li>圈題的答案：<span class="t" lang="en">increase; decrease; have no effect on; decrease</span>。換成配額，最後一格改成 <span class="t" lang="en">have an ambiguous effect on</span>。</li>
+      </ol>
+    </div>
+
+    <p class="subhead wide">名詞解釋可以這樣寫</p>
+    <div class="terms wide">
+      <article class="term rv">
+        <h4 lang="en">Voluntary export restraint (VER)</h4>
+        <p class="term__zh">自動出口設限（自願出口設限）<em>2025 期末考考過</em></p>
+        <p>作用和進口配額一樣，但配額是由出口國執行，通常是應進口國要求。進口國價格上漲，政府收不到錢，配額租歸外國，所以進口國的福利一定下降。</p>
+        <p class="en" lang="en">A VER works like an import quota, except that the quota is imposed by the exporting country, usually at the request of the importing country. The rents are earned by foreign governments or foreign producers, so the importing country's national welfare falls.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Import quota</h4>
+        <p class="term__zh">進口配額</p>
+        <p>直接限制某種商品可以進口的數量，通常用發放進口許可證來執行。有約束力的配額會推高國內價格。</p>
+        <p class="en" lang="en">A restriction on the quantity of a good that may be imported, usually enforced by issuing licenses. A binding quota pushes up the domestic price.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Quota rents</h4>
+        <p class="term__zh">配額租</p>
+        <p>用配額限制進口時，進口品在國內以高價賣出的額外收入。政府收不到，歸配額許可證的持有人。</p>
+        <p class="en" lang="en">The extra revenue from selling imports at high prices under a quota. It goes to quota license holders instead of the government.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Local content requirement</h4>
+        <p class="term__zh">本地自製率要求</p>
+        <p>規定最終產品有一定比例（用價值或實體數量計算）必須在國內生產。它不產生政府收入，也不產生配額租。</p>
+        <p class="en" lang="en">A regulation that requires a specified fraction of a final good to be produced domestically. It provides neither government revenue nor quota rents.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ E ═════════ -->
+  <section class="part" id="part-e" data-label="E 做題">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">E</span>
+      <p class="eyebrow">做題</p>
+      <h2><span class="nb">換你了：</span><span class="nb">1 題圈題，</span><span class="nb">4 題變化題</span></h2>
+    </header>
+
+    <div class="gate" id="gate">
+      <h3>都讀完了嗎</h3>
+      <p><span class="nb">題目是考卷上的英文原文，</span><span class="nb">可以隨時打開中文對照。</span><span class="nb">每答一題，會逐一解釋每個選項。</span></p>
+      <div class="gate__list">
+        <span class="src src--circled">老師圈題 1 題</span>
+        <span class="src">老師練習題 1 題</span>
+        <span class="src">自編變化題 3 題</span>
+      </div>
+      <button class="btn" id="gate-btn" type="button">開始做題<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+
+    <div class="quiz" id="quiz" hidden></div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  內容依據 Krugman, Obstfeld and Melitz《International Economics: Theory and Policy》第 12 版第 9 章（Figure 9-13、Table 9-1），以及老師的上課投影片與練習題。
+</footer>
+
+<script src="js/stops.js"></script>
+<script src="js/site.js"></script>
+<script src="js/figs.js"></script>
+<script src="js/l15.js"></script>
+</body>
+</html>

@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-ch="12">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 27 關｜策略性貿易政策：補貼一點點，嚇退對手｜國貿通關</title>
+<meta name="description" content="國貿期末 29 題，一題一關。第 27 關：老師圈題 Ch12 第 2 題，Brander–Spencer 分析與策略性貿易政策。">
+<meta name="theme-color" content="#3D4F66">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('gm29.theme'); } catch (e) {}
+  if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t;
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Big+Shoulders+Stencil+Display:wght@900&family=LXGW+WenKai+TC&family=Noto+Sans+TC:wght@400;500;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<style>
+/* 第 27 關專用：在報酬矩陣上標出「現在看的那幾格」 */
+.l27-pay { margin-top: 14px; }
+.l27-pay td { transition: opacity .25s, box-shadow .25s; }
+.l27-pay.l27-focus td:not(.payoff__corner):not(.l27-hi) { opacity: .4; }
+.payoff td.l27-hi { box-shadow: inset 0 0 0 3px var(--box); }
+.payoff td.l27-hi.is-nash { box-shadow: inset 0 0 0 3px var(--box); background: var(--buoy-tint); }
+.l27-cap { margin-top: 6px; font-size: 14px; color: var(--steel); text-align: center; }
+</style>
+</head>
+<body data-stop="27">
+
+<div class="bar">
+  <a class="bar__brand" href="index.html"><span class="bar__glyph" aria-hidden="true"></span>國貿通關</a>
+  <div class="bar__where">
+    <span class="bar__stop">27 / 29</span>
+    <span class="bar__part" id="bar-part">策略性貿易政策</span>
+  </div>
+  <button class="bar__theme" id="theme-btn" type="button" aria-label="切換深色或淺色">
+    <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>
+    <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg>
+  </button>
+  <span class="bar__read" aria-hidden="true"></span>
+</div>
+
+<div class="hero-wrap">
+  <header class="boxhero">
+    <div class="boxhero__rail" aria-hidden="true"></div>
+    <div class="boxhero__body">
+      <div class="boxhero__code" aria-hidden="true">CH12·Q02<small>27 / 29</small></div>
+      <div>
+        <p class="boxhero__chips"><span class="chip chip--solid">第 27 關</span><span class="chip chip--line">老師圈題 Ch12 第 2 題</span></p>
+        <h1 style="--h1n:6">補貼一點點，<br>嚇退對手</h1>
+        <p class="boxhero__sub">策略性貿易政策<span lang="en">Strategic trade policy (Brander–Spencer)</span></p>
+        <dl class="plate">
+          <div><dt>閱讀</dt><dd>13<small>分鐘</small></dd></div>
+          <div><dt>互動圖</dt><dd>5<small>張</small></dd></div>
+          <div><dt>題目</dt><dd>5<small>題</small></dd></div>
+        </dl>
+      </div>
+      <svg class="boxhero__curve" viewBox="0 0 440 290" role="img" aria-label="兩根直條：歐盟補貼 Airbus 25，Airbus 的利潤卻變成 125。多出來的 100 是 Boeing 被嚇退後讓出來的利潤，這叫 deterrent effect。">
+        <path class="hc-axis" d="M30 240H424"/>
+        <rect class="hc-box" x="72" y="202" width="92" height="38" rx="3"/>
+        <rect class="hc-box" x="270" y="202" width="92" height="38" rx="3"/>
+        <rect class="hc-box--hot" x="270" y="52" width="92" height="150" rx="3"/>
+        <path class="hc-dash" d="M164 202H270"/>
+        <path class="hc-arrow" d="M178 160 246 120M232 116 246 120 241 134"/>
+        <text class="hc-cap" x="40" y="88">deterrent</text>
+        <text class="hc-cap" x="40" y="106">effect</text>
+        <g class="hc-pt"><text x="118" y="190" text-anchor="middle"><tspan class="hc-num">25</tspan></text><text class="hc-cap" x="118" y="266" text-anchor="middle">歐盟補貼</text></g>
+        <g class="hc-pt"><text x="316" y="40" text-anchor="middle"><tspan class="hc-num">125</tspan></text><text class="hc-cap" x="316" y="266" text-anchor="middle">Airbus 利潤</text></g>
+        <g class="hc-pt"><text class="hc-mid hc-ink" x="316" y="134" text-anchor="middle">+100</text><text class="hc-cap hc-ink" x="316" y="156" text-anchor="middle">Boeing 讓出</text></g>
+      </svg>
+    </div>
+    <div class="boxhero__rail" aria-hidden="true"></div>
+  </header>
+</div>
+
+<nav class="route" aria-label="這一關的路線">
+  <ol>
+    <li><a href="#part-a" data-part="a"><b>A</b>需要的知識</a></li>
+    <li><a href="#part-b" data-part="b"><b>B</b>周圍的知識</a></li>
+    <li><a href="#part-c" data-part="c"><b>C</b>題目怎麼變</a></li>
+    <li><a href="#part-d" data-part="d"><b>D</b>一頁整理</a></li>
+    <li><a href="#part-e" data-part="e"><b>E</b>做題</a></li>
+  </ol>
+</nav>
+
+<main class="lesson">
+
+  <section class="intro">
+    <p class="lead">上一關講的是主張政府積極出手的第一個理由：知識會外溢，廠商投資太少。Ch12 還有第二個理由，故事更像一場心理戰：有些市場只養得起一家廠商，<mark>政府先給本國廠商一點補貼，外國對手就不敢進來</mark>。</p>
+    <p>這就是 <strong>Brander–Spencer 分析</strong>，課本用 Boeing 和 Airbus 兩家飛機公司當例子。老師圈的這一題問的是：歐盟補貼 Airbus 25，Airbus 的利潤卻多出 125，為什麼會比補貼本身還多。答案只有一個關鍵字，但要先把兩張報酬表看懂，才不會被其他四個聽起來很專業的選項騙走。</p>
+    <div class="takeaway">
+      <h2>讀完這一關，你會</h2>
+      <ul>
+        <li>看懂報酬矩陣，自己找出 Boeing 和 Airbus 各會怎麼選</li>
+        <li>說得出補貼 25 為什麼換到 125：關鍵是 <span class="t" lang="en">deterrent effect</span></li>
+        <li>知道這套政策的三個批評，以及 <span class="t" lang="en">excess profits</span> 只存在於不完全競爭的市場</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═════════ A ═════════ -->
+  <section class="part" id="part-a" data-label="A 需要的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">A</span>
+      <p class="eyebrow">這題需要的知識</p>
+      <h2><span class="nb">先看懂報酬表，</span><span class="nb">再看補貼改變了什麼</span></h2>
+    </header>
+
+    <h3 id="a1"><i>A1</i><span><span class="nb">只養得起一家的市場：</span><span class="nb">Table 12-1</span></span></h3>
+    <p>想像一條小巷子只夠養活一間早餐店。只有你一家開，每天穩賺；隔壁也開，兩家搶同一批客人，誰都賺不回裝潢費；你不開，就什麼都沒有。你要不要開，<mark>完全看對方開不開</mark>。</p>
+    <p>大型客機就是這種市場。研發一款新飛機要先砸一大筆錢，全世界的訂單只夠一家把成本賺回來。課本假設全世界只有兩家廠商：美國的 Boeing 和歐洲的 Airbus。兩家都只能決定一件事：<strong>生產</strong>（<span class="t" lang="en">produce</span>）或<strong>不生產</strong>（<span class="t" lang="en">don't produce</span>）。四種組合下，兩家各賺多少，寫成一張表，叫<strong>報酬矩陣</strong>（<span class="t" lang="en">payoff matrix</span>）。</p>
+    <ul class="dots">
+      <li>每一列是 Boeing 的選擇，每一欄是 Airbus 的選擇。</li>
+      <li>每一格有兩個數字：上面是 Boeing 的利潤，下面是 Airbus 的利潤。</li>
+      <li>兩家都生產：各賠 5。只有一家生產：那一家賺 100，另一家 0。都不生產：都是 0。</li>
+    </ul>
+
+    <figure class="fig wide rv" id="fig1">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>1</b></span>
+        <div><h4><span class="nb">沒有補貼時，</span><span class="nb">誰先進場誰贏</span></h4><p>切換「誰先進場」，看哪一格會成真</p></div>
+      </header>
+      <div class="seg" role="group" aria-label="誰先進場" id="f1-seg">
+        <button type="button" data-v="sim" aria-pressed="true">同時決定</button>
+        <button type="button" data-v="b" aria-pressed="false">Boeing 先進場</button>
+        <button type="button" data-v="a" aria-pressed="false">Airbus 先進場</button>
+      </div>
+      <div id="f1-pay" class="l27-pay"></div>
+      <p class="l27-cap">數字下面畫線 = 對方這樣選時，自己最好的選擇。黃色格子 = 兩家都不想改的結果（均衡）。</p>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>Boeing 的利潤</dt><dd id="f1-b">100 或 0</dd></div>
+        <div class="stat"><dt>Airbus 的利潤</dt><dd id="f1-a">0 或 100</dd></div>
+      </dl>
+      <p class="fig__note" id="f1-note"></p>
+      <figcaption>數字是課本 Table 12-1。兩家同時決定時，有兩個黃色格子：哪一家生產都可能。只要有一家先進場，另一家看到自己進來只會賠 5，就選擇不生產，先進場的那一家獨拿 100。</figcaption>
+    </figure>
+
+    <p>怎麼找出每一家會怎麼選？方法叫<strong>找最佳反應</strong>：先假設對方的選擇固定，再比較自己的兩個數字，挑大的。</p>
+    <ul class="dots">
+      <li>如果 Airbus 生產：Boeing 生產賠 5，不生產拿 0，所以 Boeing <strong>不生產</strong>。</li>
+      <li>如果 Airbus 不生產：Boeing 生產賺 100，不生產拿 0，所以 Boeing <strong>生產</strong>。</li>
+    </ul>
+    <p>Airbus 的情況完全對稱。結果是：<strong>對方生產，我就不生產；對方不生產，我就生產</strong>。兩家都不想改變的格子叫<strong>均衡</strong>（<span class="t" lang="en">equilibrium</span>），這張表有兩個：(Boeing 生產, Airbus 不生產) 和 (Boeing 不生產, Airbus 生產)。表本身決定不了是哪一個，要看誰先動。老師在這張表旁邊寫了一個名字：<strong>懦夫賽局</strong>（<span class="t" lang="en">chicken game</span>），兩台車對衝，先閃開的那個輸，但都不閃就兩敗俱傷。</p>
+
+    <div class="quick" data-right="b">
+      <p class="quick__label">先猜猜看</p>
+      <p class="quick__q">Boeing 已經在生產了。照 Table 12-1，Airbus 該不該進場？</p>
+      <div class="quick__opts"><button type="button" data-k="a">進場，各拚一半</button><button type="button" data-k="b">不進場</button><button type="button" data-k="c">看歐盟心情</button></div>
+      <p class="quick__why" hidden>Boeing 已經生產，Airbus 進場會賠 5，不進場是 0。0 比 −5 好，所以不進場。這就是投影片說的：Boeing 先生產，Airbus 就會覺得生產不划算。</p>
+    </div>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">If Boeing produces first, then Airbus will not find it profitable to produce.<span lang="zh-Hant">如果 Boeing 先生產，Airbus 就會發現生產無利可圖。</span></blockquote>
+      <blockquote lang="en">But a subsidy by the European Union can alter the outcome by making it profitable for Airbus to produce regardless of Boeing’s action.<span lang="zh-Hant">但歐盟的補貼可以改變結果：讓 Airbus 不管 Boeing 怎麼做，生產都有利可圖。</span></blockquote>
+      <p>第二句的 <span class="t" lang="en">regardless of Boeing’s action</span>（不管 Boeing 怎麼做）是整個故事的轉折點，下一節就來看它。</p>
+    </div>
+
+    <h3 id="a2"><i>A2</i><span><span class="nb">歐盟補貼 25：</span><span class="nb">Table 12-2</span></span></h3>
+    <p>現在假設 Boeing 原本領先，沒有補貼時結果是 Boeing 賺 100、Airbus 0。歐盟宣布：只要 Airbus 生產，就給它 25。補貼只發給生產的 Airbus，所以表上只有「Airbus 生產」那一欄，Airbus 的數字各加 25：</p>
+    <ul class="dots">
+      <li>兩家都生產：Airbus 從 −5 變成 <strong>20</strong>。Boeing 還是 −5。</li>
+      <li>只有 Airbus 生產：Airbus 從 100 變成 <strong>125</strong>。</li>
+    </ul>
+    <p>這兩個小小的改動，讓 Airbus 的想法完全變了。不管 Boeing 生產（20 比 0 大）還是不生產（125 比 0 大），Airbus 都選生產。Boeing 也看得懂這張表，它知道 Airbus 一定會進場，自己再進來只會賠 5，於是<mark>Boeing 被嚇得不敢進場</mark>。</p>
+
+    <figure class="fig wide rv" id="fig2">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>2</b></span>
+        <div><h4><span class="nb">補貼超過 5，</span><span class="nb">Boeing 就退出</span></h4><p>拉滑桿改變歐盟給 Airbus 的補貼，看黃色格子怎麼跳</p></div>
+      </header>
+      <div id="f2-pay" class="l27-pay"></div>
+      <div class="fig__ctrl">
+        <label for="f2-s">歐盟每次補貼 Airbus</label>
+        <input class="rng" id="f2-s" type="range" min="0" max="40" step="5" value="25">
+        <output for="f2-s" id="f2-so">25</output>
+      </div>
+      <div id="f2-bars"></div>
+      <p class="fig__note" id="f2-note"></p>
+      <figcaption>補貼 25 時，歐盟付出 25，Airbus 從 0 變成 125，扣掉補貼歐洲淨得 100，正好是 Boeing 失去的 100。補貼不超過 5 時，Airbus 跟在 Boeing 後面進場最多打平，嚇不走 Boeing，結果和沒補貼一樣。</figcaption>
+    </figure>
+
+    <p>拉一拉滑桿，會發現一件有趣的事：只要補貼超過 5，結果就一樣是 Boeing 退出、歐洲淨賺 100。補貼 25 是投影片用的數字，照這張表的數字推，其實只要比 5 多一點就夠了。這就是這一關標題「補貼一點點，嚇退對手」的意思。</p>
+
+    <h3 id="a3"><i>A3</i><span><span class="nb">為什麼利潤比補貼多：</span><span class="nb">嚇阻效果</span></span></h3>
+    <p>算一下帳。補貼 25，Airbus 的利潤從 0 變成 125，增加了 125。<strong>多出來的 100 不是歐盟給的</strong>，是 Boeing 退出以後，讓出來的那份獨佔利潤。補貼本身只是「一張保證書」：它向 Boeing 保證 Airbus 一定會生產。下面一步一步把 Boeing 和 Airbus 的推理走一遍。</p>
+
+    <figure class="fig wide rv steps" id="fig3">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>3</b></span>
+        <div><h4><span class="nb">25 怎麼變成 125：</span><span class="nb">四步推理</span></h4><p>按「下一步」，表上會亮起這一步要比較的格子</p></div>
+      </header>
+      <div id="f3-pay" class="l27-pay"></div>
+      <ol class="steps__list">
+        <li><b>第一步：如果 Boeing 生產，Airbus 怎麼選</b>看上面那一列 Airbus 的數字：生產拿 20，不生產拿 0。Airbus 選生產。沒有補貼時這裡是 −5，Airbus 會退；現在不會了。</li>
+        <li><b>第二步：如果 Boeing 不生產，Airbus 怎麼選</b>看下面那一列：生產拿 125，不生產拿 0。Airbus 還是選生產。兩種情況都選生產，這就是 <span class="t" lang="en">regardless of Boeing’s action</span>。</li>
+        <li><b>第三步：Boeing 知道 Airbus 一定生產</b>所以 Boeing 只需要看左邊那一欄：自己生產賠 5，不生產拿 0。Boeing 選不生產，也就是被嚇退了（<span class="t" lang="en">deterred from entering</span>）。</li>
+        <li><b>第四步：算總帳</b>結果是 Boeing 0、Airbus 125。125 = 原本屬於 Boeing 的獨佔利潤 100 + 補貼 25。歐盟付 25，換到 125；扣掉補貼，歐洲多了 100，美國少了 100。</li>
+      </ol>
+      <div class="steps__nav"><button type="button" data-dir="-1">上一步</button><span class="steps__count">1 / 4</span><button type="button" data-dir="1">下一步</button></div>
+    </figure>
+
+    <p>這個「讓對手不敢進來」的效果，課本叫<strong>嚇阻效果</strong>（<span class="t" lang="en">deterrent effect</span>），老師在投影片上寫的中文是「阻嚇作用」。補貼讓利潤增加得比補貼本身還多，靠的就是它。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">If Boeing expects that the European Union will subsidize Airbus, Boeing will be deterred from entering the industry.<span lang="zh-Hant">如果 Boeing 預期歐盟會補貼 Airbus，Boeing 就會被嚇得不敢進入這個產業。</span></blockquote>
+      <blockquote lang="en">The subsidy raises profits more than the amount of the subsidy itself due to its deterrent effect on foreign competition.<span lang="zh-Hant">補貼讓利潤增加得比補貼本身還多，原因是它對外國競爭者的嚇阻效果。</span></blockquote>
+      <p>第二句幾乎就是圈題的正確選項：<span class="t" lang="en">the deterrent effect of the subsidy on foreign competition</span>。</p>
+    </div>
+
+    <p>圈題的其他四個選項，各在講別的東西：<span class="t" lang="en">"multiplier" effect</span> 是總體經濟學講政府花錢帶動 GDP；<span class="t" lang="en">military-industrial complex</span> 是政治學名詞；<span class="t" lang="en">forward and backward linkage</span> 是發展經濟學講帶動上下游；<span class="t" lang="en">economies of scale</span> 只是「市場只養得起一家」的背景，最像對的，但多出來的 100 是從 Boeing 移過來的，不是 Airbus 成本下降變出來的。</p>
+
+    <div class="key">
+      <p class="key__label">一句話記住</p>
+      <p>補貼的作用是保證本國廠商一定生產，讓外國對手不敢進來。利潤比補貼多，是因為 <span class="t" lang="en">deterrent effect on foreign competition</span>。</p>
+    </div>
+  </section>
+
+  <!-- ═════════ B ═════════ -->
+  <section class="part" id="part-b" data-label="B 周圍的知識">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">B</span>
+      <p class="eyebrow">周圍的相關知識</p>
+      <h2><span class="nb">利潤從哪來，</span><span class="nb">這招又哪裡會失靈</span></h2>
+    </header>
+    <p>這一題的錯誤選項不是亂寫的，同一節投影片的其他句子，老師也出成了別的練習題。把它們也弄懂，題目換個方向問就不會被騙。</p>
+
+    <h3 id="b1"><i>B1</i><span><span class="nb">能搶的只有超額利潤，</span><span class="nb">只在不完全競爭裡有</span></span></h3>
+    <p>Airbus 搶到的 100 有個名字，叫<strong>超額利潤</strong>（<span class="t" lang="en">excess profits</span>，也叫 <span class="t" lang="en">excess returns</span> 或 <span class="t" lang="en">rents</span>）。意思是：扣掉所有成本，包括「這筆錢拿去做別的同樣風險的投資本來能賺的」，還多出來的那一塊。</p>
+    <p>這種利潤只會出現在<strong>不完全競爭</strong>（<span class="t" lang="en">imperfect competition</span>）的產業，也就是只有少數幾家大廠的市場，像大型客機。如果是很多小廠的完全競爭市場，誰賺得特別多，新廠就會湧進來把利潤競爭掉，沒有東西可以搶。<mark>Brander–Spencer 分析要成立，市場一定要是不完全競爭</mark>。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Excess profits are revenues that exceed all opportunity costs: profits higher than what equally risky investments elsewhere in the economy earn.<span lang="zh-Hant">超額利潤是超過所有機會成本的收入：也就是比經濟體中其他風險相同的投資所賺的還要高的利潤。</span></blockquote>
+      <blockquote lang="en">In an imperfectly competitive industry, government subsidies can shift excess profits from a foreign firm to a domestic firm.<span lang="zh-Hant">在不完全競爭的產業中，政府補貼可以把超額利潤從外國廠商移轉到本國廠商。</span></blockquote>
+    </div>
+    <p>用這種方式讓本國廠商在生產上占到策略優勢的政策，就叫<strong>策略性貿易政策</strong>（<span class="t" lang="en">strategic trade policy</span>）。投影片的定義是：<span class="t" lang="en">A government policy to give a domestic firm a strategic advantage in production is called a strategic trade policy.</span> 2025 期末考第 19 題就是考這個定義，正確選項把三個關鍵字都放進去了：<span class="t" lang="en">excess profits</span>、<span class="t" lang="en">imperfect competition</span>、<span class="t" lang="en">subsidies</span>。</p>
+
+    <h3 id="b2"><i>B2</i><span><span class="nb">三個批評：</span><span class="nb">算不準、會報復、被操縱</span></span></h3>
+    <p>課本在講完這個例子以後，馬上列出三個問題。前兩個可以直接在報酬表上看出來。</p>
+    <ul class="dots">
+      <li><strong>資訊不夠</strong>（<span class="t" lang="en">information</span>）：政府要知道每一格的利潤才算得準，但這些數字很難知道。表上的數字稍微不同，結論就完全不一樣。投影片舉的例子是：如果 Boeing 其實有只有它自己知道的更好技術，就算 Airbus 生產，Boeing 照樣有利可圖。</li>
+      <li><strong>外國報復</strong>（<span class="t" lang="en">foreign retaliation</span>）：歐盟補貼 Airbus，美國也可以補貼 Boeing。結果誰都嚇不走，還打起貿易戰，浪費納稅人的錢。</li>
+      <li><strong>被政治操縱</strong>：策略性貿易政策和任何貿易政策一樣，可能被有政治勢力的團體拿去圖利自己（<span class="t" lang="en">manipulated by politically powerful groups</span>）。</li>
+    </ul>
+
+    <figure class="fig wide rv" id="fig4">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>4</b></span>
+        <div><h4><span class="nb">數字差一點，</span><span class="nb">補貼就變成虧本</span></h4><p>切換三種情況，看黃色格子和兩邊的總帳</p></div>
+      </header>
+      <div class="seg" role="group" aria-label="情況" id="f4-seg">
+        <button type="button" data-v="ok" aria-pressed="true">照投影片</button>
+        <button type="button" data-v="info" aria-pressed="false">Boeing 較強</button>
+        <button type="button" data-v="war" aria-pressed="false">美國報復</button>
+      </div>
+      <div id="f4-pay" class="l27-pay"></div>
+      <dl class="stats" aria-live="polite">
+        <div class="stat"><dt>歐盟付的補貼</dt><dd id="f4-s">25</dd></div>
+        <div class="stat"><dt>Airbus 的利潤</dt><dd id="f4-a">125</dd></div>
+        <div class="stat stat--hot"><dt>歐洲淨得（利潤 − 補貼）</dt><dd id="f4-eu">+100</dd></div>
+        <div class="stat"><dt>美國淨得（利潤 − 補貼）</dt><dd id="f4-us">0</dd></div>
+      </dl>
+      <p class="fig__note" id="f4-note"></p>
+      <figcaption>「照投影片」是課本 Table 12-2。「Boeing 較強」的 +5 是為了說明而舉的數字：兩家都生產時，Boeing 其實還能賺 5，只是歐盟不知道。「美國報復」是美國也補貼 Boeing 25，就是投影片說的外國報復。</figcaption>
+    </figure>
+
+    <div class="trap">
+      <p class="trap__label">陷阱</p>
+      <p>「補貼讓利潤增加得比補貼還多」只在 Boeing 真的被嚇退時才成立。嚇退失敗（資訊錯了、對方報復），Airbus 的利潤增加得比補貼還少，補貼就是賠錢的生意。考題問「為什麼比補貼多」，答案永遠是嚇阻效果，不是補貼本身有什麼魔法。</p>
+    </div>
+
+    <h3 id="b3"><i>B3</i><span><span class="nb">以鄰為壑，</span><span class="nb">和日本記憶體的教訓</span></span></h3>
+    <p>回頭看圖 2 的總帳：歐洲多的 100，剛好是美國少的 100。全世界的利潤沒有變多，只是從一國搬到另一國。這種<strong>犧牲別國來讓自己變好</strong>的政策，叫<strong>以鄰為壑</strong>（<span class="t" lang="en">beggar-thy-neighbor</span>）。</p>
+    <p>練習題第 7 題問：在產業政策上提出以鄰為壑的論點，對補貼的理由有什麼影響？答案是<strong>削弱</strong>（<span class="t" lang="en">weakens the argument for subsidies</span>）。道理接著 B2：既然我的好處就是你的損失，你一定會想辦法報復，最後就是圖 4 第三種情況，兩邊都虧。這個詞投影片上沒有出現，但它講的就是投影片的第二個批評。</p>
+    <p>另一個常被拿出來的例子是日本的半導體記憶體（<span class="t" lang="en">semiconductor</span>，題目寫的是 RAM）。1980 年代日本在記憶體市場很強，美國很多人擔心日本會一路稱霸電腦產業，主張美國也要有計畫地扶植高科技產業。投影片的結論是，這個擔心後來證明沒有根據。</p>
+
+    <div class="exam">
+      <p class="exam__label">課本投影片原句</p>
+      <blockquote lang="en">Fear in the 1980s that Japan’s dominance of the semiconductor memory market would translate into a broader dominance of computers and related technologies proved to be unfounded.<span lang="zh-Hant">1980 年代擔心日本在半導體記憶體市場的優勢會擴大成對電腦及相關技術的全面優勢，這個擔心後來證明是沒有根據的。</span></blockquote>
+    </div>
+    <p>練習題第 3 題把日本保護記憶體廠商的經驗當成<strong>反面教材</strong>（<span class="t" lang="en">object lesson</span>）：政府精心規劃的產業政策，可能適得其反、浪費大量資源（<span class="t" lang="en">backfire and cause a large waste of resources</span>）。題目裡說「成功」的選項，方向都反了。</p>
+  </section>
+
+  <!-- ═════════ C ═════════ -->
+  <section class="part" id="part-c" data-label="C 題目怎麼變">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">C</span>
+      <p class="eyebrow">題目會怎麼變</p>
+      <h2><span class="nb">老師換個問法，</span><span class="nb">你要知道什麼</span></h2>
+    </header>
+    <p>Ch12 這一節的考題幾乎都從投影片的同幾句話變出來：補貼為什麼有效、利潤從哪來、這個政策叫什麼、哪裡會失靈。先把圈題的句子拆成三個可以換的地方，自己換換看。每一種組合，下面都會告訴你這句話對不對，錯的話錯在哪裡。</p>
+
+    <figure class="fig wide rv morph" id="fig5">
+      <header class="fig__head">
+        <span class="fig__no">圖 <b>5</b></span>
+        <div><h4>題目變形器</h4><p>換掉句子裡藍色的三個地方</p></div>
+      </header>
+      <p class="morph__sent" lang="en">In an industry with <b data-out="mkt">imperfect</b> competition, the subsidy raises profits by <b data-out="amt">more than</b> the subsidy because of <b data-out="why">its deterrent effect</b>.</p>
+      <div class="morph__rows">
+        <div class="morph__row">
+          <span>市場</span>
+          <div class="seg" role="group" aria-label="哪一種市場" data-slot="mkt">
+            <button type="button" data-v="imperfect" aria-pressed="true" lang="en">imperfect</button>
+            <button type="button" data-v="perfect" aria-pressed="false" lang="en">perfect</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>利潤增加多少</span>
+          <div class="seg" role="group" aria-label="利潤增加多少" data-slot="amt">
+            <button type="button" data-v="more than" aria-pressed="true" lang="en">more than</button>
+            <button type="button" data-v="less than" aria-pressed="false" lang="en">less than</button>
+          </div>
+        </div>
+        <div class="morph__row">
+          <span>原因</span>
+          <div class="seg" role="group" aria-label="原因" data-slot="why">
+            <button type="button" data-v="its deterrent effect" aria-pressed="true" lang="en">deterrent effect</button>
+            <button type="button" data-v="the multiplier effect" aria-pressed="false" lang="en">multiplier effect</button>
+            <button type="button" data-v="economies of scale" aria-pressed="false" lang="en">economies of scale</button>
+          </div>
+        </div>
+      </div>
+      <div class="verdict is-true" aria-live="polite">
+        <span class="verdict__mark" aria-hidden="true">
+          <svg class="i-yes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19.5 7"/></svg>
+          <svg class="i-no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6.5 6.5 17.5 17.5M17.5 6.5 6.5 17.5"/></svg>
+        </span>
+        <h5></h5><p></p>
+      </div>
+    </figure>
+
+    <div class="ways wide">
+      <article class="way rv">
+        <p class="way__no">換法 1</p>
+        <h4>換問題：模型強調什麼</h4>
+        <p>不問補貼為什麼有效，改問這個模型凸顯了什麼東西的存在。答案是不完全競爭市場裡的超額報酬（<span class="t" lang="en">excess returns, or rents, available in non-competitive markets</span>）。看到 <span class="t" lang="en">highly competitive markets</span> 就刪掉。飛機只是例子，不是重點。</p>
+        <p class="src">老師練習題 Ch12 第 6 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 2</p>
+        <h4>換成定義題</h4>
+        <p>問哪一句在描述 <span class="t" lang="en">strategic trade policy</span>。找同時有 <span class="t" lang="en">shift excess profits from foreign firms to domestic firms</span>、<span class="t" lang="en">imperfect competition</span>、<span class="t" lang="en">subsidies</span> 的那一句。取消關稅、取消補貼的是自由貿易；環保和勞工標準是 Ch12 後半的另一個主題。</p>
+        <p class="src">2025 期末考第 19 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 3</p>
+        <h4>換方向：問它的缺點</h4>
+        <p>問 <span class="t" lang="en">beggar-thy-neighbor</span> 的論點對補貼是加分還是扣分。好處是從別國搶來的，別國會報復，所以是 <span class="t" lang="en">weakens</span>。也可能直接問三個批評：<span class="t" lang="en">information</span>、<span class="t" lang="en">retaliation</span>、<span class="t" lang="en">political manipulation</span>。</p>
+        <p class="src">老師練習題 Ch12 第 7 題</p>
+      </article>
+      <article class="way rv">
+        <p class="way__no">換法 4</p>
+        <h4>換成真實案例</h4>
+        <p>問日本保護記憶體產業給了什麼教訓。關鍵字是 <span class="t" lang="en">object lesson</span>（反面教材），答案是政府的策略規劃可能 <span class="t" lang="en">backfire</span>、浪費資源。說政策「成功」創造比較利益或超額報酬的選項都是反的。</p>
+        <p class="src">老師練習題 Ch12 第 3 題</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ D ═════════ -->
+  <section class="part" id="part-d" data-label="D 一頁整理">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">D</span>
+      <p class="eyebrow">一頁整理</p>
+      <h2>考前只看這一頁</h2>
+    </header>
+
+    <div class="sheet rv">
+      <ol>
+        <li>Table 12-1：兩家都生產各賠 5，只有一家生產賺 100。沒有補貼時，誰先進場誰贏，有兩個均衡。</li>
+        <li>Table 12-2：歐盟補貼 Airbus 25，Airbus 不管 Boeing 怎麼做都生產（20 &gt; 0、125 &gt; 0），Boeing 被嚇退，Airbus 拿 125。</li>
+        <li>利潤增加得比補貼多（125 &gt; 25），原因是 <span class="t" lang="en">the deterrent effect of the subsidy on foreign competition</span>。多出的 100 是從 Boeing 移過來的超額利潤。</li>
+        <li>只有不完全競爭的產業才有 <span class="t" lang="en">excess profits</span> 可搶。用補貼把它從外國廠商移到本國廠商，就是 <span class="t" lang="en">strategic trade policy</span>。</li>
+        <li>三個批評：資訊不夠、外國報復（貿易戰）、被政治團體操縱。<span class="t" lang="en">Beggar-thy-neighbor</span> 削弱補貼的理由；日本記憶體是反面教材。</li>
+      </ol>
+    </div>
+
+    <p class="subhead wide">名詞解釋可以這樣寫</p>
+    <div class="terms wide">
+      <article class="term rv">
+        <h4 lang="en">Strategic trade policy</h4>
+        <p class="term__zh">策略性貿易政策</p>
+        <p>政府在不完全競爭的產業裡，用補貼等方式讓本國廠商取得策略優勢，把超額利潤從外國廠商移到本國廠商。</p>
+        <p class="en" lang="en">A government policy to give a domestic firm a strategic advantage in production, such as a subsidy that shifts excess profits from a foreign firm to a domestic firm in an imperfectly competitive industry.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Excess profits</h4>
+        <p class="term__zh">超額利潤</p>
+        <p>超過所有機會成本的收入，也就是比其他同樣風險的投資賺得更多的部分。只存在於少數大廠主導的不完全競爭產業。</p>
+        <p class="en" lang="en">Revenues that exceed all opportunity costs: profits higher than what equally risky investments elsewhere in the economy earn.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Brander–Spencer analysis</h4>
+        <p class="term__zh">Brander–Spencer 分析</p>
+        <p>用 Boeing 和 Airbus 的報酬矩陣說明：在只容得下一家廠商的市場裡，政府補貼本國廠商，可以嚇退外國對手，讓本國廠商獨得超額利潤。</p>
+        <p class="en" lang="en">In a market with room for only one firm, a subsidy to Airbus makes it produce regardless of Boeing’s action, so Boeing is deterred from entering and Airbus earns 125 from a subsidy of 25.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Deterrent effect</h4>
+        <p class="term__zh">嚇阻效果（阻嚇作用）</p>
+        <p>補貼讓本國廠商一定會生產，外國對手因此不敢進入市場。補貼讓利潤增加得比補貼本身還多，就是因為這個效果。</p>
+        <p class="en" lang="en">The subsidy raises profits more than the amount of the subsidy itself because it deters foreign competitors from entering the industry.</p>
+      </article>
+      <article class="term rv">
+        <h4 lang="en">Beggar-thy-neighbor policy</h4>
+        <p class="term__zh">以鄰為壑的政策</p>
+        <p>犧牲別國來讓自己變好的政策。策略性補貼搶到的利潤就是外國廠商失去的利潤，容易引來報復。</p>
+        <p class="en" lang="en">A policy that raises a country's welfare at the expense of other countries; it invites retaliation and weakens the argument for subsidies.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═════════ E ═════════ -->
+  <section class="part" id="part-e" data-label="E 做題">
+    <header class="part__head">
+      <span class="part__letter" aria-hidden="true">E</span>
+      <p class="eyebrow">做題</p>
+      <h2><span class="nb">換你了：</span><span class="nb">1 題圈題，</span><span class="nb">4 題變化題</span></h2>
+    </header>
+
+    <div class="gate" id="gate">
+      <h3>都讀完了嗎</h3>
+      <p><span class="nb">題目是考卷上的英文原文，</span><span class="nb">可以隨時打開中文對照。</span><span class="nb">每答一題，會逐一解釋每個選項。</span></p>
+      <div class="gate__list">
+        <span class="src src--circled">老師圈題 1 題</span>
+        <span class="src">老師練習題 3 題</span>
+        <span class="src src--exam">2025 期末考 1 題</span>
+      </div>
+      <button class="btn" id="gate-btn" type="button">開始做題<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+
+    <div class="quiz" id="quiz" hidden></div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  內容依據 Krugman, Obstfeld and Melitz《International Economics: Theory and Policy》第 12 版第 12 章，以及老師的上課投影片與練習題。
+</footer>
+
+<script src="js/stops.js"></script>
+<script src="js/site.js"></script>
+<script src="js/figs.js"></script>
+<script src="js/l27.js"></script>
+</body>
+</html>
